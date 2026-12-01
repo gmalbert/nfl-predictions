@@ -128,12 +128,6 @@ except Exception:
 DATA_DIR = 'data_files/'
 BROWSER_DASHBOARD = getattr(st, 'browser', False)
 
-st.warning(
-    "Research-only predictions: legacy probabilities, confidence tiers, and historical returns "
-    "are not promotion evidence. No bankroll sizing or live-bet recommendation is enabled "
-    "until the V2 shadow period passes its documented calibration, CLV, ROI, and sample-size gates."
-)
-
 # Define features list before loading best features - matches nfl-gather-data.py
 features = [
     # Pregame features only (removed 'total' as it's actual game total, causing data leakage)

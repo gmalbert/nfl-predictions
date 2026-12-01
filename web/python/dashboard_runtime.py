@@ -20,11 +20,6 @@ PAGES = {
     "parlay": "pages/3_Parlay_Builder.py",
     "performance": "pages/4_Model_Performance.py",
 }
-RESEARCH_NOTICE = (
-    "Research-only predictions: legacy probabilities, confidence tiers, and historical returns "
-    "are not promotion evidence. No bankroll sizing or live-bet recommendation is enabled "
-    "until the V2 shadow period passes its documented calibration, CLV, ROI, and sample-size gates."
-)
 SCRIPTS = {}
 
 
@@ -51,7 +46,6 @@ def render(page, query_json, origin, event_json):
                 home["_background_load"]()
                 home["home_page"]()
             else:
-                UI.warning(RESEARCH_NOTICE)
                 script(PAGES[page])
         except Rerun:
             event = {}
