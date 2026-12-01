@@ -9,7 +9,6 @@ import pandas as pd
 import numpy as np
 from pathlib import Path
 from datetime import datetime, timedelta
-import nfl_data_py as nfl
 from typing import Dict, List, Tuple, Optional
 
 
@@ -28,8 +27,15 @@ def collect_actual_results(week: int, season: int = 2025) -> tuple[pd.DataFrame,
     Returns:
         Tuple of (DataFrame with actual player statistics, error message if any)
     """
+    snapshot = Path(__file__).resolve().parents[1] / 'data_files/weekly_actuals.csv'
+    if snapshot.exists():
+        actuals = pd.read_csv(snapshot)
+        week_stats = actuals[(actuals['season'] == season) & (actuals['week'] == week)].copy()
+        return week_stats, '' if not week_stats.empty else f'No published player results for Week {week}, Season {season}'
+
     # Method 1: Try pre-aggregated weekly stats first (much faster)
     try:
+        import nfl_data_py as nfl
         print(f"📊 Attempting to load pre-aggregated stats for {season} Season, Week {week}...")
         actual_stats = nfl.import_weekly_data([season], columns=[
             'player_name', 'week', 'season', 'passing_yards', 'passing_tds',

@@ -1,14 +1,8 @@
 # run-local.ps1
-# Helper to run the Streamlit app locally with browser auto-open.
-# Activates venv if present, sets STREAMLIT_SERVER_HEADLESS to false, and runs Streamlit.
-
-if (Test-Path .\venv\Scripts\Activate.ps1) {
-    Write-Host "Activating virtual environment..."
-    & .\venv\Scripts\Activate.ps1
+$FrontendPath = Join-Path $PSScriptRoot 'web'
+if (-not (Test-Path (Join-Path $FrontendPath 'node_modules/.package-lock.json'))) {
+    npm --prefix $FrontendPath ci
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }
 
-# Force Streamlit to open the browser locally
-$env:STREAMLIT_SERVER_HEADLESS = 'false'
-
-Write-Host "Starting Streamlit (this will open your browser)..."
-streamlit run predictions.py
+npm --prefix $FrontendPath run dev -- --open

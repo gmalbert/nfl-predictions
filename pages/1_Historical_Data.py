@@ -29,6 +29,9 @@ def convert_df_to_csv(df: pd.DataFrame) -> bytes:
 @st.cache_data(show_spinner=False)
 def load_historical_data():
     file_path = path.join(DATA_DIR, 'nfl_play_by_play_historical.csv.gz')
+    if getattr(st, 'browser', False):
+        from dashboard_runtime import browser_plays
+        return browser_plays()
     if os.path.exists(file_path):
         # Use chunksize and only load what we need to reduce memory usage
         data = pd.read_csv(
@@ -224,7 +227,10 @@ if 'historical_data' not in st.session_state or st.session_state.get('historical
     # Show a small sample immediately so users see content quickly.
     file_path = path.join(DATA_DIR, 'nfl_play_by_play_historical.csv.gz')
     sample_df = pd.DataFrame()
-    if os.path.exists(file_path):
+    if getattr(st, 'browser', False):
+        from dashboard_runtime import browser_plays
+        sample_df = browser_plays(sample=True)
+    elif os.path.exists(file_path):
         try:
             # Read a small sample of rows and a minimal set of columns for quick display
             sample_usecols = [

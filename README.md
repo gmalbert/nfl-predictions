@@ -1,5 +1,26 @@
 # 🏈 NFL Betting Analytics & Predictions Dashboard
 
+## React dashboard
+
+Run `git lfs pull` to hydrate the historical play-by-play archive. With Node.js 22.12 or newer and Python 3.12 or newer installed, run the following from the repository root.
+
+```sh
+npm --prefix web ci
+npm --prefix web run dev
+```
+
+The development server prints its local URL. `npm --prefix web run build` creates the static site in `web/dist`. The deployed site uses React and WebAssembly in the browser. Python is also used at build time to package the public data and model assets. The deployed site serves static files without a Python process, API, or database.
+
+### Deploy the static build to Cloudflare
+
+Build from a checkout with Git LFS enabled. From `web`, run `npx wrangler deploy` after configuring Cloudflare credentials for the intended account. `web/wrangler.jsonc` defines an assets-only deployment and supports direct links to the dashboard pages. The first build downloads pinned browser analytics packages and verifies their checksums. The resulting `dist` directory includes these packages and can be deployed as a complete bundle.
+
+Rebuild and deploy the static assets when the existing data pipeline publishes new inputs. Set `PUBLIC_SITE_URL` to the deployed origin before building to publish absolute RSS links for that domain. The browser’s **Refresh Data** control reloads the deployed snapshot. **Generate Predictions** trains against the published game data in the browser. **Rebuild RSS** creates a feed download for the current domain. Shared predictions and RSS updates are published by deploying a new static build. Player-prop accuracy analysis uses the published player statistics and any saved weekly results in the snapshot.
+
+The Streamlit commands further down also run the previous interface for reference and when developing the Python pipeline.
+
+With Playwright installed, run `python web/tests/smoke.py http://127.0.0.1:4173 --full-history` against the production preview started with `npm --prefix web run preview`.
+
 <p align="left">
   <img src="data_files/gridiron-oracle-transparent.png" alt="NFL Predictions Logo" width="300" />
 </p>

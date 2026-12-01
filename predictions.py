@@ -126,6 +126,7 @@ except Exception:
 # Startup log removed to keep terminal output clean
 
 DATA_DIR = 'data_files/'
+BROWSER_DASHBOARD = getattr(st, 'browser', False)
 
 st.warning(
     "Research-only predictions: legacy probabilities, confidence tiers, and historical returns "
@@ -1039,7 +1040,11 @@ def home_page():
     if predictions_df is not None:
         log_betting_recommendations(predictions_df)
         # Update completed games with scores
-        update_completed_games()
+        if BROWSER_DASHBOARD:
+            from dashboard_runtime import grade_completed_games
+            grade_completed_games()
+        else:
+            update_completed_games()
 
     # Display header (logo lives in the sidebar navigation panel)
     st.header('NFL Game Outcome Predictor')
@@ -1072,7 +1077,11 @@ def home_page():
             else:
                 run_flag = str(rp).lower() in ('1', 'true', 'yes')
 
-            if run_flag:
+            if run_flag and BROWSER_DASHBOARD:
+                from dashboard_runtime import train_predictions
+                if train_predictions():
+                    _background_load()
+            elif run_flag:
                 with st.spinner('Running prediction pipeline from URL trigger...'):
                     try:
                         import subprocess
@@ -2001,7 +2010,11 @@ def home_page():
             st.rerun()
 
         # Rebuild RSS feed from betting log
-        if st.button("🔁 Rebuild RSS", help="Generate alerts_feed.xml using current app base URL"):
+        rebuild_rss = st.button("🔁 Rebuild RSS", help="Generate alerts_feed.xml using current app base URL")
+        if rebuild_rss and BROWSER_DASHBOARD:
+            from dashboard_runtime import rss_download
+            rss_download()
+        elif rebuild_rss:
             import subprocess
             import shlex
 
@@ -2177,6 +2190,11 @@ def home_page():
 
         # Helper to render an HTML download button with embedded icon, fallback to st.download_button
         def _render_download(placeholder, filename, data_bytes, mime='application/octet-stream', display_text=None):
+            if BROWSER_DASHBOARD:
+                icon = csv_icon if mime == 'text/csv' else pdf_icon
+                placeholder.download_button(display_text or filename, data_bytes, file_name=filename,
+                                            mime=mime, icon=f'/static/files/{icon}')
+                return
             try:
                 b64_file = base64.b64encode(data_bytes).decode('ascii')
                 if mime == 'text/csv':
@@ -2222,7 +2240,7 @@ def home_page():
                     placeholder.write(f'Could not prepare download for {filename}')
 
         # Predictions CSV
-        if 'predictions_dl_placeholder' in globals() and predictions_dl_placeholder is not None:
+        if predictions_dl_placeholder is not None:
             if predictions_df is not None:
                 try:
                     csv_bytes = convert_df_to_csv(predictions_df)
@@ -2233,7 +2251,7 @@ def home_page():
 
         # Betting log CSV
         log_path = path.join(DATA_DIR, 'betting_recommendations_log.csv')
-        if 'betting_log_dl_placeholder' in globals() and betting_log_dl_placeholder is not None:
+        if betting_log_dl_placeholder is not None:
             if os.path.exists(log_path):
                 try:
                     with open(log_path, 'rb') as _f:
@@ -2244,7 +2262,7 @@ def home_page():
                     pass
 
         # PDF export: generate on demand to avoid pre-building large binary at load time
-        if 'pdf_dl_placeholder' in globals() and pdf_dl_placeholder is not None:
+        if pdf_dl_placeholder is not None:
             if predictions_df is not None:
                 try:
                     if pdf_dl_placeholder.button("📄 Generate Predictions PDF"):
