@@ -195,6 +195,7 @@ week,date,home_team,away_team,venue,status
 14,2026-12-10,NE,MIN,Gillette Stadium,REG
 14,2026-12-13,BAL,TB,M&T Bank Stadium,REG
 14,2026-12-13,CAR,NO,Bank of America Stadium,REG
+14,2026-12-13,CIN,KC,Paycor Stadium,REG
 14,2026-12-13,CLE,ATL,Huntington Bank Field,REG
 14,2026-12-13,DET,TEN,Ford Field,REG
 14,2026-12-13,MIA,CHI,Hard Rock Stadium,REG
@@ -202,7 +203,6 @@ week,date,home_team,away_team,venue,status
 14,2026-12-13,PHI,IND,Lincoln Financial Field,REG
 14,2026-12-13,WAS,HOU,Northwest Stadium,REG
 14,2026-12-13,LV,LAC,Allegiant Stadium,REG
-14,2026-12-13,CIN,KC,Paycor Stadium,REG
 14,2026-12-13,SEA,NYG,Lumen Field,REG
 14,2026-12-13,SF,LA,Levi's Stadium,REG
 14,2026-12-13,GB,BUF,Lambeau Field,REG
