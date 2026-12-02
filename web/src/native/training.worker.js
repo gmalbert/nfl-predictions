@@ -14,6 +14,9 @@ async function fit(X,y,params={},engine=0){
 function probabilities(model,X){const p=model.predictProba(X);return Array.from({length:X.length},(_,i)=>Number(p.length===X.length?p[i]:p[i*2+1]))}
 async function calibrate(X,y,predictX,count=5,params={},engine=0){const partitions=folds(y,count),all=X.map((_,i)=>i),result=new Array(predictX.length).fill(0);let importances=[];for(let fold=0;fold<partitions.length;fold++){const validation=partitions[fold],excluded=new Set(validation),train=all.filter(i=>!excluded.has(i));const model=await fit(train.map(i=>X[i]),train.map(i=>y[i]),params,engine);try{if(fold===0&&model.featureImportances)importances=model.featureImportances();const calibration=isotonic(probabilities(model,validation.map(i=>X[i])),validation.map(i=>y[i]));probabilities(model,predictX).forEach((p,i)=>{result[i]+=calibration(p)/count})}finally{model.dispose()}}return{probabilities:result,importances}}
 async function monteCarlo({rows,target,features,iterations=100,subsetSize=8,seed=42}){
+ rows=rows.filter(row=>row.game_completed!==false&&row.home_score!=null&&row.away_score!=null)
+ if(!Number.isSafeInteger(iterations)||iterations<1||iterations>500)throw new Error('Iterations must be between 1 and 500')
+ if(!Number.isSafeInteger(subsetSize)||subsetSize<2)throw new Error('Subset size must be at least two')
  features=features.filter(key=>rows.some(row=>typeof row[key]==='number'||typeof row[key]==='boolean'));const y=rows.map(row=>numeric(row[target])),partition=split(y),trainRows=partition.train.map(i=>rows[i]),trainY=partition.train.map(i=>y[i]),random=new MT19937(seed,true),results=[];let bestScore=0,bestFeatures=[]
  for(let iteration=0;iteration<iterations;iteration++){const subset=random.sample(features,Math.min(subsetSize,features.length)),X=trainRows.map(row=>subset.map(key=>numeric(row[key]))),foldScores=[];for(const validation of folds(trainY,3)){const excluded=new Set(validation),train=X.map((_,i)=>i).filter(i=>!excluded.has(i));const model=await fit(train.map(i=>X[i]),train.map(i=>trainY[i]),{numRound:100,eta:.3});try{foldScores.push(metrics(validation.map(i=>trainY[i]),probabilities(model,validation.map(i=>X[i])),.5000000000000001))}finally{model.dispose()}}const scores=Object.fromEntries(['accuracy','AUC','F1-score'].map(key=>[key,foldScores.every(s=>s[key]!=null)?mean(foldScores.map(s=>s[key])):null]));results.push({iteration:iteration+1,features:subset,...scores});if(scores.accuracy>bestScore){bestScore=scores.accuracy;bestFeatures=subset}self.postMessage({progress:(iteration+1)/iterations})}
  const X=trainRows.map(row=>bestFeatures.map(key=>numeric(row[key]))),testX=partition.test.map(i=>bestFeatures.map(key=>numeric(rows[i][key]))),testY=partition.test.map(i=>y[i]);let p
@@ -57,14 +60,8 @@ async function generate({rows,featureLists={}}){
   row.edge_over=row.implied_prob_over==null?null:row.prob_overHit-row.implied_prob_over;row.edge_under=row.implied_prob_under==null?null:1-row.prob_overHit-row.implied_prob_under
   if(row.game_completed===false){row.moneyline_bet_return=null;row.spread_bet_return=null;row.totals_bet_return=null}
  })
- // The original pipeline searches spread features after saving its predictions.
- const completed=rows.filter(r=>r.game_completed!==false&&r.home_score!=null&&r.away_score!=null),searchFeatures=usedFeatureLists.spread,partition=split(completed.map(r=>numeric(r.spreadCovered))),trainRows=partition.train.map(i=>completed[i]),trainY=trainRows.map(r=>numeric(r.spreadCovered)),random=new MT19937(42,true),scores=[];let bestScore=0,bestFeatures=[]
- for(let iteration=0;iteration<100;iteration++){
-  const subset=random.sample(searchFeatures,Math.min(8,searchFeatures.length)),X=trainRows.map(r=>subset.map(key=>numeric(r[key]))),accuracy=[]
-  for(const validation of folds(trainY,3)){const excluded=new Set(validation),train=X.map((_,i)=>i).filter(i=>!excluded.has(i)),model=await fit(train.map(i=>X[i]),train.map(i=>trainY[i]),{numRound:100,eta:.3});try{accuracy.push(metrics(validation.map(i=>trainY[i]),probabilities(model,validation.map(i=>X[i])),.5000000000000001).accuracy)}finally{model.dispose()}}
-  const score=mean(accuracy);scores.push({iteration:iteration+1,features:subset,accuracy:score});if(score>bestScore){bestScore=score;bestFeatures=subset}self.postMessage({progress:.75+(iteration+1)/400})
- }
- const updatedFeatureLists={...usedFeatureLists,spread:bestFeatures},monteCarlo={parameters:{num_iterations:100,subset_size:8,random_seed:42},results:[{model:'Spread',best_features:bestFeatures,best_score:bestScore,scores_list:scores}]}
- return{rows:output,metrics:report,importances:importances.sort((a,b)=>a.model.localeCompare(b.model)||b.importance_mean-a.importance_mean),featureLists:updatedFeatureLists,monteCarlo}
+ return{rows:output,metrics:report,importances:importances.sort((a,b)=>a.model.localeCompare(b.model)||b.importance_mean-a.importance_mean),featureLists:usedFeatureLists,monteCarlo:null}
 }
-self.onmessage=async({data})=>{try{self.postMessage({result:await(data.task==='monteCarlo'?monteCarlo(data):generate(data))})}catch(error){self.postMessage({error:error.stack||error.message})}}
+self.onmessage=async({data})=>{try{if(data.task!=='generate')throw new Error('Feature searches are published by GitHub Actions.');self.postMessage({result:await generate(data)})}catch(error){self.postMessage({error:error.stack||error.message})}}
+
+export {monteCarlo as runMonteCarlo}

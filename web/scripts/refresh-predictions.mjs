@@ -24,7 +24,7 @@ await import('../src/native/training.worker.js')
 console.log(`Generating predictions for ${rows.length} games; ${scheduled.length} in ${season}`)
 await self.onmessage({data:{task:'generate',rows:engineerGames(rows),featureLists}})
 if(!result?.rows.some(row=>row.season===season&&Number.isFinite(row.prob_underdogWon)))throw new Error('Current season predictions were not produced')
-for(const [name,contents]of Object.entries({'nfl_games_historical_with_predictions.csv':csvText(result.rows,undefined,'\t'),'model_metrics.json':JSON.stringify(result.metrics,null,2),'model_feature_importances.csv':csvText(result.importances),'monte_carlo_results.json':JSON.stringify(result.monteCarlo)})){
+for(const [name,contents]of Object.entries({'nfl_games_historical_with_predictions.csv':csvText(result.rows,undefined,'\t'),'model_metrics.json':JSON.stringify(result.metrics,null,2),'model_feature_importances.csv':csvText(result.importances)})){
  const destination=path.join(data,name);await writeFile(destination+'.tmp',contents);const {rename}=await import('node:fs/promises');await rename(destination+'.tmp',destination)
 }
 console.log(`Updated ${season} predictions: ${scheduled.filter(row=>row.status==='STATUS_FINAL').length} completed, ${scheduled.filter(row=>row.status!=='STATUS_FINAL').length} scheduled`)
