@@ -46,7 +46,7 @@ function Expander({ node, actions }) {
   </details>
 }
 
-function Plot({ figure }) {
+export function Plot({ figure }) {
   const host = useRef(null)
   const [failure, setFailure] = useState(null)
   useEffect(() => {
@@ -82,7 +82,7 @@ function formatCell(value, config) {
   return String(Number(value.toPrecision(10)))
 }
 
-function DataTable({ node }) {
+export function DataTable({ node }) {
   const [sort, setSort] = useState(null)
   const [limit, setLimit] = useState(200)
   const [search, setSearch] = useState('')

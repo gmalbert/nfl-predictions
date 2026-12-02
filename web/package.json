@@ -4,17 +4,19 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "data": "python ../scripts/build_web_assets.py",
+    "data": "node scripts/stage-data.mjs",
     "dev": "npm run data && vite --host 127.0.0.1",
     "build": "npm run data && vite build",
     "preview": "vite preview --host 127.0.0.1"
   },
   "dependencies": {
     "@fontsource-variable/source-sans-3": "^5.3.1",
+    "@wlearn/lightgbm": "^0.3.0",
+    "@wlearn/xgboost": "^0.3.0",
     "dompurify": "^3.3.3",
+    "jspdf": "^4.2.1",
     "marked": "^17.0.1",
     "plotly.js-dist-min": "^3.3.1",
-    "pyodide": "314.0.8",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },

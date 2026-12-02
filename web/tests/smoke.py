@@ -8,6 +8,8 @@ from playwright.sync_api import expect, sync_playwright
 
 def ready(page):
     expect(page.locator("main")).to_have_attribute("aria-busy", "false", timeout=60_000)
+    expect(page.get_by_text("Loading NFL data…", exact=True)).to_have_count(0, timeout=60_000)
+    expect(page.get_by_text("Loading historical play-by-play…", exact=True)).to_have_count(0, timeout=60_000)
     errors = page.get_by_role("alert").all_text_contents()
     assert not any("Could not render" in error or "Could not load /static" in error for error in errors), errors
 
@@ -22,10 +24,10 @@ def smoke(page, url, full_history):
     page.goto(url)
     ready(page)
     expect(page.get_by_role("heading", name="NFL Game Outcome Predictor")).to_be_visible()
-    expect(page.get_by_role("tab")).to_have_count(9)
-    for tab in page.get_by_role("tab").all():
+    expect(page.get_by_role("tablist").first.get_by_role("tab")).to_have_count(9)
+    for tab in page.get_by_role("tablist").first.get_by_role("tab").all():
         tab.click()
-        expect(page.get_by_role("tabpanel")).to_be_visible()
+        expect(page.get_by_role("tabpanel").first).to_be_visible()
     page.get_by_role("button", name="Open sidebar").click()
     nav = page.get_by_role("navigation", name="Pages")
     assert b"game_id" in download(page, "Download Predictions").splitlines()[0]
