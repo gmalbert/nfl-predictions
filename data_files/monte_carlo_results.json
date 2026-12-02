@@ -1,1 +1,4878 @@
-{"parameters":{"num_iterations":100,"subset_size":8,"random_seed":42},"results":[{"model":"Spread","best_features":["homeTeamBlowoutPct","awayTeamBlowoutPct","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","awayTeamWinPct","spread_line"],"best_score":0.5303941215764864,"scores_list":[{"iteration":1,"features":["spread_line","awayTeamBlowoutPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","homeTeamWinPct","homeTeamBlowoutPct","homeTeamSpreadCoveredPct"],"accuracy":0.5043420173680695},{"iteration":2,"features":["spread_line","homeTeamBlowoutPct","homeTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamWinPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff"],"accuracy":0.52438209752839},{"iteration":3,"features":["awayTeamBlowoutPct","homeTeamBlowoutPct","spread_line","homeTeamWinPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamWinPct","awayTeamSpreadCoveredPct"],"accuracy":0.5130260521042084},{"iteration":4,"features":["awayTeamBlowoutPct","homeTeamWinPct","spread_line","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","awayTeamWinPct","homeTeamAvgPointDiff","homeTeamBlowoutPct"],"accuracy":0.5190380761523046},{"iteration":5,"features":["awayTeamWinPct","awayTeamBlowoutPct","homeTeamWinPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","spread_line","awayTeamSpreadCoveredPct","homeTeamBlowoutPct"],"accuracy":0.5136940547762191},{"iteration":6,"features":["awayTeamBlowoutPct","awayTeamWinPct","homeTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","spread_line","homeTeamWinPct","awayTeamSpreadCoveredPct"],"accuracy":0.5056780227120908},{"iteration":7,"features":["awayTeamWinPct","homeTeamBlowoutPct","spread_line","awayTeamBlowoutPct","homeTeamWinPct","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff"],"accuracy":0.5036740146960588},{"iteration":8,"features":["spread_line","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamSpreadCoveredPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamBlowoutPct"],"accuracy":0.5230460921843687},{"iteration":9,"features":["awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","homeTeamWinPct","spread_line","awayTeamWinPct","homeTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamBlowoutPct"],"accuracy":0.5223780895123581},{"iteration":10,"features":["homeTeamSpreadCoveredPct","spread_line","homeTeamAvgPointDiff","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","awayTeamBlowoutPct","homeTeamWinPct"],"accuracy":0.5257181028724114},{"iteration":11,"features":["awayTeamBlowoutPct","spread_line","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","homeTeamWinPct","awayTeamWinPct","homeTeamBlowoutPct"],"accuracy":0.5163660654642618},{"iteration":12,"features":["awayTeamWinPct","spread_line","homeTeamAvgPointDiff","homeTeamSpreadCoveredPct","homeTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamWinPct","awayTeamBlowoutPct"],"accuracy":0.515698062792251},{"iteration":13,"features":["homeTeamBlowoutPct","spread_line","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","awayTeamWinPct","awayTeamBlowoutPct"],"accuracy":0.5150300601202404},{"iteration":14,"features":["awayTeamWinPct","spread_line","homeTeamWinPct","homeTeamBlowoutPct","homeTeamSpreadCoveredPct","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff"],"accuracy":0.5036740146960588},{"iteration":15,"features":["awayTeamSpreadCoveredPct","awayTeamWinPct","spread_line","homeTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamWinPct","homeTeamAvgPointDiff","homeTeamBlowoutPct"],"accuracy":0.5070140280561121},{"iteration":16,"features":["homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","spread_line","homeTeamWinPct"],"accuracy":0.5063460253841016},{"iteration":17,"features":["homeTeamBlowoutPct","homeTeamSpreadCoveredPct","spread_line","homeTeamWinPct","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","awayTeamWinPct","homeTeamAvgPointDiff"],"accuracy":0.5136940547762191},{"iteration":18,"features":["spread_line","homeTeamWinPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamSpreadCoveredPct","homeTeamBlowoutPct"],"accuracy":0.5136940547762191},{"iteration":19,"features":["awayTeamBlowoutPct","homeTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","homeTeamWinPct","spread_line","awayTeamWinPct"],"accuracy":0.5136940547762191},{"iteration":20,"features":["homeTeamSpreadCoveredPct","awayTeamBlowoutPct","spread_line","homeTeamBlowoutPct","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamWinPct","awayTeamSpreadCoveredPct"],"accuracy":0.5237140948563794},{"iteration":21,"features":["awayTeamSpreadCoveredPct","spread_line","awayTeamWinPct","homeTeamSpreadCoveredPct","homeTeamWinPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamBlowoutPct"],"accuracy":0.5070140280561121},{"iteration":22,"features":["homeTeamSpreadCoveredPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","homeTeamWinPct","spread_line","homeTeamBlowoutPct","awayTeamBlowoutPct"],"accuracy":0.5036740146960588},{"iteration":23,"features":["homeTeamSpreadCoveredPct","spread_line","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","awayTeamWinPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","homeTeamWinPct"],"accuracy":0.5070140280561123},{"iteration":24,"features":["awayTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamWinPct","homeTeamWinPct","spread_line","homeTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct"],"accuracy":0.5130260521042084},{"iteration":25,"features":["spread_line","homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamWinPct","awayTeamWinPct"],"accuracy":0.5197060788243153},{"iteration":26,"features":["homeTeamSpreadCoveredPct","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamWinPct","spread_line","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamBlowoutPct"],"accuracy":0.5190380761523046},{"iteration":27,"features":["awayTeamWinPct","homeTeamSpreadCoveredPct","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","spread_line"],"accuracy":0.5136940547762191},{"iteration":28,"features":["homeTeamWinPct","awayTeamWinPct","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","spread_line","homeTeamBlowoutPct","homeTeamAvgPointDiff","homeTeamSpreadCoveredPct"],"accuracy":0.5210420841683366},{"iteration":29,"features":["awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","spread_line","homeTeamAvgPointDiff","homeTeamWinPct","awayTeamBlowoutPct","homeTeamBlowoutPct","awayTeamWinPct"],"accuracy":0.515698062792251},{"iteration":30,"features":["spread_line","awayTeamBlowoutPct","awayTeamWinPct","homeTeamBlowoutPct","homeTeamWinPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff"],"accuracy":0.5123580494321978},{"iteration":31,"features":["homeTeamWinPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","spread_line","awayTeamWinPct","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamBlowoutPct"],"accuracy":0.5217100868403474},{"iteration":32,"features":["awayTeamBlowoutPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","homeTeamWinPct","awayTeamWinPct","spread_line","homeTeamBlowoutPct","homeTeamAvgPointDiff"],"accuracy":0.5190380761523046},{"iteration":33,"features":["homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","spread_line","awayTeamBlowoutPct","homeTeamBlowoutPct","homeTeamWinPct","awayTeamWinPct","homeTeamAvgPointDiff"],"accuracy":0.5277221108884436},{"iteration":34,"features":["awayTeamBlowoutPct","homeTeamBlowoutPct","homeTeamSpreadCoveredPct","homeTeamWinPct","spread_line","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","awayTeamWinPct"],"accuracy":0.5183700734802938},{"iteration":35,"features":["spread_line","homeTeamBlowoutPct","awayTeamBlowoutPct","homeTeamAvgPointDiff","homeTeamSpreadCoveredPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamWinPct"],"accuracy":0.515698062792251},{"iteration":36,"features":["spread_line","homeTeamSpreadCoveredPct","awayTeamWinPct","homeTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamWinPct"],"accuracy":0.5083500334001335},{"iteration":37,"features":["homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","spread_line","homeTeamWinPct","homeTeamBlowoutPct","awayTeamWinPct","awayTeamBlowoutPct"],"accuracy":0.5263861055444221},{"iteration":38,"features":["awayTeamBlowoutPct","homeTeamSpreadCoveredPct","homeTeamBlowoutPct","awayTeamWinPct","homeTeamAvgPointDiff","homeTeamWinPct","awayTeamSpreadCoveredPct","spread_line"],"accuracy":0.5023380093520373},{"iteration":39,"features":["awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","spread_line","homeTeamWinPct","homeTeamBlowoutPct","awayTeamWinPct","homeTeamSpreadCoveredPct"],"accuracy":0.515698062792251},{"iteration":40,"features":["homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamWinPct","homeTeamWinPct","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","spread_line","homeTeamSpreadCoveredPct"],"accuracy":0.5223780895123581},{"iteration":41,"features":["awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","awayTeamWinPct","spread_line","homeTeamSpreadCoveredPct","homeTeamWinPct","homeTeamBlowoutPct"],"accuracy":0.5150300601202403},{"iteration":42,"features":["awayTeamWinPct","spread_line","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","homeTeamWinPct","awayTeamBlowoutPct","homeTeamBlowoutPct"],"accuracy":0.515698062792251},{"iteration":43,"features":["homeTeamWinPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamBlowoutPct","spread_line","homeTeamSpreadCoveredPct","awayTeamWinPct"],"accuracy":0.5197060788243153},{"iteration":44,"features":["awayTeamSpreadCoveredPct","awayTeamWinPct","homeTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","spread_line"],"accuracy":0.5123580494321976},{"iteration":45,"features":["spread_line","awayTeamWinPct","homeTeamAvgPointDiff","homeTeamBlowoutPct","awayTeamBlowoutPct","homeTeamWinPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct"],"accuracy":0.5043420173680695},{"iteration":46,"features":["awayTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamWinPct","homeTeamWinPct","spread_line","homeTeamSpreadCoveredPct","homeTeamBlowoutPct"],"accuracy":0.515698062792251},{"iteration":47,"features":["spread_line","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamWinPct","awayTeamWinPct"],"accuracy":0.5197060788243153},{"iteration":48,"features":["homeTeamWinPct","awayTeamBlowoutPct","spread_line","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamWinPct"],"accuracy":0.5210420841683366},{"iteration":49,"features":["awayTeamSpreadCoveredPct","homeTeamWinPct","awayTeamWinPct","awayTeamBlowoutPct","homeTeamSpreadCoveredPct","homeTeamBlowoutPct","spread_line","homeTeamAvgPointDiff"],"accuracy":0.52438209752839},{"iteration":50,"features":["homeTeamSpreadCoveredPct","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","awayTeamBlowoutPct","awayTeamWinPct","spread_line"],"accuracy":0.5177020708082832},{"iteration":51,"features":["homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","awayTeamWinPct","awayTeamBlowoutPct","spread_line","homeTeamBlowoutPct","homeTeamWinPct"],"accuracy":0.5257181028724114},{"iteration":52,"features":["awayTeamWinPct","awayTeamBlowoutPct","homeTeamWinPct","awayTeamSpreadCoveredPct","spread_line","homeTeamBlowoutPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff"],"accuracy":0.5136940547762191},{"iteration":53,"features":["spread_line","homeTeamBlowoutPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","awayTeamWinPct"],"accuracy":0.5270541082164328},{"iteration":54,"features":["homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamWinPct","homeTeamWinPct","homeTeamBlowoutPct","spread_line"],"accuracy":0.5143620574482298},{"iteration":55,"features":["homeTeamWinPct","awayTeamBlowoutPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","spread_line"],"accuracy":0.5217100868403474},{"iteration":56,"features":["homeTeamBlowoutPct","awayTeamWinPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","homeTeamWinPct","homeTeamAvgPointDiff","spread_line","awayTeamBlowoutPct"],"accuracy":0.5083500334001335},{"iteration":57,"features":["homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamWinPct","homeTeamWinPct","spread_line","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","awayTeamBlowoutPct"],"accuracy":0.5143620574482298},{"iteration":58,"features":["awayTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamWinPct","spread_line","homeTeamSpreadCoveredPct","awayTeamWinPct","homeTeamBlowoutPct","homeTeamAvgPointDiff"],"accuracy":0.5190380761523046},{"iteration":59,"features":["homeTeamAvgPointDiff","homeTeamSpreadCoveredPct","awayTeamWinPct","spread_line","homeTeamWinPct","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamBlowoutPct"],"accuracy":0.5217100868403474},{"iteration":60,"features":["homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamWinPct","homeTeamWinPct","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamSpreadCoveredPct","spread_line"],"accuracy":0.5210420841683366},{"iteration":61,"features":["homeTeamSpreadCoveredPct","homeTeamWinPct","spread_line","awayTeamWinPct","awayTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamBlowoutPct"],"accuracy":0.5197060788243153},{"iteration":62,"features":["spread_line","homeTeamSpreadCoveredPct","homeTeamWinPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","awayTeamWinPct","awayTeamBlowoutPct"],"accuracy":0.5130260521042084},{"iteration":63,"features":["homeTeamWinPct","spread_line","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamBlowoutPct","awayTeamWinPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct"],"accuracy":0.5210420841683366},{"iteration":64,"features":["homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamBlowoutPct","spread_line","homeTeamWinPct","awayTeamWinPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct"],"accuracy":0.5063460253841016},{"iteration":65,"features":["awayTeamWinPct","homeTeamWinPct","homeTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","spread_line","awayTeamBlowoutPct"],"accuracy":0.5123580494321976},{"iteration":66,"features":["homeTeamAvgPointDiff","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","spread_line","awayTeamWinPct","homeTeamWinPct","homeTeamBlowoutPct","awayTeamBlowoutPct"],"accuracy":0.5217100868403474},{"iteration":67,"features":["homeTeamBlowoutPct","homeTeamSpreadCoveredPct","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","spread_line","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamWinPct"],"accuracy":0.5130260521042084},{"iteration":68,"features":["spread_line","homeTeamAvgPointDiff","homeTeamWinPct","awayTeamWinPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamBlowoutPct"],"accuracy":0.5197060788243153},{"iteration":69,"features":["spread_line","homeTeamSpreadCoveredPct","homeTeamWinPct","awayTeamSpreadCoveredPct","awayTeamWinPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamBlowoutPct"],"accuracy":0.5136940547762191},{"iteration":70,"features":["homeTeamWinPct","homeTeamSpreadCoveredPct","homeTeamBlowoutPct","awayTeamBlowoutPct","homeTeamAvgPointDiff","spread_line","awayTeamWinPct","awayTeamSpreadCoveredPct"],"accuracy":0.5210420841683366},{"iteration":71,"features":["homeTeamBlowoutPct","homeTeamWinPct","homeTeamSpreadCoveredPct","awayTeamWinPct","spread_line","homeTeamAvgPointDiff","awayTeamBlowoutPct","awayTeamSpreadCoveredPct"],"accuracy":0.5217100868403474},{"iteration":72,"features":["homeTeamWinPct","homeTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","spread_line","awayTeamWinPct"],"accuracy":0.5210420841683366},{"iteration":73,"features":["homeTeamAvgPointDiff","spread_line","homeTeamBlowoutPct","awayTeamWinPct","awayTeamBlowoutPct","homeTeamWinPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct"],"accuracy":0.5177020708082832},{"iteration":74,"features":["homeTeamWinPct","spread_line","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamBlowoutPct","awayTeamSpreadCoveredPct","awayTeamWinPct"],"accuracy":0.5210420841683366},{"iteration":75,"features":["homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","awayTeamWinPct","homeTeamWinPct","spread_line","homeTeamBlowoutPct","awayTeamBlowoutPct"],"accuracy":0.5143620574482298},{"iteration":76,"features":["spread_line","homeTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamBlowoutPct","awayTeamWinPct","homeTeamAvgPointDiff","homeTeamWinPct","awayTeamSpreadCoveredPct"],"accuracy":0.5050100200400801},{"iteration":77,"features":["awayTeamBlowoutPct","homeTeamWinPct","homeTeamAvgPointDiff","spread_line","homeTeamBlowoutPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct"],"accuracy":0.5183700734802938},{"iteration":78,"features":["awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","awayTeamWinPct","awayTeamBlowoutPct","spread_line","homeTeamWinPct","homeTeamAvgPointDiff","homeTeamBlowoutPct"],"accuracy":0.5070140280561121},{"iteration":79,"features":["awayTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamWinPct","awayTeamBlowoutPct","spread_line","homeTeamSpreadCoveredPct","awayTeamWinPct","homeTeamAvgPointDiff"],"accuracy":0.5170340681362725},{"iteration":80,"features":["homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamWinPct","homeTeamSpreadCoveredPct","homeTeamWinPct","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","spread_line"],"accuracy":0.5210420841683366},{"iteration":81,"features":["homeTeamSpreadCoveredPct","awayTeamBlowoutPct","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamWinPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","spread_line"],"accuracy":0.5076820307281228},{"iteration":82,"features":["homeTeamWinPct","awayTeamWinPct","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamAvgPointDiff","homeTeamBlowoutPct","spread_line","homeTeamSpreadCoveredPct"],"accuracy":0.5210420841683366},{"iteration":83,"features":["spread_line","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","homeTeamWinPct","homeTeamAvgPointDiff","homeTeamBlowoutPct","awayTeamBlowoutPct","awayTeamWinPct"],"accuracy":0.5270541082164328},{"iteration":84,"features":["homeTeamAvgPointDiff","homeTeamSpreadCoveredPct","homeTeamWinPct","homeTeamBlowoutPct","awayTeamSpreadCoveredPct","spread_line","awayTeamBlowoutPct","awayTeamWinPct"],"accuracy":0.5090180360721442},{"iteration":85,"features":["homeTeamBlowoutPct","homeTeamSpreadCoveredPct","spread_line","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamWinPct","awayTeamBlowoutPct","awayTeamSpreadCoveredPct"],"accuracy":0.511690046760187},{"iteration":86,"features":["awayTeamWinPct","spread_line","homeTeamSpreadCoveredPct","homeTeamWinPct","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamBlowoutPct"],"accuracy":0.5070140280561121},{"iteration":87,"features":["homeTeamBlowoutPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamWinPct","spread_line","awayTeamWinPct","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct"],"accuracy":0.5103540414161657},{"iteration":88,"features":["homeTeamAvgPointDiff","homeTeamBlowoutPct","spread_line","homeTeamSpreadCoveredPct","homeTeamWinPct","awayTeamWinPct","awayTeamBlowoutPct","awayTeamSpreadCoveredPct"],"accuracy":0.518370073480294},{"iteration":89,"features":["homeTeamBlowoutPct","spread_line","homeTeamSpreadCoveredPct","homeTeamWinPct","awayTeamSpreadCoveredPct","awayTeamWinPct","homeTeamAvgPointDiff","awayTeamBlowoutPct"],"accuracy":0.515698062792251},{"iteration":90,"features":["awayTeamWinPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","homeTeamBlowoutPct","awayTeamSpreadCoveredPct","spread_line","homeTeamWinPct","awayTeamBlowoutPct"],"accuracy":0.515698062792251},{"iteration":91,"features":["homeTeamBlowoutPct","awayTeamSpreadCoveredPct","spread_line","awayTeamBlowoutPct","awayTeamWinPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","homeTeamWinPct"],"accuracy":0.49899799599198397},{"iteration":92,"features":["homeTeamSpreadCoveredPct","spread_line","awayTeamWinPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamWinPct","awayTeamBlowoutPct"],"accuracy":0.5150300601202403},{"iteration":93,"features":["homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct","spread_line","homeTeamWinPct","awayTeamWinPct","homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamBlowoutPct"],"accuracy":0.5237140948563793},{"iteration":94,"features":["homeTeamBlowoutPct","awayTeamBlowoutPct","homeTeamWinPct","homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","awayTeamWinPct","spread_line"],"accuracy":0.5303941215764864},{"iteration":95,"features":["spread_line","homeTeamWinPct","awayTeamBlowoutPct","homeTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamAvgPointDiff","homeTeamSpreadCoveredPct","awayTeamWinPct"],"accuracy":0.5237140948563794},{"iteration":96,"features":["awayTeamWinPct","spread_line","awayTeamBlowoutPct","awayTeamSpreadCoveredPct","homeTeamSpreadCoveredPct","homeTeamAvgPointDiff","homeTeamBlowoutPct","homeTeamWinPct"],"accuracy":0.5123580494321978},{"iteration":97,"features":["homeTeamAvgPointDiff","awayTeamBlowoutPct","homeTeamBlowoutPct","homeTeamWinPct","spread_line","awayTeamWinPct","homeTeamSpreadCoveredPct","awayTeamSpreadCoveredPct"],"accuracy":0.5103540414161657},{"iteration":98,"features":["homeTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamBlowoutPct","homeTeamAvgPointDiff","spread_line","awayTeamSpreadCoveredPct","awayTeamWinPct","homeTeamWinPct"],"accuracy":0.5177020708082832},{"iteration":99,"features":["homeTeamAvgPointDiff","awayTeamSpreadCoveredPct","homeTeamBlowoutPct","homeTeamSpreadCoveredPct","homeTeamWinPct","awayTeamWinPct","awayTeamBlowoutPct","spread_line"],"accuracy":0.5217100868403474},{"iteration":100,"features":["homeTeamSpreadCoveredPct","awayTeamWinPct","spread_line","awayTeamSpreadCoveredPct","awayTeamBlowoutPct","homeTeamAvgPointDiff","homeTeamBlowoutPct","homeTeamWinPct"],"accuracy":0.5150300601202403}]}]}
+{
+  "generated_at": "2026-12-02T23:57:11.911Z",
+  "season": 2026,
+  "training_games": 1872,
+  "latest_game_date": "2026-11-30",
+  "parameters": {
+    "num_iterations": 100,
+    "subset_size": 8,
+    "random_seed": 42,
+    "cross_validation_folds": 3,
+    "candidate_features": 65
+  },
+  "results": [
+    {
+      "model": "Spread",
+      "target": "spreadCovered",
+      "feature_file": "best_features_spread.txt",
+      "best_features": [
+        "homeTeamOverHitPct",
+        "awayTeamLast3WinPct",
+        "awayTeamShortRest",
+        "isWindy",
+        "awayTeamLast3AvgScoreAllowed",
+        "awayTeamWellRested",
+        "home_moneyline",
+        "isCloseSpread"
+      ],
+      "best_score": 0.5437541750167,
+      "accuracy": 0.5146666666666667,
+      "mean_probability": 0.47939236843346283,
+      "actual_rate": 0.4746666666666667,
+      "scores_list": [
+        {
+          "iteration": 59,
+          "features": [
+            "homeTeamOverHitPct",
+            "awayTeamLast3WinPct",
+            "awayTeamShortRest",
+            "isWindy",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamWellRested",
+            "home_moneyline",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.5437541750167,
+          "AUC": 0.5438627262748397,
+          "F1-score": 0.5119005033215686
+        },
+        {
+          "iteration": 50,
+          "features": [
+            "awayTeamTotalHitPct",
+            "div_game",
+            "homeTeamShortRest",
+            "homeTeamWinPct",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamCloseGamePct",
+            "wind",
+            "awayTeamAvgTotalScore"
+          ],
+          "accuracy": 0.541750167000668,
+          "AUC": 0.5419281937445102,
+          "F1-score": 0.5086609747341112
+        },
+        {
+          "iteration": 10,
+          "features": [
+            "homeTeamFavoredPct",
+            "isColdWeather",
+            "awayTeamOverHitPct",
+            "restDaysDiff",
+            "homeTeamAvgScoreAllowed",
+            "wind",
+            "isExtremeWeather",
+            "awayTeamAvgScore"
+          ],
+          "accuracy": 0.5384101536406146,
+          "AUC": 0.5368131536360842,
+          "F1-score": 0.5108048052833328
+        },
+        {
+          "iteration": 28,
+          "features": [
+            "homeTeamAvgPointDiff",
+            "homeTeamOverHitPct",
+            "isLargeSpread",
+            "awayTeamUnderHitPct",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamAvgTotalScore",
+            "awayTeamShortRest"
+          ],
+          "accuracy": 0.5370741482965932,
+          "AUC": 0.5548850748675055,
+          "F1-score": 0.5029062542515085
+        },
+        {
+          "iteration": 69,
+          "features": [
+            "awayTeamOverHitPct",
+            "awayTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "awayTeamAvgPointSpread",
+            "over_odds",
+            "awayTeamAvgScoreAllowed",
+            "awayTeamShortRest",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.533066132264529,
+          "AUC": 0.5378413878930436,
+          "F1-score": 0.4953083711283243
+        },
+        {
+          "iteration": 87,
+          "features": [
+            "isCloseSpread",
+            "awayTeamGamesPlayed",
+            "homeTeamCloseGamePct",
+            "awayTeamAvgTotalScore",
+            "home_spread_odds",
+            "homeTeamLast3WinPct",
+            "awayTeamCloseGamePct",
+            "homeTeamWinPct"
+          ],
+          "accuracy": 0.5317301269205077,
+          "AUC": 0.5385223161775835,
+          "F1-score": 0.49926571996407637
+        },
+        {
+          "iteration": 17,
+          "features": [
+            "homeTeamAvgTotal",
+            "homeTeamWellRested",
+            "awayTeamShortRest",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamAvgPointDiff",
+            "homeTeamAvgScoreAllowed",
+            "season",
+            "div_game"
+          ],
+          "accuracy": 0.5297261189044756,
+          "AUC": 0.5347918270847689,
+          "F1-score": 0.48281414738293527
+        },
+        {
+          "iteration": 84,
+          "features": [
+            "isWindy",
+            "awayTeamOverHitPct",
+            "isExtremeWeather",
+            "awayTeamLast3AvgScore",
+            "awayTeamShortRest",
+            "awayTeamAvgTotalScore",
+            "homeTeamOverHitPct",
+            "awayTeamPointDiffTrend"
+          ],
+          "accuracy": 0.5283901135604542,
+          "AUC": 0.5420617704319161,
+          "F1-score": 0.5050935539605785
+        },
+        {
+          "iteration": 53,
+          "features": [
+            "awayTeamAvgTotal",
+            "awayTeamFavoredPct",
+            "awayTeamSpreadCoveredPct",
+            "week",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgScore",
+            "spreadSize",
+            "homeTeamTotalHitPct"
+          ],
+          "accuracy": 0.5263861055444221,
+          "AUC": 0.5398966174108925,
+          "F1-score": 0.4843435082400087
+        },
+        {
+          "iteration": 88,
+          "features": [
+            "awayTeamAvgTotal",
+            "awayTeamUnderHitPct",
+            "awayTeamBlowoutPct",
+            "awayTeamShortRest",
+            "isLargeSpread",
+            "total_line",
+            "div_game",
+            "temp"
+          ],
+          "accuracy": 0.5230460921843687,
+          "AUC": 0.5228209169453848,
+          "F1-score": 0.4863395792598884
+        },
+        {
+          "iteration": 11,
+          "features": [
+            "awayTeamAvgPointDiff",
+            "awayTeamAvgTotal",
+            "awayTeamTotalHitPct",
+            "isWindy",
+            "homeTeamTotalHitPct",
+            "homeTeamUnderHitPct",
+            "home_spread_odds",
+            "awayTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.5217100868403474,
+          "AUC": 0.5299807861602056,
+          "F1-score": 0.49140782312165093
+        },
+        {
+          "iteration": 15,
+          "features": [
+            "awayTeamOverHitPct",
+            "homeTeamAvgTotalScore",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointSpread",
+            "homeTeamAvgPointDiff",
+            "homeTeamShortRest",
+            "isColdWeather",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.5203740814963259,
+          "AUC": 0.5247752791165183,
+          "F1-score": 0.48405687129905955
+        },
+        {
+          "iteration": 65,
+          "features": [
+            "homeTeamOverHitPct",
+            "homeTeamGamesPlayed",
+            "season",
+            "away_moneyline",
+            "awayTeamUnderHitPct",
+            "home_rest",
+            "homeTeamAvgPointDiff",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.5197060788243153,
+          "AUC": 0.5190520544928091,
+          "F1-score": 0.49156429155022324
+        },
+        {
+          "iteration": 29,
+          "features": [
+            "awayTeamShortRest",
+            "homeTeamWinPct",
+            "isMediumSpread",
+            "season",
+            "home_spread_odds",
+            "homeTeamAvgScore",
+            "away_moneyline",
+            "homeTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.5190380761523046,
+          "AUC": 0.5107032206419767,
+          "F1-score": 0.4949413297304677
+        },
+        {
+          "iteration": 98,
+          "features": [
+            "awayTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "isLargeSpread",
+            "isExtremeWeather",
+            "restDaysDiff",
+            "awayTeamAvgPointDiff",
+            "awayTeamWinPct",
+            "spreadSize"
+          ],
+          "accuracy": 0.5190380761523046,
+          "AUC": 0.5276427590949458,
+          "F1-score": 0.4901141584595888
+        },
+        {
+          "iteration": 24,
+          "features": [
+            "spread_line",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointSpread",
+            "away_moneyline",
+            "over_odds",
+            "isWindy",
+            "homeTeamAvgScoreAllowed",
+            "homeTeamShortRest"
+          ],
+          "accuracy": 0.5177020708082832,
+          "AUC": 0.5180223186109831,
+          "F1-score": 0.48430243636568665
+        },
+        {
+          "iteration": 25,
+          "features": [
+            "homeTeamOverHitPct",
+            "awayTeamGamesPlayed",
+            "away_spread_odds",
+            "homeTeamWinPct",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct",
+            "total_line",
+            "isColdWeather"
+          ],
+          "accuracy": 0.5177020708082832,
+          "AUC": 0.512229923058536,
+          "F1-score": 0.4753826610803214
+        },
+        {
+          "iteration": 36,
+          "features": [
+            "week",
+            "homeTeamAvgPointSpread",
+            "home_rest",
+            "isCloseSpread",
+            "awayTeamAvgTotal",
+            "awayTeamAvgTotalScore",
+            "div_game",
+            "homeTeamAvgTotalScore"
+          ],
+          "accuracy": 0.5177020708082832,
+          "AUC": 0.5174828707665561,
+          "F1-score": 0.49434611456418714
+        },
+        {
+          "iteration": 27,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgScore",
+            "awayTeamWinPct",
+            "homeTeamAvgTotal",
+            "awayTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "week"
+          ],
+          "accuracy": 0.5170340681362725,
+          "AUC": 0.5227468926987082,
+          "F1-score": 0.4818829591117228
+        },
+        {
+          "iteration": 60,
+          "features": [
+            "homeTeamLast3WinPct",
+            "awayTeamAvgPointDiff",
+            "homeTeamTotalHitPct",
+            "homeTeamWinPct",
+            "awayTeamUnderHitPct",
+            "under_odds",
+            "awayTeamAvgScore",
+            "homeTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.5170340681362725,
+          "AUC": 0.5273704117366095,
+          "F1-score": 0.4718832559303651
+        },
+        {
+          "iteration": 73,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointDiff",
+            "awayTeamTotalHitPct",
+            "awayTeamCloseGamePct",
+            "homeTeamFavoredPct",
+            "div_game",
+            "home_rest"
+          ],
+          "accuracy": 0.5170340681362725,
+          "AUC": 0.5183934742855292,
+          "F1-score": 0.4897755640759189
+        },
+        {
+          "iteration": 20,
+          "features": [
+            "awayTeamAvgPointSpread",
+            "away_moneyline",
+            "homeTeamTotalHitPct",
+            "awayTeamLast3WinPct",
+            "over_odds",
+            "isCloseSpread",
+            "homeTeamShortRest",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.5163660654642618,
+          "AUC": 0.5163796950065703,
+          "F1-score": 0.493639595203969
+        },
+        {
+          "iteration": 37,
+          "features": [
+            "homeTeamAvgScoreAllowed",
+            "homeTeamFavoredPct",
+            "homeTeamGamesPlayed",
+            "homeTeamWinPct",
+            "awayTeamWellRested",
+            "isWindy",
+            "home_spread_odds",
+            "awayTeamAvgTotalScore"
+          ],
+          "accuracy": 0.5163660654642618,
+          "AUC": 0.5198544108736606,
+          "F1-score": 0.4879339840870383
+        },
+        {
+          "iteration": 21,
+          "features": [
+            "awayTeamAvgTotal",
+            "homeTeamTotalHitPct",
+            "over_odds",
+            "awayTeamCloseGamePct",
+            "homeTeamAvgTotalScore",
+            "wind",
+            "homeTeamGamesPlayed",
+            "spread_line"
+          ],
+          "accuracy": 0.515698062792251,
+          "AUC": 0.5156254976951806,
+          "F1-score": 0.47281726633441146
+        },
+        {
+          "iteration": 95,
+          "features": [
+            "isWindy",
+            "awayTeamWinPct",
+            "isCloseSpread",
+            "homeTeamOverHitPct",
+            "awayTeamAvgTotal",
+            "away_moneyline",
+            "isColdWeather",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.5150300601202404,
+          "AUC": 0.5214155912919667,
+          "F1-score": 0.49582318186180396
+        },
+        {
+          "iteration": 18,
+          "features": [
+            "isMediumSpread",
+            "away_rest",
+            "awayTeamLast3AvgScore",
+            "away_spread_odds",
+            "awayTeamWellRested",
+            "over_odds",
+            "temp",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.5143620574482298,
+          "AUC": 0.5033389323718694,
+          "F1-score": 0.4810641452604647
+        },
+        {
+          "iteration": 5,
+          "features": [
+            "awayTeamBlowoutPct",
+            "homeTeamWellRested",
+            "homeTeamAvgScore",
+            "homeTeamCloseGamePct",
+            "temp",
+            "week",
+            "awayTeamLast3AvgScore",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.5136940547762191,
+          "AUC": 0.5271386746198279,
+          "F1-score": 0.4801032520631571
+        },
+        {
+          "iteration": 16,
+          "features": [
+            "isColdWeather",
+            "awayTeamCloseGamePct",
+            "awayTeamWinPct",
+            "div_game",
+            "homeTeamWinPct",
+            "homeTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.5130260521042084,
+          "AUC": 0.5180424539174844,
+          "F1-score": 0.4819842616530594
+        },
+        {
+          "iteration": 82,
+          "features": [
+            "week",
+            "homeTeamWellRested",
+            "season",
+            "away_rest",
+            "homeTeamPointDiffTrend",
+            "awayTeamTotalHitPct",
+            "homeTeamAvgTotal",
+            "homeTeamGamesPlayed"
+          ],
+          "accuracy": 0.5123580494321978,
+          "AUC": 0.5149931163307239,
+          "F1-score": 0.4769280451906979
+        },
+        {
+          "iteration": 8,
+          "features": [
+            "homeTeamSpreadCoveredPct",
+            "awayTeamLast3WinPct",
+            "awayTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct",
+            "home_spread_odds",
+            "home_moneyline",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.511690046760187,
+          "AUC": 0.5116000692045805,
+          "F1-score": 0.48043152967414837
+        },
+        {
+          "iteration": 66,
+          "features": [
+            "homeTeamFavoredPct",
+            "div_game",
+            "spreadSize",
+            "homeTeamLast3AvgScoreAllowed",
+            "homeTeamCloseGamePct",
+            "awayTeamAvgScore",
+            "homeTeamUnderHitPct",
+            "awayTeamAvgPointSpread"
+          ],
+          "accuracy": 0.5110220440881764,
+          "AUC": 0.5015617487127998,
+          "F1-score": 0.4817147190080187
+        },
+        {
+          "iteration": 42,
+          "features": [
+            "isCloseSpread",
+            "homeTeamBlowoutPct",
+            "home_rest",
+            "awayTeamCloseGamePct",
+            "week",
+            "away_spread_odds",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamLast3AvgScore"
+          ],
+          "accuracy": 0.5103540414161657,
+          "AUC": 0.5163124490717265,
+          "F1-score": 0.4843362972839576
+        },
+        {
+          "iteration": 90,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "awayTeamUnderHitPct",
+            "awayTeamAvgTotal",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgPointDiff",
+            "away_spread_odds",
+            "week",
+            "restDaysDiff"
+          ],
+          "accuracy": 0.5103540414161656,
+          "AUC": 0.5046950971812258,
+          "F1-score": 0.47367488400134566
+        },
+        {
+          "iteration": 3,
+          "features": [
+            "homeTeamGamesPlayed",
+            "away_spread_odds",
+            "homeTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct",
+            "homeTeamUnderHitPct",
+            "awayTeamTotalHitPct",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.509686038744155,
+          "AUC": 0.5172414568286174,
+          "F1-score": 0.48458872187775776
+        },
+        {
+          "iteration": 4,
+          "features": [
+            "restDaysDiff",
+            "awayTeamAvgTotalScore",
+            "isMediumSpread",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamCloseGamePct",
+            "homeTeamPointDiffTrend",
+            "awayTeamWellRested",
+            "spread_line"
+          ],
+          "accuracy": 0.5096860387441549,
+          "AUC": 0.5079008801235935,
+          "F1-score": 0.4761747781736115
+        },
+        {
+          "iteration": 54,
+          "features": [
+            "homeTeamAvgTotal",
+            "isCloseSpread",
+            "awayTeamWinPct",
+            "awayTeamShortRest",
+            "isColdWeather",
+            "homeTeamWellRested",
+            "away_spread_odds",
+            "total_line"
+          ],
+          "accuracy": 0.5090180360721442,
+          "AUC": 0.5144154856814868,
+          "F1-score": 0.49140545098131755
+        },
+        {
+          "iteration": 74,
+          "features": [
+            "restDaysDiff",
+            "awayTeamLast3AvgScore",
+            "homeTeamTotalHitPct",
+            "homeTeamLast3AvgScore",
+            "awayTeamShortRest",
+            "away_rest",
+            "homeTeamOverHitPct",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.5090180360721442,
+          "AUC": 0.5120802438296147,
+          "F1-score": 0.4783997934924456
+        },
+        {
+          "iteration": 13,
+          "features": [
+            "awayTeamAvgTotalScore",
+            "homeTeamUnderHitPct",
+            "restDaysDiff",
+            "homeTeamLast3AvgScoreAllowed",
+            "spreadSize",
+            "away_spread_odds",
+            "season",
+            "awayTeamPointDiffTrend"
+          ],
+          "accuracy": 0.5083500334001335,
+          "AUC": 0.5212367327852317,
+          "F1-score": 0.47116187668877424
+        },
+        {
+          "iteration": 14,
+          "features": [
+            "home_spread_odds",
+            "awayTeamOverHitPct",
+            "homeTeamAvgPointDiff",
+            "homeTeamCloseGamePct",
+            "isLargeSpread",
+            "week",
+            "isColdWeather",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.5083500334001335,
+          "AUC": 0.5116626134876715,
+          "F1-score": 0.4634288245516871
+        },
+        {
+          "iteration": 30,
+          "features": [
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotalScore",
+            "spread_line",
+            "home_spread_odds",
+            "homeTeamLast3WinPct",
+            "awayTeamOverHitPct",
+            "away_spread_odds",
+            "season"
+          ],
+          "accuracy": 0.5083500334001335,
+          "AUC": 0.5058145647413858,
+          "F1-score": 0.4777615066776641
+        },
+        {
+          "iteration": 62,
+          "features": [
+            "awayTeamAvgScore",
+            "awayTeamPointDiffTrend",
+            "away_moneyline",
+            "away_rest",
+            "homeTeamLast3AvgScore",
+            "isWindy",
+            "homeTeamAvgScore",
+            "awayTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.5083500334001335,
+          "AUC": 0.49458047641295105,
+          "F1-score": 0.48460118137537495
+        },
+        {
+          "iteration": 97,
+          "features": [
+            "under_odds",
+            "homeTeamAvgTotal",
+            "awayTeamAvgScoreAllowed",
+            "awayTeamBlowoutPct",
+            "week",
+            "homeTeamGamesPlayed",
+            "spreadSize",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.5083500334001335,
+          "AUC": 0.5138703289662795,
+          "F1-score": 0.469615606698012
+        },
+        {
+          "iteration": 32,
+          "features": [
+            "isCloseSpread",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgTotal",
+            "div_game",
+            "awayTeamLast3WinPct",
+            "isWindy",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.5076820307281229,
+          "AUC": 0.5086073720677863,
+          "F1-score": 0.48122383361946924
+        },
+        {
+          "iteration": 61,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamBlowoutPct",
+            "isWindy",
+            "isCloseSpread",
+            "homeTeamWinPct",
+            "awayTeamWellRested",
+            "wind",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.5070140280561122,
+          "AUC": 0.5084347095784346,
+          "F1-score": 0.47606583967706856
+        },
+        {
+          "iteration": 79,
+          "features": [
+            "awayTeamAvgTotalScore",
+            "homeTeamAvgPointDiff",
+            "temp",
+            "away_moneyline",
+            "home_moneyline",
+            "homeTeamWinPct",
+            "awayTeamGamesPlayed",
+            "homeTeamOverHitPct"
+          ],
+          "accuracy": 0.5070140280561122,
+          "AUC": 0.5100028513450297,
+          "F1-score": 0.47043238014448946
+        },
+        {
+          "iteration": 40,
+          "features": [
+            "over_odds",
+            "homeTeamAvgScore",
+            "awayTeamAvgScoreAllowed",
+            "spread_line",
+            "isCloseSpread",
+            "awayTeamWinPct",
+            "awayTeamLast3AvgScoreAllowed",
+            "isColdWeather"
+          ],
+          "accuracy": 0.5063460253841016,
+          "AUC": 0.5110844129883901,
+          "F1-score": 0.4800381426396398
+        },
+        {
+          "iteration": 45,
+          "features": [
+            "div_game",
+            "awayTeamGamesPlayed",
+            "homeTeamAvgPointDiff",
+            "over_odds",
+            "isExtremeWeather",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct",
+            "homeTeamWinPct"
+          ],
+          "accuracy": 0.5063460253841016,
+          "AUC": 0.5233738835617451,
+          "F1-score": 0.48021593585522243
+        },
+        {
+          "iteration": 46,
+          "features": [
+            "total_line",
+            "wind",
+            "awayTeamAvgPointDiff",
+            "awayTeamUnderHitPct",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamFavoredPct",
+            "homeTeamAvgTotal",
+            "awayTeamBlowoutPct"
+          ],
+          "accuracy": 0.5063460253841016,
+          "AUC": 0.5135423203770931,
+          "F1-score": 0.46241452389393906
+        },
+        {
+          "iteration": 47,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamAvgPointDiff",
+            "awayTeamUnderHitPct",
+            "homeTeamLast3WinPct",
+            "awayTeamBlowoutPct",
+            "homeTeamWinPct",
+            "awayTeamWinPct",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.5063460253841016,
+          "AUC": 0.513206848515284,
+          "F1-score": 0.46304069010404875
+        },
+        {
+          "iteration": 72,
+          "features": [
+            "awayTeamOverHitPct",
+            "homeTeamWinPct",
+            "awayTeamLast3WinPct",
+            "awayTeamShortRest",
+            "homeTeamBlowoutPct",
+            "awayTeamAvgPointSpread",
+            "isExtremeWeather",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.5063460253841016,
+          "AUC": 0.5105616961279295,
+          "F1-score": 0.47629498386917307
+        },
+        {
+          "iteration": 93,
+          "features": [
+            "restDaysDiff",
+            "awayTeamAvgTotalScore",
+            "homeTeamAvgPointSpread",
+            "season",
+            "homeTeamCloseGamePct",
+            "homeTeamAvgTotalScore",
+            "isCloseSpread",
+            "away_moneyline"
+          ],
+          "accuracy": 0.5056780227120908,
+          "AUC": 0.5042083825028625,
+          "F1-score": 0.48604875888631377
+        },
+        {
+          "iteration": 12,
+          "features": [
+            "homeTeamAvgScore",
+            "homeTeamAvgPointSpread",
+            "wind",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgScoreAllowed",
+            "homeTeamCloseGamePct",
+            "awayTeamOverHitPct",
+            "awayTeamTotalHitPct"
+          ],
+          "accuracy": 0.5050100200400801,
+          "AUC": 0.4961849633605555,
+          "F1-score": 0.46614176652311484
+        },
+        {
+          "iteration": 23,
+          "features": [
+            "isLargeSpread",
+            "homeTeamAvgPointDiff",
+            "temp",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamLast3AvgScore",
+            "wind",
+            "awayTeamAvgTotal",
+            "homeTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.5050100200400801,
+          "AUC": 0.5074046988826655,
+          "F1-score": 0.4771749502235246
+        },
+        {
+          "iteration": 44,
+          "features": [
+            "awayTeamBlowoutPct",
+            "over_odds",
+            "spreadSize",
+            "awayTeamAvgPointSpread",
+            "total_line",
+            "homeTeamWellRested",
+            "away_rest",
+            "home_spread_odds"
+          ],
+          "accuracy": 0.5050100200400801,
+          "AUC": 0.5115086603834182,
+          "F1-score": 0.46971159385594036
+        },
+        {
+          "iteration": 99,
+          "features": [
+            "wind",
+            "isExtremeWeather",
+            "away_moneyline",
+            "homeTeamLast3AvgScore",
+            "awayTeamAvgTotal",
+            "away_spread_odds",
+            "awayTeamAvgScore",
+            "season"
+          ],
+          "accuracy": 0.5050100200400801,
+          "AUC": 0.4884574789091732,
+          "F1-score": 0.46574187542606976
+        },
+        {
+          "iteration": 26,
+          "features": [
+            "isCloseSpread",
+            "div_game",
+            "isLargeSpread",
+            "awayTeamLast3AvgScore",
+            "awayTeamAvgTotal",
+            "homeTeamLast3AvgScoreAllowed",
+            "isMediumSpread",
+            "isColdWeather"
+          ],
+          "accuracy": 0.5036740146960588,
+          "AUC": 0.4989836133350896,
+          "F1-score": 0.4737803754458405
+        },
+        {
+          "iteration": 76,
+          "features": [
+            "awayTeamWellRested",
+            "homeTeamUnderHitPct",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotalScore",
+            "spreadSize",
+            "homeTeamTotalHitPct",
+            "week",
+            "awayTeamAvgPointSpread"
+          ],
+          "accuracy": 0.5036740146960588,
+          "AUC": 0.4989445016073002,
+          "F1-score": 0.479049196109282
+        },
+        {
+          "iteration": 94,
+          "features": [
+            "homeTeamLast3AvgScoreAllowed",
+            "homeTeamTotalHitPct",
+            "awayTeamUnderHitPct",
+            "isMediumSpread",
+            "homeTeamPointDiffTrend",
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "wind"
+          ],
+          "accuracy": 0.5036740146960588,
+          "AUC": 0.4997801649195391,
+          "F1-score": 0.4622211178396641
+        },
+        {
+          "iteration": 68,
+          "features": [
+            "homeTeamAvgTotal",
+            "home_spread_odds",
+            "under_odds",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgScore",
+            "awayTeamLast3WinPct",
+            "awayTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.5023380093520374,
+          "AUC": 0.5048612735430033,
+          "F1-score": 0.46323131742985435
+        },
+        {
+          "iteration": 39,
+          "features": [
+            "awayTeamGamesPlayed",
+            "homeTeamAvgScore",
+            "awayTeamAvgPointDiff",
+            "homeTeamAvgPointSpread",
+            "isLargeSpread",
+            "week",
+            "awayTeamWellRested",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.5016700066800267,
+          "AUC": 0.5055886640505354,
+          "F1-score": 0.4730418472991553
+        },
+        {
+          "iteration": 85,
+          "features": [
+            "isLargeSpread",
+            "homeTeamWellRested",
+            "restDaysDiff",
+            "isColdWeather",
+            "homeTeamFavoredPct",
+            "awayTeamAvgTotalScore",
+            "awayTeamShortRest",
+            "wind"
+          ],
+          "accuracy": 0.5016700066800267,
+          "AUC": 0.503317194070453,
+          "F1-score": 0.47311253561253563
+        },
+        {
+          "iteration": 78,
+          "features": [
+            "awayTeamUnderHitPct",
+            "away_rest",
+            "awayTeamPointDiffTrend",
+            "isExtremeWeather",
+            "awayTeamLast3AvgScore",
+            "homeTeamWinPct",
+            "homeTeamTotalHitPct",
+            "homeTeamBlowoutPct"
+          ],
+          "accuracy": 0.501002004008016,
+          "AUC": 0.5143236226395431,
+          "F1-score": 0.47850850528937366
+        },
+        {
+          "iteration": 51,
+          "features": [
+            "awayTeamSpreadCoveredPct",
+            "away_moneyline",
+            "awayTeamUnderHitPct",
+            "awayTeamPointDiffTrend",
+            "homeTeamFavoredPct",
+            "homeTeamBlowoutPct",
+            "isCloseSpread",
+            "under_odds"
+          ],
+          "accuracy": 0.5003340013360054,
+          "AUC": 0.5015979352276457,
+          "F1-score": 0.48193889022743464
+        },
+        {
+          "iteration": 75,
+          "features": [
+            "awayTeamSpreadCoveredPct",
+            "homeTeamPointDiffTrend",
+            "homeTeamFavoredPct",
+            "restDaysDiff",
+            "spread_line",
+            "homeTeamBlowoutPct",
+            "awayTeamCloseGamePct",
+            "week"
+          ],
+          "accuracy": 0.5003340013360053,
+          "AUC": 0.510111785518009,
+          "F1-score": 0.46999796093071616
+        },
+        {
+          "iteration": 80,
+          "features": [
+            "temp",
+            "isColdWeather",
+            "awayTeamAvgPointDiff",
+            "homeTeamShortRest",
+            "awayTeamOverHitPct",
+            "awayTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct"
+          ],
+          "accuracy": 0.5003340013360053,
+          "AUC": 0.5067620939210083,
+          "F1-score": 0.45949342864827364
+        },
+        {
+          "iteration": 22,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamAvgScore",
+            "awayTeamAvgPointSpread",
+            "isColdWeather",
+            "under_odds",
+            "awayTeamWellRested",
+            "awayTeamOverHitPct",
+            "homeTeamBlowoutPct"
+          ],
+          "accuracy": 0.49966599866399464,
+          "AUC": 0.5036215004755634,
+          "F1-score": 0.45275737151196366
+        },
+        {
+          "iteration": 31,
+          "features": [
+            "div_game",
+            "home_spread_odds",
+            "awayTeamWellRested",
+            "homeTeamAvgScore",
+            "isMediumSpread",
+            "awayTeamAvgPointSpread",
+            "homeTeamWinPct",
+            "homeTeamCloseGamePct"
+          ],
+          "accuracy": 0.49966599866399464,
+          "AUC": 0.49022028616940044,
+          "F1-score": 0.46689542498395536
+        },
+        {
+          "iteration": 49,
+          "features": [
+            "isColdWeather",
+            "home_rest",
+            "home_spread_odds",
+            "awayTeamAvgTotal",
+            "week",
+            "awayTeamAvgPointSpread",
+            "awayTeamWinPct",
+            "div_game"
+          ],
+          "accuracy": 0.49966599866399464,
+          "AUC": 0.5042666951697466,
+          "F1-score": 0.4726317353006704
+        },
+        {
+          "iteration": 64,
+          "features": [
+            "home_spread_odds",
+            "isExtremeWeather",
+            "season",
+            "home_rest",
+            "awayTeamPointDiffTrend",
+            "isColdWeather",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgScore"
+          ],
+          "accuracy": 0.49832999331997324,
+          "AUC": 0.49214786927732906,
+          "F1-score": 0.4554984570542648
+        },
+        {
+          "iteration": 77,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgScore",
+            "awayTeamUnderHitPct",
+            "total_line",
+            "awayTeamCloseGamePct",
+            "awayTeamAvgPointSpread",
+            "isCloseSpread",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.49832999331997324,
+          "AUC": 0.5043671243697038,
+          "F1-score": 0.46331114749682806
+        },
+        {
+          "iteration": 6,
+          "features": [
+            "week",
+            "away_rest",
+            "awayTeamAvgScoreAllowed",
+            "under_odds",
+            "awayTeamAvgScore",
+            "homeTeamWellRested",
+            "isExtremeWeather",
+            "awayTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.4969939879759519,
+          "AUC": 0.4834508728642016,
+          "F1-score": 0.45231751289587185
+        },
+        {
+          "iteration": 41,
+          "features": [
+            "isColdWeather",
+            "awayTeamFavoredPct",
+            "homeTeamAvgTotalScore",
+            "awayTeamTotalHitPct",
+            "awayTeamLast3WinPct",
+            "awayTeamLast3AvgScoreAllowed",
+            "homeTeamFavoredPct",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.4969939879759519,
+          "AUC": 0.5049356467515359,
+          "F1-score": 0.4537150449459196
+        },
+        {
+          "iteration": 91,
+          "features": [
+            "restDaysDiff",
+            "homeTeamLast3AvgScoreAllowed",
+            "awayTeamShortRest",
+            "isMediumSpread",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamTotalHitPct",
+            "away_moneyline",
+            "homeTeamWellRested"
+          ],
+          "accuracy": 0.4969939879759519,
+          "AUC": 0.488091265737468,
+          "F1-score": 0.47331013618116025
+        },
+        {
+          "iteration": 38,
+          "features": [
+            "home_rest",
+            "under_odds",
+            "homeTeamUnderHitPct",
+            "awayTeamAvgTotal",
+            "restDaysDiff",
+            "spread_line",
+            "total_line",
+            "awayTeamLast3AvgScore"
+          ],
+          "accuracy": 0.4969939879759518,
+          "AUC": 0.5034086651136401,
+          "F1-score": 0.47588326307051343
+        },
+        {
+          "iteration": 34,
+          "features": [
+            "home_rest",
+            "awayTeamWellRested",
+            "awayTeamAvgScore",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgPointDiff",
+            "homeTeamGamesPlayed",
+            "isMediumSpread",
+            "awayTeamLast3WinPct"
+          ],
+          "accuracy": 0.49632598530394123,
+          "AUC": 0.4926586475460293,
+          "F1-score": 0.4503722313434819
+        },
+        {
+          "iteration": 100,
+          "features": [
+            "div_game",
+            "total_line",
+            "awayTeamLast3AvgScore",
+            "away_moneyline",
+            "isExtremeWeather",
+            "homeTeamWinPct",
+            "home_rest",
+            "restDaysDiff"
+          ],
+          "accuracy": 0.49632598530394123,
+          "AUC": 0.49062521958865535,
+          "F1-score": 0.47051190006852645
+        },
+        {
+          "iteration": 48,
+          "features": [
+            "awayTeamWinPct",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamGamesPlayed",
+            "awayTeamBlowoutPct",
+            "isWindy",
+            "awayTeamLast3AvgScore",
+            "home_spread_odds",
+            "spread_line"
+          ],
+          "accuracy": 0.49498997995991983,
+          "AUC": 0.4877790192834694,
+          "F1-score": 0.4498256828071064
+        },
+        {
+          "iteration": 7,
+          "features": [
+            "homeTeamAvgTotal",
+            "total_line",
+            "awayTeamLast3WinPct",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotal",
+            "over_odds",
+            "awayTeamAvgScoreAllowed",
+            "isMediumSpread"
+          ],
+          "accuracy": 0.4943219772879091,
+          "AUC": 0.48411513653493504,
+          "F1-score": 0.4701620545166496
+        },
+        {
+          "iteration": 71,
+          "features": [
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "home_spread_odds",
+            "isExtremeWeather",
+            "awayTeamUnderHitPct",
+            "isColdWeather",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.4943219772879091,
+          "AUC": 0.49015208331166576,
+          "F1-score": 0.46065961302084757
+        },
+        {
+          "iteration": 81,
+          "features": [
+            "homeTeamLast3AvgScoreAllowed",
+            "isMediumSpread",
+            "homeTeamAvgPointDiff",
+            "homeTeamWinPct",
+            "temp",
+            "homeTeamUnderHitPct",
+            "awayTeamTotalHitPct",
+            "spread_line"
+          ],
+          "accuracy": 0.4943219772879091,
+          "AUC": 0.4986013297699154,
+          "F1-score": 0.4643100366327359
+        },
+        {
+          "iteration": 67,
+          "features": [
+            "homeTeamPointDiffTrend",
+            "awayTeamUnderHitPct",
+            "isExtremeWeather",
+            "away_moneyline",
+            "over_odds",
+            "homeTeamShortRest",
+            "awayTeamWinPct",
+            "away_rest"
+          ],
+          "accuracy": 0.4936539746158985,
+          "AUC": 0.4891109584659657,
+          "F1-score": 0.4637772885709044
+        },
+        {
+          "iteration": 86,
+          "features": [
+            "isExtremeWeather",
+            "awayTeamShortRest",
+            "awayTeamWinPct",
+            "awayTeamLast3AvgScore",
+            "homeTeamWinPct",
+            "restDaysDiff",
+            "awayTeamOverHitPct",
+            "homeTeamCloseGamePct"
+          ],
+          "accuracy": 0.4936539746158985,
+          "AUC": 0.5020095787737643,
+          "F1-score": 0.45759943351861687
+        },
+        {
+          "iteration": 55,
+          "features": [
+            "homeTeamWellRested",
+            "homeTeamFavoredPct",
+            "home_moneyline",
+            "spread_line",
+            "homeTeamAvgScore",
+            "homeTeamLast3AvgScoreAllowed",
+            "div_game",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.49298597194388777,
+          "AUC": 0.48360727129403175,
+          "F1-score": 0.46250583656394845
+        },
+        {
+          "iteration": 52,
+          "features": [
+            "homeTeamCloseGamePct",
+            "homeTeamAvgTotal",
+            "over_odds",
+            "homeTeamShortRest",
+            "under_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "temp"
+          ],
+          "accuracy": 0.4923179692718771,
+          "AUC": 0.4878231035880784,
+          "F1-score": 0.45443496373833403
+        },
+        {
+          "iteration": 92,
+          "features": [
+            "awayTeamLast3AvgScore",
+            "spreadSize",
+            "spread_line",
+            "isExtremeWeather",
+            "awayTeamAvgScore",
+            "homeTeamBlowoutPct",
+            "isLargeSpread",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.4923179692718771,
+          "AUC": 0.4959825416322668,
+          "F1-score": 0.47286646835872603
+        },
+        {
+          "iteration": 33,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgPointSpread",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamGamesPlayed",
+            "homeTeamPointDiffTrend",
+            "awayTeamAvgPointDiff",
+            "home_rest",
+            "under_odds"
+          ],
+          "accuracy": 0.49231796927187704,
+          "AUC": 0.49402927560580445,
+          "F1-score": 0.45303693704328757
+        },
+        {
+          "iteration": 56,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamBlowoutPct",
+            "homeTeamLast3AvgScore",
+            "awayTeamAvgTotalScore",
+            "homeTeamFavoredPct",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "isExtremeWeather"
+          ],
+          "accuracy": 0.490313961255845,
+          "AUC": 0.4950723098898923,
+          "F1-score": 0.4676244468738153
+        },
+        {
+          "iteration": 63,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamAvgPointSpread",
+            "homeTeamCloseGamePct",
+            "wind",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamTotalHitPct",
+            "under_odds",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.490313961255845,
+          "AUC": 0.47936239531433394,
+          "F1-score": 0.45975663933723054
+        },
+        {
+          "iteration": 83,
+          "features": [
+            "under_odds",
+            "homeTeamAvgPointSpread",
+            "isColdWeather",
+            "homeTeamWellRested",
+            "over_odds",
+            "homeTeamGamesPlayed",
+            "div_game",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.48964595858383436,
+          "AUC": 0.48084627031118615,
+          "F1-score": 0.45636608577262594
+        },
+        {
+          "iteration": 35,
+          "features": [
+            "under_odds",
+            "home_rest",
+            "away_spread_odds",
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "homeTeamAvgScore",
+            "homeTeamPointDiffTrend",
+            "awayTeamWellRested"
+          ],
+          "accuracy": 0.48830995323981297,
+          "AUC": 0.4775560417107542,
+          "F1-score": 0.44207012217185965
+        },
+        {
+          "iteration": 1,
+          "features": [
+            "season",
+            "away_spread_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamCloseGamePct",
+            "homeTeamWinPct",
+            "isLargeSpread",
+            "div_game",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.48764195056780224,
+          "AUC": 0.48228002909663664,
+          "F1-score": 0.45831504442411664
+        },
+        {
+          "iteration": 2,
+          "features": [
+            "week",
+            "away_rest",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "home_moneyline",
+            "away_moneyline",
+            "total_line",
+            "isLargeSpread"
+          ],
+          "accuracy": 0.48764195056780224,
+          "AUC": 0.4854585292366564,
+          "F1-score": 0.4563029401504748
+        },
+        {
+          "iteration": 89,
+          "features": [
+            "homeTeamGamesPlayed",
+            "homeTeamLast3AvgScoreAllowed",
+            "awayTeamTotalHitPct",
+            "temp",
+            "homeTeamLast3WinPct",
+            "week",
+            "home_spread_odds",
+            "awayTeamAvgPointDiff"
+          ],
+          "accuracy": 0.48697394789579157,
+          "AUC": 0.48257516267899137,
+          "F1-score": 0.45307298305475147
+        },
+        {
+          "iteration": 58,
+          "features": [
+            "home_spread_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamFavoredPct",
+            "temp",
+            "homeTeamAvgTotalScore",
+            "div_game",
+            "home_moneyline"
+          ],
+          "accuracy": 0.4849699398797595,
+          "AUC": 0.48615530287834224,
+          "F1-score": 0.44648183787502677
+        },
+        {
+          "iteration": 70,
+          "features": [
+            "awayTeamAvgScoreAllowed",
+            "awayTeamAvgPointSpread",
+            "home_moneyline",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "spread_line",
+            "homeTeamAvgTotal",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.4849699398797595,
+          "AUC": 0.48590865580885484,
+          "F1-score": 0.45056578560027316
+        },
+        {
+          "iteration": 9,
+          "features": [
+            "homeTeamGamesPlayed",
+            "homeTeamSpreadCoveredPct",
+            "total_line",
+            "homeTeamWellRested",
+            "season",
+            "awayTeamWellRested",
+            "under_odds",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.4836339345357381,
+          "AUC": 0.4767472497577237,
+          "F1-score": 0.44506160075867957
+        },
+        {
+          "iteration": 19,
+          "features": [
+            "awayTeamBlowoutPct",
+            "homeTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "home_spread_odds",
+            "awayTeamAvgScoreAllowed",
+            "isExtremeWeather",
+            "isCloseSpread",
+            "homeTeamGamesPlayed"
+          ],
+          "accuracy": 0.4836339345357381,
+          "AUC": 0.4828792616773523,
+          "F1-score": 0.4476365289667356
+        },
+        {
+          "iteration": 96,
+          "features": [
+            "away_spread_odds",
+            "wind",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgTotalScore",
+            "div_game",
+            "awayTeamWellRested",
+            "homeTeamGamesPlayed",
+            "away_rest"
+          ],
+          "accuracy": 0.47762191048764197,
+          "AUC": 0.4840539225068838,
+          "F1-score": 0.4367850150025178
+        },
+        {
+          "iteration": 57,
+          "features": [
+            "away_moneyline",
+            "season",
+            "home_spread_odds",
+            "isExtremeWeather",
+            "homeTeamShortRest",
+            "awayTeamTotalHitPct",
+            "awayTeamShortRest",
+            "temp"
+          ],
+          "accuracy": 0.47294589178356716,
+          "AUC": 0.478831545516708,
+          "F1-score": 0.44771556281054786
+        },
+        {
+          "iteration": 43,
+          "features": [
+            "over_odds",
+            "awayTeamOverHitPct",
+            "away_spread_odds",
+            "isCloseSpread",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamGamesPlayed",
+            "awayTeamAvgPointSpread",
+            "homeTeamWellRested"
+          ],
+          "accuracy": 0.46225784903139616,
+          "AUC": 0.4539317710173112,
+          "F1-score": 0.4057664400262245
+        }
+      ]
+    },
+    {
+      "model": "Moneyline",
+      "target": "underdogWon",
+      "feature_file": "best_features_moneyline.txt",
+      "best_features": [
+        "awayTeamPointDiffTrend",
+        "homeTeamBlowoutPct",
+        "isWindy",
+        "isCloseSpread",
+        "homeTeamWinPct",
+        "awayTeamWellRested",
+        "wind",
+        "homeTeamPointDiffTrend"
+      ],
+      "best_score": 0.6366065464261856,
+      "accuracy": 0.6426666666666667,
+      "mean_probability": 0.29280256991197046,
+      "actual_rate": 0.33066666666666666,
+      "scores_list": [
+        {
+          "iteration": 61,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamBlowoutPct",
+            "isWindy",
+            "isCloseSpread",
+            "homeTeamWinPct",
+            "awayTeamWellRested",
+            "wind",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.6366065464261856,
+          "AUC": 0.5648163074106368,
+          "F1-score": 0.34318518004404813
+        },
+        {
+          "iteration": 65,
+          "features": [
+            "homeTeamOverHitPct",
+            "homeTeamGamesPlayed",
+            "season",
+            "away_moneyline",
+            "awayTeamUnderHitPct",
+            "home_rest",
+            "homeTeamAvgPointDiff",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.633934535738143,
+          "AUC": 0.5733622099252285,
+          "F1-score": 0.3427740591462714
+        },
+        {
+          "iteration": 4,
+          "features": [
+            "restDaysDiff",
+            "awayTeamAvgTotalScore",
+            "isMediumSpread",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamCloseGamePct",
+            "homeTeamPointDiffTrend",
+            "awayTeamWellRested",
+            "spread_line"
+          ],
+          "accuracy": 0.6325985303941216,
+          "AUC": 0.5998906584109672,
+          "F1-score": 0.3525663226757147
+        },
+        {
+          "iteration": 29,
+          "features": [
+            "awayTeamShortRest",
+            "homeTeamWinPct",
+            "isMediumSpread",
+            "season",
+            "home_spread_odds",
+            "homeTeamAvgScore",
+            "away_moneyline",
+            "homeTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.6299265197060788,
+          "AUC": 0.5937150574766908,
+          "F1-score": 0.36967819122185697
+        },
+        {
+          "iteration": 79,
+          "features": [
+            "awayTeamAvgTotalScore",
+            "homeTeamAvgPointDiff",
+            "temp",
+            "away_moneyline",
+            "home_moneyline",
+            "homeTeamWinPct",
+            "awayTeamGamesPlayed",
+            "homeTeamOverHitPct"
+          ],
+          "accuracy": 0.6285905143620574,
+          "AUC": 0.5676020787989621,
+          "F1-score": 0.34446105744402794
+        },
+        {
+          "iteration": 14,
+          "features": [
+            "home_spread_odds",
+            "awayTeamOverHitPct",
+            "homeTeamAvgPointDiff",
+            "homeTeamCloseGamePct",
+            "isLargeSpread",
+            "week",
+            "isColdWeather",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.6259185036740146,
+          "AUC": 0.5565495124365336,
+          "F1-score": 0.3268289516805203
+        },
+        {
+          "iteration": 47,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamAvgPointDiff",
+            "awayTeamUnderHitPct",
+            "homeTeamLast3WinPct",
+            "awayTeamBlowoutPct",
+            "homeTeamWinPct",
+            "awayTeamWinPct",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.625250501002004,
+          "AUC": 0.5255721081707663,
+          "F1-score": 0.329861798177461
+        },
+        {
+          "iteration": 63,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamAvgPointSpread",
+            "homeTeamCloseGamePct",
+            "wind",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamTotalHitPct",
+            "under_odds",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.6245824983299934,
+          "AUC": 0.5378569786476864,
+          "F1-score": 0.31254733481131974
+        },
+        {
+          "iteration": 67,
+          "features": [
+            "homeTeamPointDiffTrend",
+            "awayTeamUnderHitPct",
+            "isExtremeWeather",
+            "away_moneyline",
+            "over_odds",
+            "homeTeamShortRest",
+            "awayTeamWinPct",
+            "away_rest"
+          ],
+          "accuracy": 0.6232464929859719,
+          "AUC": 0.5690730613607751,
+          "F1-score": 0.35611826823351933
+        },
+        {
+          "iteration": 30,
+          "features": [
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotalScore",
+            "spread_line",
+            "home_spread_odds",
+            "homeTeamLast3WinPct",
+            "awayTeamOverHitPct",
+            "away_spread_odds",
+            "season"
+          ],
+          "accuracy": 0.6219104876419506,
+          "AUC": 0.5854665816789761,
+          "F1-score": 0.34797404475875976
+        },
+        {
+          "iteration": 70,
+          "features": [
+            "awayTeamAvgScoreAllowed",
+            "awayTeamAvgPointSpread",
+            "home_moneyline",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "spread_line",
+            "homeTeamAvgTotal",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.6219104876419506,
+          "AUC": 0.5743205385078266,
+          "F1-score": 0.3194567988420609
+        },
+        {
+          "iteration": 26,
+          "features": [
+            "isCloseSpread",
+            "div_game",
+            "isLargeSpread",
+            "awayTeamLast3AvgScore",
+            "awayTeamAvgTotal",
+            "homeTeamLast3AvgScoreAllowed",
+            "isMediumSpread",
+            "isColdWeather"
+          ],
+          "accuracy": 0.6212424849699398,
+          "AUC": 0.5661659252237133,
+          "F1-score": 0.35859805277959933
+        },
+        {
+          "iteration": 97,
+          "features": [
+            "under_odds",
+            "homeTeamAvgTotal",
+            "awayTeamAvgScoreAllowed",
+            "awayTeamBlowoutPct",
+            "week",
+            "homeTeamGamesPlayed",
+            "spreadSize",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.6212424849699398,
+          "AUC": 0.5882322012182772,
+          "F1-score": 0.32607558356792304
+        },
+        {
+          "iteration": 62,
+          "features": [
+            "awayTeamAvgScore",
+            "awayTeamPointDiffTrend",
+            "away_moneyline",
+            "away_rest",
+            "homeTeamLast3AvgScore",
+            "isWindy",
+            "homeTeamAvgScore",
+            "awayTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.6205744822979291,
+          "AUC": 0.6112354305233607,
+          "F1-score": 0.3499057885373363
+        },
+        {
+          "iteration": 21,
+          "features": [
+            "awayTeamAvgTotal",
+            "homeTeamTotalHitPct",
+            "over_odds",
+            "awayTeamCloseGamePct",
+            "homeTeamAvgTotalScore",
+            "wind",
+            "homeTeamGamesPlayed",
+            "spread_line"
+          ],
+          "accuracy": 0.6199064796259185,
+          "AUC": 0.5908421240071192,
+          "F1-score": 0.320155800198152
+        },
+        {
+          "iteration": 40,
+          "features": [
+            "over_odds",
+            "homeTeamAvgScore",
+            "awayTeamAvgScoreAllowed",
+            "spread_line",
+            "isCloseSpread",
+            "awayTeamWinPct",
+            "awayTeamLast3AvgScoreAllowed",
+            "isColdWeather"
+          ],
+          "accuracy": 0.6199064796259185,
+          "AUC": 0.5758019268949216,
+          "F1-score": 0.32021641208920365
+        },
+        {
+          "iteration": 58,
+          "features": [
+            "home_spread_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamFavoredPct",
+            "temp",
+            "homeTeamAvgTotalScore",
+            "div_game",
+            "home_moneyline"
+          ],
+          "accuracy": 0.6199064796259185,
+          "AUC": 0.5699818089761095,
+          "F1-score": 0.33763725673881667
+        },
+        {
+          "iteration": 59,
+          "features": [
+            "homeTeamOverHitPct",
+            "awayTeamLast3WinPct",
+            "awayTeamShortRest",
+            "isWindy",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamWellRested",
+            "home_moneyline",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.6199064796259185,
+          "AUC": 0.5787621744298752,
+          "F1-score": 0.3403368156047993
+        },
+        {
+          "iteration": 42,
+          "features": [
+            "isCloseSpread",
+            "homeTeamBlowoutPct",
+            "home_rest",
+            "awayTeamCloseGamePct",
+            "week",
+            "away_spread_odds",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamLast3AvgScore"
+          ],
+          "accuracy": 0.618570474281897,
+          "AUC": 0.5276825776068256,
+          "F1-score": 0.30787811222593825
+        },
+        {
+          "iteration": 71,
+          "features": [
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "home_spread_odds",
+            "isExtremeWeather",
+            "awayTeamUnderHitPct",
+            "isColdWeather",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.6165664662658651,
+          "AUC": 0.5400716533968103,
+          "F1-score": 0.30244767541840606
+        },
+        {
+          "iteration": 48,
+          "features": [
+            "awayTeamWinPct",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamGamesPlayed",
+            "awayTeamBlowoutPct",
+            "isWindy",
+            "awayTeamLast3AvgScore",
+            "home_spread_odds",
+            "spread_line"
+          ],
+          "accuracy": 0.6158984635938544,
+          "AUC": 0.5666269991354762,
+          "F1-score": 0.3324148461357764
+        },
+        {
+          "iteration": 92,
+          "features": [
+            "awayTeamLast3AvgScore",
+            "spreadSize",
+            "spread_line",
+            "isExtremeWeather",
+            "awayTeamAvgScore",
+            "homeTeamBlowoutPct",
+            "isLargeSpread",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.6158984635938544,
+          "AUC": 0.5853891163825512,
+          "F1-score": 0.33568485774767004
+        },
+        {
+          "iteration": 76,
+          "features": [
+            "awayTeamWellRested",
+            "homeTeamUnderHitPct",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotalScore",
+            "spreadSize",
+            "homeTeamTotalHitPct",
+            "week",
+            "awayTeamAvgPointSpread"
+          ],
+          "accuracy": 0.6145624582498329,
+          "AUC": 0.5662221347345077,
+          "F1-score": 0.3327889630965729
+        },
+        {
+          "iteration": 20,
+          "features": [
+            "awayTeamAvgPointSpread",
+            "away_moneyline",
+            "homeTeamTotalHitPct",
+            "awayTeamLast3WinPct",
+            "over_odds",
+            "isCloseSpread",
+            "homeTeamShortRest",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.6132264529058117,
+          "AUC": 0.5586300695564096,
+          "F1-score": 0.30309747603432924
+        },
+        {
+          "iteration": 55,
+          "features": [
+            "homeTeamWellRested",
+            "homeTeamFavoredPct",
+            "home_moneyline",
+            "spread_line",
+            "homeTeamAvgScore",
+            "homeTeamLast3AvgScoreAllowed",
+            "div_game",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.6132264529058116,
+          "AUC": 0.58513217554773,
+          "F1-score": 0.34010472366223543
+        },
+        {
+          "iteration": 81,
+          "features": [
+            "homeTeamLast3AvgScoreAllowed",
+            "isMediumSpread",
+            "homeTeamAvgPointDiff",
+            "homeTeamWinPct",
+            "temp",
+            "homeTeamUnderHitPct",
+            "awayTeamTotalHitPct",
+            "spread_line"
+          ],
+          "accuracy": 0.6132264529058116,
+          "AUC": 0.5559536322071493,
+          "F1-score": 0.33333267187958365
+        },
+        {
+          "iteration": 95,
+          "features": [
+            "isWindy",
+            "awayTeamWinPct",
+            "isCloseSpread",
+            "homeTeamOverHitPct",
+            "awayTeamAvgTotal",
+            "away_moneyline",
+            "isColdWeather",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.6125584502338008,
+          "AUC": 0.568197681649092,
+          "F1-score": 0.3222101606600087
+        },
+        {
+          "iteration": 98,
+          "features": [
+            "awayTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "isLargeSpread",
+            "isExtremeWeather",
+            "restDaysDiff",
+            "awayTeamAvgPointDiff",
+            "awayTeamWinPct",
+            "spreadSize"
+          ],
+          "accuracy": 0.6118904475617902,
+          "AUC": 0.5675278964255228,
+          "F1-score": 0.3403861688815675
+        },
+        {
+          "iteration": 99,
+          "features": [
+            "wind",
+            "isExtremeWeather",
+            "away_moneyline",
+            "homeTeamLast3AvgScore",
+            "awayTeamAvgTotal",
+            "away_spread_odds",
+            "awayTeamAvgScore",
+            "season"
+          ],
+          "accuracy": 0.6112224448897796,
+          "AUC": 0.5701905268531053,
+          "F1-score": 0.32620341787027524
+        },
+        {
+          "iteration": 77,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgScore",
+            "awayTeamUnderHitPct",
+            "total_line",
+            "awayTeamCloseGamePct",
+            "awayTeamAvgPointSpread",
+            "isCloseSpread",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.6112224448897795,
+          "AUC": 0.5197575893737786,
+          "F1-score": 0.31165308382779716
+        },
+        {
+          "iteration": 23,
+          "features": [
+            "isLargeSpread",
+            "homeTeamAvgPointDiff",
+            "temp",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamLast3AvgScore",
+            "wind",
+            "awayTeamAvgTotal",
+            "homeTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.6105544422177689,
+          "AUC": 0.5490758156547061,
+          "F1-score": 0.2831917374646011
+        },
+        {
+          "iteration": 87,
+          "features": [
+            "isCloseSpread",
+            "awayTeamGamesPlayed",
+            "homeTeamCloseGamePct",
+            "awayTeamAvgTotalScore",
+            "home_spread_odds",
+            "homeTeamLast3WinPct",
+            "awayTeamCloseGamePct",
+            "homeTeamWinPct"
+          ],
+          "accuracy": 0.6105544422177688,
+          "AUC": 0.5375460161514559,
+          "F1-score": 0.29109805919257775
+        },
+        {
+          "iteration": 39,
+          "features": [
+            "awayTeamGamesPlayed",
+            "homeTeamAvgScore",
+            "awayTeamAvgPointDiff",
+            "homeTeamAvgPointSpread",
+            "isLargeSpread",
+            "week",
+            "awayTeamWellRested",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.6098864395457583,
+          "AUC": 0.5530454131420872,
+          "F1-score": 0.3177617259598353
+        },
+        {
+          "iteration": 90,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "awayTeamUnderHitPct",
+            "awayTeamAvgTotal",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgPointDiff",
+            "away_spread_odds",
+            "week",
+            "restDaysDiff"
+          ],
+          "accuracy": 0.6098864395457583,
+          "AUC": 0.5275321635360594,
+          "F1-score": 0.3038646337887476
+        },
+        {
+          "iteration": 16,
+          "features": [
+            "isColdWeather",
+            "awayTeamCloseGamePct",
+            "awayTeamWinPct",
+            "div_game",
+            "homeTeamWinPct",
+            "homeTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.6092184368737475,
+          "AUC": 0.5298927896684191,
+          "F1-score": 0.2676420407784133
+        },
+        {
+          "iteration": 86,
+          "features": [
+            "isExtremeWeather",
+            "awayTeamShortRest",
+            "awayTeamWinPct",
+            "awayTeamLast3AvgScore",
+            "homeTeamWinPct",
+            "restDaysDiff",
+            "awayTeamOverHitPct",
+            "homeTeamCloseGamePct"
+          ],
+          "accuracy": 0.6092184368737475,
+          "AUC": 0.5151293418806585,
+          "F1-score": 0.2945589942056373
+        },
+        {
+          "iteration": 12,
+          "features": [
+            "homeTeamAvgScore",
+            "homeTeamAvgPointSpread",
+            "wind",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgScoreAllowed",
+            "homeTeamCloseGamePct",
+            "awayTeamOverHitPct",
+            "awayTeamTotalHitPct"
+          ],
+          "accuracy": 0.6085504342017368,
+          "AUC": 0.5463449404110251,
+          "F1-score": 0.2899008929520947
+        },
+        {
+          "iteration": 7,
+          "features": [
+            "homeTeamAvgTotal",
+            "total_line",
+            "awayTeamLast3WinPct",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotal",
+            "over_odds",
+            "awayTeamAvgScoreAllowed",
+            "isMediumSpread"
+          ],
+          "accuracy": 0.6078824315297261,
+          "AUC": 0.5160290111520182,
+          "F1-score": 0.2885667205007535
+        },
+        {
+          "iteration": 13,
+          "features": [
+            "awayTeamAvgTotalScore",
+            "homeTeamUnderHitPct",
+            "restDaysDiff",
+            "homeTeamLast3AvgScoreAllowed",
+            "spreadSize",
+            "away_spread_odds",
+            "season",
+            "awayTeamPointDiffTrend"
+          ],
+          "accuracy": 0.6078824315297261,
+          "AUC": 0.5511864593965452,
+          "F1-score": 0.32070844550052885
+        },
+        {
+          "iteration": 51,
+          "features": [
+            "awayTeamSpreadCoveredPct",
+            "away_moneyline",
+            "awayTeamUnderHitPct",
+            "awayTeamPointDiffTrend",
+            "homeTeamFavoredPct",
+            "homeTeamBlowoutPct",
+            "isCloseSpread",
+            "under_odds"
+          ],
+          "accuracy": 0.6078824315297261,
+          "AUC": 0.5655181734324654,
+          "F1-score": 0.32077187515838296
+        },
+        {
+          "iteration": 75,
+          "features": [
+            "awayTeamSpreadCoveredPct",
+            "homeTeamPointDiffTrend",
+            "homeTeamFavoredPct",
+            "restDaysDiff",
+            "spread_line",
+            "homeTeamBlowoutPct",
+            "awayTeamCloseGamePct",
+            "week"
+          ],
+          "accuracy": 0.6078824315297261,
+          "AUC": 0.5496097470846767,
+          "F1-score": 0.30400840213383606
+        },
+        {
+          "iteration": 32,
+          "features": [
+            "isCloseSpread",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgTotal",
+            "div_game",
+            "awayTeamLast3WinPct",
+            "isWindy",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.6072144288577155,
+          "AUC": 0.555703261813932,
+          "F1-score": 0.31833993517782494
+        },
+        {
+          "iteration": 94,
+          "features": [
+            "homeTeamLast3AvgScoreAllowed",
+            "homeTeamTotalHitPct",
+            "awayTeamUnderHitPct",
+            "isMediumSpread",
+            "homeTeamPointDiffTrend",
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "wind"
+          ],
+          "accuracy": 0.6072144288577155,
+          "AUC": 0.5263349848264357,
+          "F1-score": 0.28500071178789715
+        },
+        {
+          "iteration": 24,
+          "features": [
+            "spread_line",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointSpread",
+            "away_moneyline",
+            "over_odds",
+            "isWindy",
+            "homeTeamAvgScoreAllowed",
+            "homeTeamShortRest"
+          ],
+          "accuracy": 0.6072144288577154,
+          "AUC": 0.5526507126391694,
+          "F1-score": 0.3271689708914123
+        },
+        {
+          "iteration": 1,
+          "features": [
+            "season",
+            "away_spread_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamCloseGamePct",
+            "homeTeamWinPct",
+            "isLargeSpread",
+            "div_game",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.6065464261857048,
+          "AUC": 0.5346413613277475,
+          "F1-score": 0.29564096959519187
+        },
+        {
+          "iteration": 33,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgPointSpread",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamGamesPlayed",
+            "homeTeamPointDiffTrend",
+            "awayTeamAvgPointDiff",
+            "home_rest",
+            "under_odds"
+          ],
+          "accuracy": 0.6065464261857048,
+          "AUC": 0.4990047231876826,
+          "F1-score": 0.2686236026906242
+        },
+        {
+          "iteration": 17,
+          "features": [
+            "homeTeamAvgTotal",
+            "homeTeamWellRested",
+            "awayTeamShortRest",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamAvgPointDiff",
+            "homeTeamAvgScoreAllowed",
+            "season",
+            "div_game"
+          ],
+          "accuracy": 0.605878423513694,
+          "AUC": 0.5149510228003843,
+          "F1-score": 0.3060198582258945
+        },
+        {
+          "iteration": 88,
+          "features": [
+            "awayTeamAvgTotal",
+            "awayTeamUnderHitPct",
+            "awayTeamBlowoutPct",
+            "awayTeamShortRest",
+            "isLargeSpread",
+            "total_line",
+            "div_game",
+            "temp"
+          ],
+          "accuracy": 0.605878423513694,
+          "AUC": 0.5270058247476904,
+          "F1-score": 0.2976943081623087
+        },
+        {
+          "iteration": 44,
+          "features": [
+            "awayTeamBlowoutPct",
+            "over_odds",
+            "spreadSize",
+            "awayTeamAvgPointSpread",
+            "total_line",
+            "homeTeamWellRested",
+            "away_rest",
+            "home_spread_odds"
+          ],
+          "accuracy": 0.6052104208416834,
+          "AUC": 0.5361075237274645,
+          "F1-score": 0.3104801583206573
+        },
+        {
+          "iteration": 45,
+          "features": [
+            "div_game",
+            "awayTeamGamesPlayed",
+            "homeTeamAvgPointDiff",
+            "over_odds",
+            "isExtremeWeather",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct",
+            "homeTeamWinPct"
+          ],
+          "accuracy": 0.6052104208416834,
+          "AUC": 0.5292531140449761,
+          "F1-score": 0.28892372347362444
+        },
+        {
+          "iteration": 19,
+          "features": [
+            "awayTeamBlowoutPct",
+            "homeTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "home_spread_odds",
+            "awayTeamAvgScoreAllowed",
+            "isExtremeWeather",
+            "isCloseSpread",
+            "homeTeamGamesPlayed"
+          ],
+          "accuracy": 0.6052104208416833,
+          "AUC": 0.5498047046528397,
+          "F1-score": 0.30842927389689984
+        },
+        {
+          "iteration": 31,
+          "features": [
+            "div_game",
+            "home_spread_odds",
+            "awayTeamWellRested",
+            "homeTeamAvgScore",
+            "isMediumSpread",
+            "awayTeamAvgPointSpread",
+            "homeTeamWinPct",
+            "homeTeamCloseGamePct"
+          ],
+          "accuracy": 0.6052104208416833,
+          "AUC": 0.526450206199142,
+          "F1-score": 0.27841274011507194
+        },
+        {
+          "iteration": 72,
+          "features": [
+            "awayTeamOverHitPct",
+            "homeTeamWinPct",
+            "awayTeamLast3WinPct",
+            "awayTeamShortRest",
+            "homeTeamBlowoutPct",
+            "awayTeamAvgPointSpread",
+            "isExtremeWeather",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.6045424181696727,
+          "AUC": 0.5303807096246315,
+          "F1-score": 0.3034895925436177
+        },
+        {
+          "iteration": 10,
+          "features": [
+            "homeTeamFavoredPct",
+            "isColdWeather",
+            "awayTeamOverHitPct",
+            "restDaysDiff",
+            "homeTeamAvgScoreAllowed",
+            "wind",
+            "isExtremeWeather",
+            "awayTeamAvgScore"
+          ],
+          "accuracy": 0.603874415497662,
+          "AUC": 0.5263029532670972,
+          "F1-score": 0.2786226688578312
+        },
+        {
+          "iteration": 93,
+          "features": [
+            "restDaysDiff",
+            "awayTeamAvgTotalScore",
+            "homeTeamAvgPointSpread",
+            "season",
+            "homeTeamCloseGamePct",
+            "homeTeamAvgTotalScore",
+            "isCloseSpread",
+            "away_moneyline"
+          ],
+          "accuracy": 0.603874415497662,
+          "AUC": 0.5644568061709683,
+          "F1-score": 0.3158793845731254
+        },
+        {
+          "iteration": 68,
+          "features": [
+            "homeTeamAvgTotal",
+            "home_spread_odds",
+            "under_odds",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgScore",
+            "awayTeamLast3WinPct",
+            "awayTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.6032064128256515,
+          "AUC": 0.5106978652610281,
+          "F1-score": 0.28937452413385883
+        },
+        {
+          "iteration": 36,
+          "features": [
+            "week",
+            "homeTeamAvgPointSpread",
+            "home_rest",
+            "isCloseSpread",
+            "awayTeamAvgTotal",
+            "awayTeamAvgTotalScore",
+            "div_game",
+            "homeTeamAvgTotalScore"
+          ],
+          "accuracy": 0.6025384101536407,
+          "AUC": 0.5377489520661008,
+          "F1-score": 0.2854818319502334
+        },
+        {
+          "iteration": 27,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgScore",
+            "awayTeamWinPct",
+            "homeTeamAvgTotal",
+            "awayTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "week"
+          ],
+          "accuracy": 0.6025384101536406,
+          "AUC": 0.522904152718019,
+          "F1-score": 0.2815671291234379
+        },
+        {
+          "iteration": 52,
+          "features": [
+            "homeTeamCloseGamePct",
+            "homeTeamAvgTotal",
+            "over_odds",
+            "homeTeamShortRest",
+            "under_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "temp"
+          ],
+          "accuracy": 0.6025384101536406,
+          "AUC": 0.5007590796783495,
+          "F1-score": 0.24976582955341667
+        },
+        {
+          "iteration": 6,
+          "features": [
+            "week",
+            "away_rest",
+            "awayTeamAvgScoreAllowed",
+            "under_odds",
+            "awayTeamAvgScore",
+            "homeTeamWellRested",
+            "isExtremeWeather",
+            "awayTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.6025384101536405,
+          "AUC": 0.5141455249347897,
+          "F1-score": 0.2643326394454131
+        },
+        {
+          "iteration": 54,
+          "features": [
+            "homeTeamAvgTotal",
+            "isCloseSpread",
+            "awayTeamWinPct",
+            "awayTeamShortRest",
+            "isColdWeather",
+            "homeTeamWellRested",
+            "away_spread_odds",
+            "total_line"
+          ],
+          "accuracy": 0.60187040748163,
+          "AUC": 0.5430817500870165,
+          "F1-score": 0.3091977831677269
+        },
+        {
+          "iteration": 28,
+          "features": [
+            "homeTeamAvgPointDiff",
+            "homeTeamOverHitPct",
+            "isLargeSpread",
+            "awayTeamUnderHitPct",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamAvgTotalScore",
+            "awayTeamShortRest"
+          ],
+          "accuracy": 0.6012024048096193,
+          "AUC": 0.5210242803093247,
+          "F1-score": 0.2814277071990321
+        },
+        {
+          "iteration": 50,
+          "features": [
+            "awayTeamTotalHitPct",
+            "div_game",
+            "homeTeamShortRest",
+            "homeTeamWinPct",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamCloseGamePct",
+            "wind",
+            "awayTeamAvgTotalScore"
+          ],
+          "accuracy": 0.6012024048096193,
+          "AUC": 0.5333625156004493,
+          "F1-score": 0.27403488688339633
+        },
+        {
+          "iteration": 78,
+          "features": [
+            "awayTeamUnderHitPct",
+            "away_rest",
+            "awayTeamPointDiffTrend",
+            "isExtremeWeather",
+            "awayTeamLast3AvgScore",
+            "homeTeamWinPct",
+            "homeTeamTotalHitPct",
+            "homeTeamBlowoutPct"
+          ],
+          "accuracy": 0.6012024048096193,
+          "AUC": 0.5015100106435507,
+          "F1-score": 0.27012553841822134
+        },
+        {
+          "iteration": 100,
+          "features": [
+            "div_game",
+            "total_line",
+            "awayTeamLast3AvgScore",
+            "away_moneyline",
+            "isExtremeWeather",
+            "homeTeamWinPct",
+            "home_rest",
+            "restDaysDiff"
+          ],
+          "accuracy": 0.6012024048096193,
+          "AUC": 0.5488222086230888,
+          "F1-score": 0.2908589221852263
+        },
+        {
+          "iteration": 38,
+          "features": [
+            "home_rest",
+            "under_odds",
+            "homeTeamUnderHitPct",
+            "awayTeamAvgTotal",
+            "restDaysDiff",
+            "spread_line",
+            "total_line",
+            "awayTeamLast3AvgScore"
+          ],
+          "accuracy": 0.5998663994655979,
+          "AUC": 0.5456109998278672,
+          "F1-score": 0.3060979583402872
+        },
+        {
+          "iteration": 56,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamBlowoutPct",
+            "homeTeamLast3AvgScore",
+            "awayTeamAvgTotalScore",
+            "homeTeamFavoredPct",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "isExtremeWeather"
+          ],
+          "accuracy": 0.5998663994655979,
+          "AUC": 0.5128601806547121,
+          "F1-score": 0.2683015020685405
+        },
+        {
+          "iteration": 8,
+          "features": [
+            "homeTeamSpreadCoveredPct",
+            "awayTeamLast3WinPct",
+            "awayTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct",
+            "home_spread_odds",
+            "home_moneyline",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.5991983967935872,
+          "AUC": 0.554785156834071,
+          "F1-score": 0.30334802073932504
+        },
+        {
+          "iteration": 66,
+          "features": [
+            "homeTeamFavoredPct",
+            "div_game",
+            "spreadSize",
+            "homeTeamLast3AvgScoreAllowed",
+            "homeTeamCloseGamePct",
+            "awayTeamAvgScore",
+            "homeTeamUnderHitPct",
+            "awayTeamAvgPointSpread"
+          ],
+          "accuracy": 0.5991983967935872,
+          "AUC": 0.5345909183511088,
+          "F1-score": 0.3102819121954936
+        },
+        {
+          "iteration": 91,
+          "features": [
+            "restDaysDiff",
+            "homeTeamLast3AvgScoreAllowed",
+            "awayTeamShortRest",
+            "isMediumSpread",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamTotalHitPct",
+            "away_moneyline",
+            "homeTeamWellRested"
+          ],
+          "accuracy": 0.5991983967935872,
+          "AUC": 0.5611146940632548,
+          "F1-score": 0.31678518634444647
+        },
+        {
+          "iteration": 22,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamAvgScore",
+            "awayTeamAvgPointSpread",
+            "isColdWeather",
+            "under_odds",
+            "awayTeamWellRested",
+            "awayTeamOverHitPct",
+            "homeTeamBlowoutPct"
+          ],
+          "accuracy": 0.5985303941215765,
+          "AUC": 0.5096429407482002,
+          "F1-score": 0.25330400746275267
+        },
+        {
+          "iteration": 96,
+          "features": [
+            "away_spread_odds",
+            "wind",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgTotalScore",
+            "div_game",
+            "awayTeamWellRested",
+            "homeTeamGamesPlayed",
+            "away_rest"
+          ],
+          "accuracy": 0.5985303941215765,
+          "AUC": 0.5181220526361568,
+          "F1-score": 0.2917031612508086
+        },
+        {
+          "iteration": 53,
+          "features": [
+            "awayTeamAvgTotal",
+            "awayTeamFavoredPct",
+            "awayTeamSpreadCoveredPct",
+            "week",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgScore",
+            "spreadSize",
+            "homeTeamTotalHitPct"
+          ],
+          "accuracy": 0.5978623914495658,
+          "AUC": 0.5442704386936404,
+          "F1-score": 0.285437046279646
+        },
+        {
+          "iteration": 84,
+          "features": [
+            "isWindy",
+            "awayTeamOverHitPct",
+            "isExtremeWeather",
+            "awayTeamLast3AvgScore",
+            "awayTeamShortRest",
+            "awayTeamAvgTotalScore",
+            "homeTeamOverHitPct",
+            "awayTeamPointDiffTrend"
+          ],
+          "accuracy": 0.5978623914495658,
+          "AUC": 0.5215730205088837,
+          "F1-score": 0.31423184324208214
+        },
+        {
+          "iteration": 41,
+          "features": [
+            "isColdWeather",
+            "awayTeamFavoredPct",
+            "homeTeamAvgTotalScore",
+            "awayTeamTotalHitPct",
+            "awayTeamLast3WinPct",
+            "awayTeamLast3AvgScoreAllowed",
+            "homeTeamFavoredPct",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.597194388777555,
+          "AUC": 0.5254251227701917,
+          "F1-score": 0.27260797925518815
+        },
+        {
+          "iteration": 85,
+          "features": [
+            "isLargeSpread",
+            "homeTeamWellRested",
+            "restDaysDiff",
+            "isColdWeather",
+            "homeTeamFavoredPct",
+            "awayTeamAvgTotalScore",
+            "awayTeamShortRest",
+            "wind"
+          ],
+          "accuracy": 0.597194388777555,
+          "AUC": 0.5517609643538509,
+          "F1-score": 0.28801537190714616
+        },
+        {
+          "iteration": 2,
+          "features": [
+            "week",
+            "away_rest",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "home_moneyline",
+            "away_moneyline",
+            "total_line",
+            "isLargeSpread"
+          ],
+          "accuracy": 0.5965263861055444,
+          "AUC": 0.5657295561198598,
+          "F1-score": 0.3024164577052799
+        },
+        {
+          "iteration": 35,
+          "features": [
+            "under_odds",
+            "home_rest",
+            "away_spread_odds",
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "homeTeamAvgScore",
+            "homeTeamPointDiffTrend",
+            "awayTeamWellRested"
+          ],
+          "accuracy": 0.5965263861055444,
+          "AUC": 0.5246242011699049,
+          "F1-score": 0.2794507564069098
+        },
+        {
+          "iteration": 43,
+          "features": [
+            "over_odds",
+            "awayTeamOverHitPct",
+            "away_spread_odds",
+            "isCloseSpread",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamGamesPlayed",
+            "awayTeamAvgPointSpread",
+            "homeTeamWellRested"
+          ],
+          "accuracy": 0.5965263861055444,
+          "AUC": 0.5119693021720292,
+          "F1-score": 0.2930877295018181
+        },
+        {
+          "iteration": 37,
+          "features": [
+            "homeTeamAvgScoreAllowed",
+            "homeTeamFavoredPct",
+            "homeTeamGamesPlayed",
+            "homeTeamWinPct",
+            "awayTeamWellRested",
+            "isWindy",
+            "home_spread_odds",
+            "awayTeamAvgTotalScore"
+          ],
+          "accuracy": 0.5958583834335338,
+          "AUC": 0.520255275377561,
+          "F1-score": 0.26168681155300244
+        },
+        {
+          "iteration": 69,
+          "features": [
+            "awayTeamOverHitPct",
+            "awayTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "awayTeamAvgPointSpread",
+            "over_odds",
+            "awayTeamAvgScoreAllowed",
+            "awayTeamShortRest",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.5951903807615231,
+          "AUC": 0.5087999021445381,
+          "F1-score": 0.2825000179207615
+        },
+        {
+          "iteration": 83,
+          "features": [
+            "under_odds",
+            "homeTeamAvgPointSpread",
+            "isColdWeather",
+            "homeTeamWellRested",
+            "over_odds",
+            "homeTeamGamesPlayed",
+            "div_game",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.5945223780895125,
+          "AUC": 0.5097283046240553,
+          "F1-score": 0.26899944665237197
+        },
+        {
+          "iteration": 57,
+          "features": [
+            "away_moneyline",
+            "season",
+            "home_spread_odds",
+            "isExtremeWeather",
+            "homeTeamShortRest",
+            "awayTeamTotalHitPct",
+            "awayTeamShortRest",
+            "temp"
+          ],
+          "accuracy": 0.591182364729459,
+          "AUC": 0.5486676673459735,
+          "F1-score": 0.32315630952664137
+        },
+        {
+          "iteration": 74,
+          "features": [
+            "restDaysDiff",
+            "awayTeamLast3AvgScore",
+            "homeTeamTotalHitPct",
+            "homeTeamLast3AvgScore",
+            "awayTeamShortRest",
+            "away_rest",
+            "homeTeamOverHitPct",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.591182364729459,
+          "AUC": 0.5023168199057384,
+          "F1-score": 0.27743278279330413
+        },
+        {
+          "iteration": 82,
+          "features": [
+            "week",
+            "homeTeamWellRested",
+            "season",
+            "away_rest",
+            "homeTeamPointDiffTrend",
+            "awayTeamTotalHitPct",
+            "homeTeamAvgTotal",
+            "homeTeamGamesPlayed"
+          ],
+          "accuracy": 0.5905143620574482,
+          "AUC": 0.5294461148584229,
+          "F1-score": 0.2798939882534635
+        },
+        {
+          "iteration": 15,
+          "features": [
+            "awayTeamOverHitPct",
+            "homeTeamAvgTotalScore",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointSpread",
+            "homeTeamAvgPointDiff",
+            "homeTeamShortRest",
+            "isColdWeather",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.5898463593854376,
+          "AUC": 0.49843729484808774,
+          "F1-score": 0.2565694275668174
+        },
+        {
+          "iteration": 89,
+          "features": [
+            "homeTeamGamesPlayed",
+            "homeTeamLast3AvgScoreAllowed",
+            "awayTeamTotalHitPct",
+            "temp",
+            "homeTeamLast3WinPct",
+            "week",
+            "home_spread_odds",
+            "awayTeamAvgPointDiff"
+          ],
+          "accuracy": 0.5898463593854376,
+          "AUC": 0.49097470472551635,
+          "F1-score": 0.2676423467832338
+        },
+        {
+          "iteration": 9,
+          "features": [
+            "homeTeamGamesPlayed",
+            "homeTeamSpreadCoveredPct",
+            "total_line",
+            "homeTeamWellRested",
+            "season",
+            "awayTeamWellRested",
+            "under_odds",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.5898463593854375,
+          "AUC": 0.5138680206135656,
+          "F1-score": 0.2985491483008039
+        },
+        {
+          "iteration": 11,
+          "features": [
+            "awayTeamAvgPointDiff",
+            "awayTeamAvgTotal",
+            "awayTeamTotalHitPct",
+            "isWindy",
+            "homeTeamTotalHitPct",
+            "homeTeamUnderHitPct",
+            "home_spread_odds",
+            "awayTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.5891783567134269,
+          "AUC": 0.5093147160710828,
+          "F1-score": 0.2735708340544059
+        },
+        {
+          "iteration": 18,
+          "features": [
+            "isMediumSpread",
+            "away_rest",
+            "awayTeamLast3AvgScore",
+            "away_spread_odds",
+            "awayTeamWellRested",
+            "over_odds",
+            "temp",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.5891783567134269,
+          "AUC": 0.5083956456801129,
+          "F1-score": 0.2335284807175567
+        },
+        {
+          "iteration": 49,
+          "features": [
+            "isColdWeather",
+            "home_rest",
+            "home_spread_odds",
+            "awayTeamAvgTotal",
+            "week",
+            "awayTeamAvgPointSpread",
+            "awayTeamWinPct",
+            "div_game"
+          ],
+          "accuracy": 0.5891783567134269,
+          "AUC": 0.49456275867790184,
+          "F1-score": 0.27334767338366334
+        },
+        {
+          "iteration": 5,
+          "features": [
+            "awayTeamBlowoutPct",
+            "homeTeamWellRested",
+            "homeTeamAvgScore",
+            "homeTeamCloseGamePct",
+            "temp",
+            "week",
+            "awayTeamLast3AvgScore",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.5885103540414162,
+          "AUC": 0.5041502045361795,
+          "F1-score": 0.26965414607655175
+        },
+        {
+          "iteration": 80,
+          "features": [
+            "temp",
+            "isColdWeather",
+            "awayTeamAvgPointDiff",
+            "homeTeamShortRest",
+            "awayTeamOverHitPct",
+            "awayTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct"
+          ],
+          "accuracy": 0.5885103540414162,
+          "AUC": 0.5022846186362527,
+          "F1-score": 0.2707350063312996
+        },
+        {
+          "iteration": 34,
+          "features": [
+            "home_rest",
+            "awayTeamWellRested",
+            "awayTeamAvgScore",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgPointDiff",
+            "homeTeamGamesPlayed",
+            "isMediumSpread",
+            "awayTeamLast3WinPct"
+          ],
+          "accuracy": 0.5865063460253842,
+          "AUC": 0.5029129653687766,
+          "F1-score": 0.27056936054560277
+        },
+        {
+          "iteration": 46,
+          "features": [
+            "total_line",
+            "wind",
+            "awayTeamAvgPointDiff",
+            "awayTeamUnderHitPct",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamFavoredPct",
+            "homeTeamAvgTotal",
+            "awayTeamBlowoutPct"
+          ],
+          "accuracy": 0.5838343353373414,
+          "AUC": 0.504612547827323,
+          "F1-score": 0.2531153154430372
+        },
+        {
+          "iteration": 25,
+          "features": [
+            "homeTeamOverHitPct",
+            "awayTeamGamesPlayed",
+            "away_spread_odds",
+            "homeTeamWinPct",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct",
+            "total_line",
+            "isColdWeather"
+          ],
+          "accuracy": 0.5811623246492986,
+          "AUC": 0.4815909931089211,
+          "F1-score": 0.24016568642839334
+        },
+        {
+          "iteration": 3,
+          "features": [
+            "homeTeamGamesPlayed",
+            "away_spread_odds",
+            "homeTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct",
+            "homeTeamUnderHitPct",
+            "awayTeamTotalHitPct",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.5798263193052772,
+          "AUC": 0.5076079361953397,
+          "F1-score": 0.22780800398128917
+        },
+        {
+          "iteration": 73,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointDiff",
+            "awayTeamTotalHitPct",
+            "awayTeamCloseGamePct",
+            "homeTeamFavoredPct",
+            "div_game",
+            "home_rest"
+          ],
+          "accuracy": 0.5791583166332664,
+          "AUC": 0.47625593534979577,
+          "F1-score": 0.2461056226876405
+        },
+        {
+          "iteration": 64,
+          "features": [
+            "home_spread_odds",
+            "isExtremeWeather",
+            "season",
+            "home_rest",
+            "awayTeamPointDiffTrend",
+            "isColdWeather",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgScore"
+          ],
+          "accuracy": 0.5744822979291917,
+          "AUC": 0.4533174998689753,
+          "F1-score": 0.24108142404154428
+        },
+        {
+          "iteration": 60,
+          "features": [
+            "homeTeamLast3WinPct",
+            "awayTeamAvgPointDiff",
+            "homeTeamTotalHitPct",
+            "homeTeamWinPct",
+            "awayTeamUnderHitPct",
+            "under_odds",
+            "awayTeamAvgScore",
+            "homeTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.5731462925851704,
+          "AUC": 0.4770929881419745,
+          "F1-score": 0.24195406455502166
+        }
+      ]
+    },
+    {
+      "model": "Totals",
+      "target": "overHit",
+      "feature_file": "best_features_totals.txt",
+      "best_features": [
+        "awayTeamUnderHitPct",
+        "away_rest",
+        "awayTeamPointDiffTrend",
+        "isExtremeWeather",
+        "awayTeamLast3AvgScore",
+        "homeTeamWinPct",
+        "homeTeamTotalHitPct",
+        "homeTeamBlowoutPct"
+      ],
+      "best_score": 0.5470941883767535,
+      "accuracy": 0.4826666666666667,
+      "mean_probability": 0.48746497081115564,
+      "actual_rate": 0.488,
+      "scores_list": [
+        {
+          "iteration": 78,
+          "features": [
+            "awayTeamUnderHitPct",
+            "away_rest",
+            "awayTeamPointDiffTrend",
+            "isExtremeWeather",
+            "awayTeamLast3AvgScore",
+            "homeTeamWinPct",
+            "homeTeamTotalHitPct",
+            "homeTeamBlowoutPct"
+          ],
+          "accuracy": 0.5470941883767535,
+          "AUC": 0.5667786508661686,
+          "F1-score": 0.5249555473290006
+        },
+        {
+          "iteration": 94,
+          "features": [
+            "homeTeamLast3AvgScoreAllowed",
+            "homeTeamTotalHitPct",
+            "awayTeamUnderHitPct",
+            "isMediumSpread",
+            "homeTeamPointDiffTrend",
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "wind"
+          ],
+          "accuracy": 0.5390781563126253,
+          "AUC": 0.5466487363387978,
+          "F1-score": 0.5251955284675628
+        },
+        {
+          "iteration": 61,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamBlowoutPct",
+            "isWindy",
+            "isCloseSpread",
+            "homeTeamWinPct",
+            "awayTeamWellRested",
+            "wind",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.5390781563126252,
+          "AUC": 0.5504449925377627,
+          "F1-score": 0.5266308414393578
+        },
+        {
+          "iteration": 66,
+          "features": [
+            "homeTeamFavoredPct",
+            "div_game",
+            "spreadSize",
+            "homeTeamLast3AvgScoreAllowed",
+            "homeTeamCloseGamePct",
+            "awayTeamAvgScore",
+            "homeTeamUnderHitPct",
+            "awayTeamAvgPointSpread"
+          ],
+          "accuracy": 0.531062124248497,
+          "AUC": 0.5422021122736856,
+          "F1-score": 0.5237186548305579
+        },
+        {
+          "iteration": 28,
+          "features": [
+            "homeTeamAvgPointDiff",
+            "homeTeamOverHitPct",
+            "isLargeSpread",
+            "awayTeamUnderHitPct",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamAvgTotalScore",
+            "awayTeamShortRest"
+          ],
+          "accuracy": 0.5297261189044756,
+          "AUC": 0.5309658318650269,
+          "F1-score": 0.5194321300700478
+        },
+        {
+          "iteration": 13,
+          "features": [
+            "awayTeamAvgTotalScore",
+            "homeTeamUnderHitPct",
+            "restDaysDiff",
+            "homeTeamLast3AvgScoreAllowed",
+            "spreadSize",
+            "away_spread_odds",
+            "season",
+            "awayTeamPointDiffTrend"
+          ],
+          "accuracy": 0.5283901135604542,
+          "AUC": 0.5445053427834063,
+          "F1-score": 0.508236637103114
+        },
+        {
+          "iteration": 72,
+          "features": [
+            "awayTeamOverHitPct",
+            "homeTeamWinPct",
+            "awayTeamLast3WinPct",
+            "awayTeamShortRest",
+            "homeTeamBlowoutPct",
+            "awayTeamAvgPointSpread",
+            "isExtremeWeather",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.5257181028724115,
+          "AUC": 0.5300348193652419,
+          "F1-score": 0.5149927561819495
+        },
+        {
+          "iteration": 51,
+          "features": [
+            "awayTeamSpreadCoveredPct",
+            "away_moneyline",
+            "awayTeamUnderHitPct",
+            "awayTeamPointDiffTrend",
+            "homeTeamFavoredPct",
+            "homeTeamBlowoutPct",
+            "isCloseSpread",
+            "under_odds"
+          ],
+          "accuracy": 0.5250501002004008,
+          "AUC": 0.5433361293988014,
+          "F1-score": 0.5163294189067535
+        },
+        {
+          "iteration": 56,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamBlowoutPct",
+            "homeTeamLast3AvgScore",
+            "awayTeamAvgTotalScore",
+            "homeTeamFavoredPct",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "isExtremeWeather"
+          ],
+          "accuracy": 0.5250501002004008,
+          "AUC": 0.5285509845424373,
+          "F1-score": 0.5095294897282969
+        },
+        {
+          "iteration": 60,
+          "features": [
+            "homeTeamLast3WinPct",
+            "awayTeamAvgPointDiff",
+            "homeTeamTotalHitPct",
+            "homeTeamWinPct",
+            "awayTeamUnderHitPct",
+            "under_odds",
+            "awayTeamAvgScore",
+            "homeTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.5250501002004008,
+          "AUC": 0.52281549582872,
+          "F1-score": 0.5099274614612582
+        },
+        {
+          "iteration": 67,
+          "features": [
+            "homeTeamPointDiffTrend",
+            "awayTeamUnderHitPct",
+            "isExtremeWeather",
+            "away_moneyline",
+            "over_odds",
+            "homeTeamShortRest",
+            "awayTeamWinPct",
+            "away_rest"
+          ],
+          "accuracy": 0.5223780895123581,
+          "AUC": 0.5304288345532844,
+          "F1-score": 0.5058819452604503
+        },
+        {
+          "iteration": 75,
+          "features": [
+            "awayTeamSpreadCoveredPct",
+            "homeTeamPointDiffTrend",
+            "homeTeamFavoredPct",
+            "restDaysDiff",
+            "spread_line",
+            "homeTeamBlowoutPct",
+            "awayTeamCloseGamePct",
+            "week"
+          ],
+          "accuracy": 0.5217100868403474,
+          "AUC": 0.5185636672870592,
+          "F1-score": 0.5077643749352546
+        },
+        {
+          "iteration": 36,
+          "features": [
+            "week",
+            "homeTeamAvgPointSpread",
+            "home_rest",
+            "isCloseSpread",
+            "awayTeamAvgTotal",
+            "awayTeamAvgTotalScore",
+            "div_game",
+            "homeTeamAvgTotalScore"
+          ],
+          "accuracy": 0.5197060788243153,
+          "AUC": 0.5222025802136784,
+          "F1-score": 0.5068332367971087
+        },
+        {
+          "iteration": 24,
+          "features": [
+            "spread_line",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointSpread",
+            "away_moneyline",
+            "over_odds",
+            "isWindy",
+            "homeTeamAvgScoreAllowed",
+            "homeTeamShortRest"
+          ],
+          "accuracy": 0.5190380761523046,
+          "AUC": 0.5206592354736875,
+          "F1-score": 0.5012550807267816
+        },
+        {
+          "iteration": 65,
+          "features": [
+            "homeTeamOverHitPct",
+            "homeTeamGamesPlayed",
+            "season",
+            "away_moneyline",
+            "awayTeamUnderHitPct",
+            "home_rest",
+            "homeTeamAvgPointDiff",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.5190380761523046,
+          "AUC": 0.5218019474157808,
+          "F1-score": 0.5027813906492028
+        },
+        {
+          "iteration": 42,
+          "features": [
+            "isCloseSpread",
+            "homeTeamBlowoutPct",
+            "home_rest",
+            "awayTeamCloseGamePct",
+            "week",
+            "away_spread_odds",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamLast3AvgScore"
+          ],
+          "accuracy": 0.5163660654642618,
+          "AUC": 0.5217591579824941,
+          "F1-score": 0.49297356937073694
+        },
+        {
+          "iteration": 95,
+          "features": [
+            "isWindy",
+            "awayTeamWinPct",
+            "isCloseSpread",
+            "homeTeamOverHitPct",
+            "awayTeamAvgTotal",
+            "away_moneyline",
+            "isColdWeather",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.515698062792251,
+          "AUC": 0.527911486360128,
+          "F1-score": 0.502323603730983
+        },
+        {
+          "iteration": 21,
+          "features": [
+            "awayTeamAvgTotal",
+            "homeTeamTotalHitPct",
+            "over_odds",
+            "awayTeamCloseGamePct",
+            "homeTeamAvgTotalScore",
+            "wind",
+            "homeTeamGamesPlayed",
+            "spread_line"
+          ],
+          "accuracy": 0.5150300601202404,
+          "AUC": 0.5083575488145741,
+          "F1-score": 0.49649874374808306
+        },
+        {
+          "iteration": 81,
+          "features": [
+            "homeTeamLast3AvgScoreAllowed",
+            "isMediumSpread",
+            "homeTeamAvgPointDiff",
+            "homeTeamWinPct",
+            "temp",
+            "homeTeamUnderHitPct",
+            "awayTeamTotalHitPct",
+            "spread_line"
+          ],
+          "accuracy": 0.5150300601202403,
+          "AUC": 0.526939950236318,
+          "F1-score": 0.5056218847367983
+        },
+        {
+          "iteration": 16,
+          "features": [
+            "isColdWeather",
+            "awayTeamCloseGamePct",
+            "awayTeamWinPct",
+            "div_game",
+            "homeTeamWinPct",
+            "homeTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.5136940547762191,
+          "AUC": 0.5123777294914964,
+          "F1-score": 0.5002184550927465
+        },
+        {
+          "iteration": 29,
+          "features": [
+            "awayTeamShortRest",
+            "homeTeamWinPct",
+            "isMediumSpread",
+            "season",
+            "home_spread_odds",
+            "homeTeamAvgScore",
+            "away_moneyline",
+            "homeTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.5130260521042084,
+          "AUC": 0.513383854730923,
+          "F1-score": 0.48924066139605477
+        },
+        {
+          "iteration": 79,
+          "features": [
+            "awayTeamAvgTotalScore",
+            "homeTeamAvgPointDiff",
+            "temp",
+            "away_moneyline",
+            "home_moneyline",
+            "homeTeamWinPct",
+            "awayTeamGamesPlayed",
+            "homeTeamOverHitPct"
+          ],
+          "accuracy": 0.5130260521042084,
+          "AUC": 0.5226727555291326,
+          "F1-score": 0.5021196834359235
+        },
+        {
+          "iteration": 5,
+          "features": [
+            "awayTeamBlowoutPct",
+            "homeTeamWellRested",
+            "homeTeamAvgScore",
+            "homeTeamCloseGamePct",
+            "temp",
+            "week",
+            "awayTeamLast3AvgScore",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.5123580494321978,
+          "AUC": 0.5204260576063894,
+          "F1-score": 0.48659374659092
+        },
+        {
+          "iteration": 19,
+          "features": [
+            "awayTeamBlowoutPct",
+            "homeTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "home_spread_odds",
+            "awayTeamAvgScoreAllowed",
+            "isExtremeWeather",
+            "isCloseSpread",
+            "homeTeamGamesPlayed"
+          ],
+          "accuracy": 0.5123580494321976,
+          "AUC": 0.5215809873500773,
+          "F1-score": 0.5087990303727367
+        },
+        {
+          "iteration": 26,
+          "features": [
+            "isCloseSpread",
+            "div_game",
+            "isLargeSpread",
+            "awayTeamLast3AvgScore",
+            "awayTeamAvgTotal",
+            "homeTeamLast3AvgScoreAllowed",
+            "isMediumSpread",
+            "isColdWeather"
+          ],
+          "accuracy": 0.5123580494321976,
+          "AUC": 0.5153191033484331,
+          "F1-score": 0.49527375434782517
+        },
+        {
+          "iteration": 70,
+          "features": [
+            "awayTeamAvgScoreAllowed",
+            "awayTeamAvgPointSpread",
+            "home_moneyline",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "spread_line",
+            "homeTeamAvgTotal",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.5123580494321976,
+          "AUC": 0.5321588897272126,
+          "F1-score": 0.4975926647625057
+        },
+        {
+          "iteration": 91,
+          "features": [
+            "restDaysDiff",
+            "homeTeamLast3AvgScoreAllowed",
+            "awayTeamShortRest",
+            "isMediumSpread",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamTotalHitPct",
+            "away_moneyline",
+            "homeTeamWellRested"
+          ],
+          "accuracy": 0.5110220440881763,
+          "AUC": 0.5184530275882869,
+          "F1-score": 0.4919571625088423
+        },
+        {
+          "iteration": 4,
+          "features": [
+            "restDaysDiff",
+            "awayTeamAvgTotalScore",
+            "isMediumSpread",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamCloseGamePct",
+            "homeTeamPointDiffTrend",
+            "awayTeamWellRested",
+            "spread_line"
+          ],
+          "accuracy": 0.5103540414161657,
+          "AUC": 0.5139324880195787,
+          "F1-score": 0.49209934174922915
+        },
+        {
+          "iteration": 10,
+          "features": [
+            "homeTeamFavoredPct",
+            "isColdWeather",
+            "awayTeamOverHitPct",
+            "restDaysDiff",
+            "homeTeamAvgScoreAllowed",
+            "wind",
+            "isExtremeWeather",
+            "awayTeamAvgScore"
+          ],
+          "accuracy": 0.5103540414161657,
+          "AUC": 0.50348367993136,
+          "F1-score": 0.49875365716776243
+        },
+        {
+          "iteration": 22,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamAvgScore",
+            "awayTeamAvgPointSpread",
+            "isColdWeather",
+            "under_odds",
+            "awayTeamWellRested",
+            "awayTeamOverHitPct",
+            "homeTeamBlowoutPct"
+          ],
+          "accuracy": 0.5103540414161656,
+          "AUC": 0.518733656720379,
+          "F1-score": 0.4980513013803667
+        },
+        {
+          "iteration": 69,
+          "features": [
+            "awayTeamOverHitPct",
+            "awayTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "awayTeamAvgPointSpread",
+            "over_odds",
+            "awayTeamAvgScoreAllowed",
+            "awayTeamShortRest",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.509686038744155,
+          "AUC": 0.5068007265140423,
+          "F1-score": 0.49541812563931614
+        },
+        {
+          "iteration": 97,
+          "features": [
+            "under_odds",
+            "homeTeamAvgTotal",
+            "awayTeamAvgScoreAllowed",
+            "awayTeamBlowoutPct",
+            "week",
+            "homeTeamGamesPlayed",
+            "spreadSize",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.509686038744155,
+          "AUC": 0.5089741848005814,
+          "F1-score": 0.49653708948777536
+        },
+        {
+          "iteration": 37,
+          "features": [
+            "homeTeamAvgScoreAllowed",
+            "homeTeamFavoredPct",
+            "homeTeamGamesPlayed",
+            "homeTeamWinPct",
+            "awayTeamWellRested",
+            "isWindy",
+            "home_spread_odds",
+            "awayTeamAvgTotalScore"
+          ],
+          "accuracy": 0.5090180360721442,
+          "AUC": 0.502387338796326,
+          "F1-score": 0.4988173067446368
+        },
+        {
+          "iteration": 82,
+          "features": [
+            "week",
+            "homeTeamWellRested",
+            "season",
+            "away_rest",
+            "homeTeamPointDiffTrend",
+            "awayTeamTotalHitPct",
+            "homeTeamAvgTotal",
+            "homeTeamGamesPlayed"
+          ],
+          "accuracy": 0.5090180360721442,
+          "AUC": 0.518482333260414,
+          "F1-score": 0.48928532021864335
+        },
+        {
+          "iteration": 93,
+          "features": [
+            "restDaysDiff",
+            "awayTeamAvgTotalScore",
+            "homeTeamAvgPointSpread",
+            "season",
+            "homeTeamCloseGamePct",
+            "homeTeamAvgTotalScore",
+            "isCloseSpread",
+            "away_moneyline"
+          ],
+          "accuracy": 0.5090180360721442,
+          "AUC": 0.5097242436237802,
+          "F1-score": 0.48904848529229444
+        },
+        {
+          "iteration": 96,
+          "features": [
+            "away_spread_odds",
+            "wind",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgTotalScore",
+            "div_game",
+            "awayTeamWellRested",
+            "homeTeamGamesPlayed",
+            "away_rest"
+          ],
+          "accuracy": 0.5090180360721442,
+          "AUC": 0.5107903520942547,
+          "F1-score": 0.4871205834400478
+        },
+        {
+          "iteration": 92,
+          "features": [
+            "awayTeamLast3AvgScore",
+            "spreadSize",
+            "spread_line",
+            "isExtremeWeather",
+            "awayTeamAvgScore",
+            "homeTeamBlowoutPct",
+            "isLargeSpread",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.5083500334001335,
+          "AUC": 0.5068994258888876,
+          "F1-score": 0.4964658940227949
+        },
+        {
+          "iteration": 8,
+          "features": [
+            "homeTeamSpreadCoveredPct",
+            "awayTeamLast3WinPct",
+            "awayTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct",
+            "home_spread_odds",
+            "home_moneyline",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.5063460253841016,
+          "AUC": 0.5020363450480374,
+          "F1-score": 0.4901332172696491
+        },
+        {
+          "iteration": 47,
+          "features": [
+            "homeTeamAvgTotal",
+            "awayTeamAvgPointDiff",
+            "awayTeamUnderHitPct",
+            "homeTeamLast3WinPct",
+            "awayTeamBlowoutPct",
+            "homeTeamWinPct",
+            "awayTeamWinPct",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.5056780227120908,
+          "AUC": 0.5086469967760092,
+          "F1-score": 0.4889904149163409
+        },
+        {
+          "iteration": 58,
+          "features": [
+            "home_spread_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamFavoredPct",
+            "temp",
+            "homeTeamAvgTotalScore",
+            "div_game",
+            "home_moneyline"
+          ],
+          "accuracy": 0.5056780227120908,
+          "AUC": 0.5200219503953845,
+          "F1-score": 0.49710918203501997
+        },
+        {
+          "iteration": 45,
+          "features": [
+            "div_game",
+            "awayTeamGamesPlayed",
+            "homeTeamAvgPointDiff",
+            "over_odds",
+            "isExtremeWeather",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct",
+            "homeTeamWinPct"
+          ],
+          "accuracy": 0.5050100200400801,
+          "AUC": 0.49828192132027205,
+          "F1-score": 0.4842499920273031
+        },
+        {
+          "iteration": 2,
+          "features": [
+            "week",
+            "away_rest",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "home_moneyline",
+            "away_moneyline",
+            "total_line",
+            "isLargeSpread"
+          ],
+          "accuracy": 0.5043420173680694,
+          "AUC": 0.5128743984986898,
+          "F1-score": 0.48493673711501084
+        },
+        {
+          "iteration": 27,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgScore",
+            "awayTeamWinPct",
+            "homeTeamAvgTotal",
+            "awayTeamWellRested",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "week"
+          ],
+          "accuracy": 0.5043420173680694,
+          "AUC": 0.5037186079231666,
+          "F1-score": 0.4860669944256563
+        },
+        {
+          "iteration": 14,
+          "features": [
+            "home_spread_odds",
+            "awayTeamOverHitPct",
+            "homeTeamAvgPointDiff",
+            "homeTeamCloseGamePct",
+            "isLargeSpread",
+            "week",
+            "isColdWeather",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.5036740146960588,
+          "AUC": 0.4944053247437408,
+          "F1-score": 0.49271225358181886
+        },
+        {
+          "iteration": 44,
+          "features": [
+            "awayTeamBlowoutPct",
+            "over_odds",
+            "spreadSize",
+            "awayTeamAvgPointSpread",
+            "total_line",
+            "homeTeamWellRested",
+            "away_rest",
+            "home_spread_odds"
+          ],
+          "accuracy": 0.5036740146960588,
+          "AUC": 0.4976782177571157,
+          "F1-score": 0.491938817493351
+        },
+        {
+          "iteration": 71,
+          "features": [
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "homeTeamAvgTotalScore",
+            "home_spread_odds",
+            "isExtremeWeather",
+            "awayTeamUnderHitPct",
+            "isColdWeather",
+            "homeTeamAvgScore"
+          ],
+          "accuracy": 0.5036740146960588,
+          "AUC": 0.5023127474253379,
+          "F1-score": 0.4868837816095566
+        },
+        {
+          "iteration": 9,
+          "features": [
+            "homeTeamGamesPlayed",
+            "homeTeamSpreadCoveredPct",
+            "total_line",
+            "homeTeamWellRested",
+            "season",
+            "awayTeamWellRested",
+            "under_odds",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.503006012024048,
+          "AUC": 0.5069407199397333,
+          "F1-score": 0.47251625731041474
+        },
+        {
+          "iteration": 15,
+          "features": [
+            "awayTeamOverHitPct",
+            "homeTeamAvgTotalScore",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointSpread",
+            "homeTeamAvgPointDiff",
+            "homeTeamShortRest",
+            "isColdWeather",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.503006012024048,
+          "AUC": 0.5169140780532175,
+          "F1-score": 0.4841464981379478
+        },
+        {
+          "iteration": 86,
+          "features": [
+            "isExtremeWeather",
+            "awayTeamShortRest",
+            "awayTeamWinPct",
+            "awayTeamLast3AvgScore",
+            "homeTeamWinPct",
+            "restDaysDiff",
+            "awayTeamOverHitPct",
+            "homeTeamCloseGamePct"
+          ],
+          "accuracy": 0.503006012024048,
+          "AUC": 0.49980371994518985,
+          "F1-score": 0.48083907422512673
+        },
+        {
+          "iteration": 11,
+          "features": [
+            "awayTeamAvgPointDiff",
+            "awayTeamAvgTotal",
+            "awayTeamTotalHitPct",
+            "isWindy",
+            "homeTeamTotalHitPct",
+            "homeTeamUnderHitPct",
+            "home_spread_odds",
+            "awayTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.5023380093520374,
+          "AUC": 0.4955597000488112,
+          "F1-score": 0.4882385568929584
+        },
+        {
+          "iteration": 48,
+          "features": [
+            "awayTeamWinPct",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamGamesPlayed",
+            "awayTeamBlowoutPct",
+            "isWindy",
+            "awayTeamLast3AvgScore",
+            "home_spread_odds",
+            "spread_line"
+          ],
+          "accuracy": 0.5023380093520374,
+          "AUC": 0.5085660787075067,
+          "F1-score": 0.48252514294933774
+        },
+        {
+          "iteration": 7,
+          "features": [
+            "homeTeamAvgTotal",
+            "total_line",
+            "awayTeamLast3WinPct",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotal",
+            "over_odds",
+            "awayTeamAvgScoreAllowed",
+            "isMediumSpread"
+          ],
+          "accuracy": 0.5023380093520373,
+          "AUC": 0.4992387097902306,
+          "F1-score": 0.47354272675023346
+        },
+        {
+          "iteration": 62,
+          "features": [
+            "awayTeamAvgScore",
+            "awayTeamPointDiffTrend",
+            "away_moneyline",
+            "away_rest",
+            "homeTeamLast3AvgScore",
+            "isWindy",
+            "homeTeamAvgScore",
+            "awayTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.5023380093520373,
+          "AUC": 0.49181131727340127,
+          "F1-score": 0.49004520588514694
+        },
+        {
+          "iteration": 25,
+          "features": [
+            "homeTeamOverHitPct",
+            "awayTeamGamesPlayed",
+            "away_spread_odds",
+            "homeTeamWinPct",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct",
+            "total_line",
+            "isColdWeather"
+          ],
+          "accuracy": 0.5016700066800267,
+          "AUC": 0.5084701045043937,
+          "F1-score": 0.47831801553531905
+        },
+        {
+          "iteration": 100,
+          "features": [
+            "div_game",
+            "total_line",
+            "awayTeamLast3AvgScore",
+            "away_moneyline",
+            "isExtremeWeather",
+            "homeTeamWinPct",
+            "home_rest",
+            "restDaysDiff"
+          ],
+          "accuracy": 0.5016700066800267,
+          "AUC": 0.49716560644361635,
+          "F1-score": 0.48600961183013597
+        },
+        {
+          "iteration": 49,
+          "features": [
+            "isColdWeather",
+            "home_rest",
+            "home_spread_odds",
+            "awayTeamAvgTotal",
+            "week",
+            "awayTeamAvgPointSpread",
+            "awayTeamWinPct",
+            "div_game"
+          ],
+          "accuracy": 0.501002004008016,
+          "AUC": 0.49466682651860583,
+          "F1-score": 0.48822272932872063
+        },
+        {
+          "iteration": 54,
+          "features": [
+            "homeTeamAvgTotal",
+            "isCloseSpread",
+            "awayTeamWinPct",
+            "awayTeamShortRest",
+            "isColdWeather",
+            "homeTeamWellRested",
+            "away_spread_odds",
+            "total_line"
+          ],
+          "accuracy": 0.501002004008016,
+          "AUC": 0.4939934869119003,
+          "F1-score": 0.48584691981273204
+        },
+        {
+          "iteration": 74,
+          "features": [
+            "restDaysDiff",
+            "awayTeamLast3AvgScore",
+            "homeTeamTotalHitPct",
+            "homeTeamLast3AvgScore",
+            "awayTeamShortRest",
+            "away_rest",
+            "homeTeamOverHitPct",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.5003340013360053,
+          "AUC": 0.5024139880202402,
+          "F1-score": 0.4784400065776251
+        },
+        {
+          "iteration": 33,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgPointSpread",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamGamesPlayed",
+            "homeTeamPointDiffTrend",
+            "awayTeamAvgPointDiff",
+            "home_rest",
+            "under_odds"
+          ],
+          "accuracy": 0.49966599866399464,
+          "AUC": 0.4850358536283703,
+          "F1-score": 0.48356670630132065
+        },
+        {
+          "iteration": 59,
+          "features": [
+            "homeTeamOverHitPct",
+            "awayTeamLast3WinPct",
+            "awayTeamShortRest",
+            "isWindy",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamWellRested",
+            "home_moneyline",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.49899799599198397,
+          "AUC": 0.4837591886962233,
+          "F1-score": 0.48763194409801325
+        },
+        {
+          "iteration": 20,
+          "features": [
+            "awayTeamAvgPointSpread",
+            "away_moneyline",
+            "homeTeamTotalHitPct",
+            "awayTeamLast3WinPct",
+            "over_odds",
+            "isCloseSpread",
+            "homeTeamShortRest",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.49832999331997324,
+          "AUC": 0.5017628492105538,
+          "F1-score": 0.48713094608917656
+        },
+        {
+          "iteration": 30,
+          "features": [
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotalScore",
+            "spread_line",
+            "home_spread_odds",
+            "homeTeamLast3WinPct",
+            "awayTeamOverHitPct",
+            "away_spread_odds",
+            "season"
+          ],
+          "accuracy": 0.49832999331997324,
+          "AUC": 0.4901622106543488,
+          "F1-score": 0.4995664235239054
+        },
+        {
+          "iteration": 38,
+          "features": [
+            "home_rest",
+            "under_odds",
+            "homeTeamUnderHitPct",
+            "awayTeamAvgTotal",
+            "restDaysDiff",
+            "spread_line",
+            "total_line",
+            "awayTeamLast3AvgScore"
+          ],
+          "accuracy": 0.49832999331997324,
+          "AUC": 0.4875331722743405,
+          "F1-score": 0.4757809861533266
+        },
+        {
+          "iteration": 53,
+          "features": [
+            "awayTeamAvgTotal",
+            "awayTeamFavoredPct",
+            "awayTeamSpreadCoveredPct",
+            "week",
+            "homeTeamLast3WinPct",
+            "homeTeamAvgScore",
+            "spreadSize",
+            "homeTeamTotalHitPct"
+          ],
+          "accuracy": 0.49832999331997324,
+          "AUC": 0.49642622663524355,
+          "F1-score": 0.4877622633822809
+        },
+        {
+          "iteration": 76,
+          "features": [
+            "awayTeamWellRested",
+            "homeTeamUnderHitPct",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgTotalScore",
+            "spreadSize",
+            "homeTeamTotalHitPct",
+            "week",
+            "awayTeamAvgPointSpread"
+          ],
+          "accuracy": 0.49832999331997324,
+          "AUC": 0.506934771996652,
+          "F1-score": 0.4847076159081622
+        },
+        {
+          "iteration": 99,
+          "features": [
+            "wind",
+            "isExtremeWeather",
+            "away_moneyline",
+            "homeTeamLast3AvgScore",
+            "awayTeamAvgTotal",
+            "away_spread_odds",
+            "awayTeamAvgScore",
+            "season"
+          ],
+          "accuracy": 0.4983299933199732,
+          "AUC": 0.5087974702800232,
+          "F1-score": 0.4866828910066512
+        },
+        {
+          "iteration": 39,
+          "features": [
+            "awayTeamGamesPlayed",
+            "homeTeamAvgScore",
+            "awayTeamAvgPointDiff",
+            "homeTeamAvgPointSpread",
+            "isLargeSpread",
+            "week",
+            "awayTeamWellRested",
+            "homeTeamAvgPointDiff"
+          ],
+          "accuracy": 0.4976619906479626,
+          "AUC": 0.5040566180935033,
+          "F1-score": 0.4874912545367091
+        },
+        {
+          "iteration": 98,
+          "features": [
+            "awayTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "isLargeSpread",
+            "isExtremeWeather",
+            "restDaysDiff",
+            "awayTeamAvgPointDiff",
+            "awayTeamWinPct",
+            "spreadSize"
+          ],
+          "accuracy": 0.4976619906479626,
+          "AUC": 0.4938535632431648,
+          "F1-score": 0.48986876250042055
+        },
+        {
+          "iteration": 83,
+          "features": [
+            "under_odds",
+            "homeTeamAvgPointSpread",
+            "isColdWeather",
+            "homeTeamWellRested",
+            "over_odds",
+            "homeTeamGamesPlayed",
+            "div_game",
+            "homeTeamPointDiffTrend"
+          ],
+          "accuracy": 0.4969939879759519,
+          "AUC": 0.48422369612985516,
+          "F1-score": 0.47670021254926914
+        },
+        {
+          "iteration": 89,
+          "features": [
+            "homeTeamGamesPlayed",
+            "homeTeamLast3AvgScoreAllowed",
+            "awayTeamTotalHitPct",
+            "temp",
+            "homeTeamLast3WinPct",
+            "week",
+            "home_spread_odds",
+            "awayTeamAvgPointDiff"
+          ],
+          "accuracy": 0.4969939879759519,
+          "AUC": 0.49595520131836723,
+          "F1-score": 0.48106746276312556
+        },
+        {
+          "iteration": 52,
+          "features": [
+            "homeTeamCloseGamePct",
+            "homeTeamAvgTotal",
+            "over_odds",
+            "homeTeamShortRest",
+            "under_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamFavoredPct",
+            "temp"
+          ],
+          "accuracy": 0.49632598530394123,
+          "AUC": 0.48685645849785636,
+          "F1-score": 0.47624438497017696
+        },
+        {
+          "iteration": 6,
+          "features": [
+            "week",
+            "away_rest",
+            "awayTeamAvgScoreAllowed",
+            "under_odds",
+            "awayTeamAvgScore",
+            "homeTeamWellRested",
+            "isExtremeWeather",
+            "awayTeamSpreadCoveredPct"
+          ],
+          "accuracy": 0.4956579826319305,
+          "AUC": 0.48696445466637045,
+          "F1-score": 0.47663571726408716
+        },
+        {
+          "iteration": 23,
+          "features": [
+            "isLargeSpread",
+            "homeTeamAvgPointDiff",
+            "temp",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamLast3AvgScore",
+            "wind",
+            "awayTeamAvgTotal",
+            "homeTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.4956579826319305,
+          "AUC": 0.4984059305854838,
+          "F1-score": 0.47209152936021276
+        },
+        {
+          "iteration": 34,
+          "features": [
+            "home_rest",
+            "awayTeamWellRested",
+            "awayTeamAvgScore",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgPointDiff",
+            "homeTeamGamesPlayed",
+            "isMediumSpread",
+            "awayTeamLast3WinPct"
+          ],
+          "accuracy": 0.4949899799599198,
+          "AUC": 0.503589995215603,
+          "F1-score": 0.4831352787937568
+        },
+        {
+          "iteration": 46,
+          "features": [
+            "total_line",
+            "wind",
+            "awayTeamAvgPointDiff",
+            "awayTeamUnderHitPct",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamFavoredPct",
+            "homeTeamAvgTotal",
+            "awayTeamBlowoutPct"
+          ],
+          "accuracy": 0.4943219772879091,
+          "AUC": 0.4817928403610314,
+          "F1-score": 0.4692892966618678
+        },
+        {
+          "iteration": 50,
+          "features": [
+            "awayTeamTotalHitPct",
+            "div_game",
+            "homeTeamShortRest",
+            "homeTeamWinPct",
+            "homeTeamAvgScoreAllowed",
+            "awayTeamCloseGamePct",
+            "wind",
+            "awayTeamAvgTotalScore"
+          ],
+          "accuracy": 0.4936539746158985,
+          "AUC": 0.49258425327772953,
+          "F1-score": 0.4869693599970704
+        },
+        {
+          "iteration": 43,
+          "features": [
+            "over_odds",
+            "awayTeamOverHitPct",
+            "away_spread_odds",
+            "isCloseSpread",
+            "homeTeamSpreadCoveredPct",
+            "awayTeamGamesPlayed",
+            "awayTeamAvgPointSpread",
+            "homeTeamWellRested"
+          ],
+          "accuracy": 0.4923179692718771,
+          "AUC": 0.48569549400243134,
+          "F1-score": 0.48158607565170747
+        },
+        {
+          "iteration": 64,
+          "features": [
+            "home_spread_odds",
+            "isExtremeWeather",
+            "season",
+            "home_rest",
+            "awayTeamPointDiffTrend",
+            "isColdWeather",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgScore"
+          ],
+          "accuracy": 0.4923179692718771,
+          "AUC": 0.5092613395666908,
+          "F1-score": 0.47050764839577125
+        },
+        {
+          "iteration": 90,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "awayTeamUnderHitPct",
+            "awayTeamAvgTotal",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgPointDiff",
+            "away_spread_odds",
+            "week",
+            "restDaysDiff"
+          ],
+          "accuracy": 0.4923179692718771,
+          "AUC": 0.49293049838585506,
+          "F1-score": 0.4926568722661184
+        },
+        {
+          "iteration": 85,
+          "features": [
+            "isLargeSpread",
+            "homeTeamWellRested",
+            "restDaysDiff",
+            "isColdWeather",
+            "homeTeamFavoredPct",
+            "awayTeamAvgTotalScore",
+            "awayTeamShortRest",
+            "wind"
+          ],
+          "accuracy": 0.4916499665998664,
+          "AUC": 0.49487475753515664,
+          "F1-score": 0.4763647152199954
+        },
+        {
+          "iteration": 31,
+          "features": [
+            "div_game",
+            "home_spread_odds",
+            "awayTeamWellRested",
+            "homeTeamAvgScore",
+            "isMediumSpread",
+            "awayTeamAvgPointSpread",
+            "homeTeamWinPct",
+            "homeTeamCloseGamePct"
+          ],
+          "accuracy": 0.48897795591182364,
+          "AUC": 0.5083573596957166,
+          "F1-score": 0.47873971394984327
+        },
+        {
+          "iteration": 32,
+          "features": [
+            "isCloseSpread",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgTotal",
+            "div_game",
+            "awayTeamLast3WinPct",
+            "isWindy",
+            "homeTeamShortRest",
+            "awayTeamFavoredPct"
+          ],
+          "accuracy": 0.48897795591182364,
+          "AUC": 0.479818543866646,
+          "F1-score": 0.46947440037817373
+        },
+        {
+          "iteration": 1,
+          "features": [
+            "season",
+            "away_spread_odds",
+            "homeTeamLast3AvgScore",
+            "homeTeamCloseGamePct",
+            "homeTeamWinPct",
+            "isLargeSpread",
+            "div_game",
+            "isCloseSpread"
+          ],
+          "accuracy": 0.48830995323981297,
+          "AUC": 0.4939411330249229,
+          "F1-score": 0.4767113736840887
+        },
+        {
+          "iteration": 12,
+          "features": [
+            "homeTeamAvgScore",
+            "homeTeamAvgPointSpread",
+            "wind",
+            "homeTeamGamesPlayed",
+            "awayTeamAvgScoreAllowed",
+            "homeTeamCloseGamePct",
+            "awayTeamOverHitPct",
+            "awayTeamTotalHitPct"
+          ],
+          "accuracy": 0.48830995323981297,
+          "AUC": 0.48767136700401337,
+          "F1-score": 0.477654514296185
+        },
+        {
+          "iteration": 73,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamUnderHitPct",
+            "homeTeamAvgPointDiff",
+            "awayTeamTotalHitPct",
+            "awayTeamCloseGamePct",
+            "homeTeamFavoredPct",
+            "div_game",
+            "home_rest"
+          ],
+          "accuracy": 0.48830995323981297,
+          "AUC": 0.4980209057772235,
+          "F1-score": 0.4764889355787276
+        },
+        {
+          "iteration": 18,
+          "features": [
+            "isMediumSpread",
+            "away_rest",
+            "awayTeamLast3AvgScore",
+            "away_spread_odds",
+            "awayTeamWellRested",
+            "over_odds",
+            "temp",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.48764195056780224,
+          "AUC": 0.477695153505813,
+          "F1-score": 0.46924833136710514
+        },
+        {
+          "iteration": 40,
+          "features": [
+            "over_odds",
+            "homeTeamAvgScore",
+            "awayTeamAvgScoreAllowed",
+            "spread_line",
+            "isCloseSpread",
+            "awayTeamWinPct",
+            "awayTeamLast3AvgScoreAllowed",
+            "isColdWeather"
+          ],
+          "accuracy": 0.48764195056780224,
+          "AUC": 0.4724122029655821,
+          "F1-score": 0.46392896031705083
+        },
+        {
+          "iteration": 57,
+          "features": [
+            "away_moneyline",
+            "season",
+            "home_spread_odds",
+            "isExtremeWeather",
+            "homeTeamShortRest",
+            "awayTeamTotalHitPct",
+            "awayTeamShortRest",
+            "temp"
+          ],
+          "accuracy": 0.48764195056780224,
+          "AUC": 0.48703962217813995,
+          "F1-score": 0.47873555989218947
+        },
+        {
+          "iteration": 55,
+          "features": [
+            "homeTeamWellRested",
+            "homeTeamFavoredPct",
+            "home_moneyline",
+            "spread_line",
+            "homeTeamAvgScore",
+            "homeTeamLast3AvgScoreAllowed",
+            "div_game",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.48630594522378084,
+          "AUC": 0.49129428543578935,
+          "F1-score": 0.4755259025385708
+        },
+        {
+          "iteration": 68,
+          "features": [
+            "homeTeamAvgTotal",
+            "home_spread_odds",
+            "under_odds",
+            "awayTeamSpreadCoveredPct",
+            "homeTeamAvgTotalScore",
+            "awayTeamAvgScore",
+            "awayTeamLast3WinPct",
+            "awayTeamLast3AvgScoreAllowed"
+          ],
+          "accuracy": 0.48630594522378084,
+          "AUC": 0.4724260804660021,
+          "F1-score": 0.46915280448612107
+        },
+        {
+          "iteration": 88,
+          "features": [
+            "awayTeamAvgTotal",
+            "awayTeamUnderHitPct",
+            "awayTeamBlowoutPct",
+            "awayTeamShortRest",
+            "isLargeSpread",
+            "total_line",
+            "div_game",
+            "temp"
+          ],
+          "accuracy": 0.48630594522378084,
+          "AUC": 0.48907523710337536,
+          "F1-score": 0.46445806758080904
+        },
+        {
+          "iteration": 17,
+          "features": [
+            "homeTeamAvgTotal",
+            "homeTeamWellRested",
+            "awayTeamShortRest",
+            "homeTeamSpreadCoveredPct",
+            "homeTeamAvgPointDiff",
+            "homeTeamAvgScoreAllowed",
+            "season",
+            "div_game"
+          ],
+          "accuracy": 0.48563794255177023,
+          "AUC": 0.4911092558861229,
+          "F1-score": 0.4608816603570128
+        },
+        {
+          "iteration": 87,
+          "features": [
+            "isCloseSpread",
+            "awayTeamGamesPlayed",
+            "homeTeamCloseGamePct",
+            "awayTeamAvgTotalScore",
+            "home_spread_odds",
+            "homeTeamLast3WinPct",
+            "awayTeamCloseGamePct",
+            "homeTeamWinPct"
+          ],
+          "accuracy": 0.4836339345357381,
+          "AUC": 0.48246881109675877,
+          "F1-score": 0.4631072450398208
+        },
+        {
+          "iteration": 84,
+          "features": [
+            "isWindy",
+            "awayTeamOverHitPct",
+            "isExtremeWeather",
+            "awayTeamLast3AvgScore",
+            "awayTeamShortRest",
+            "awayTeamAvgTotalScore",
+            "homeTeamOverHitPct",
+            "awayTeamPointDiffTrend"
+          ],
+          "accuracy": 0.4822979291917167,
+          "AUC": 0.477942960181779,
+          "F1-score": 0.4680437867904867
+        },
+        {
+          "iteration": 3,
+          "features": [
+            "homeTeamGamesPlayed",
+            "away_spread_odds",
+            "homeTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct",
+            "homeTeamUnderHitPct",
+            "awayTeamTotalHitPct",
+            "awayTeamAvgTotal"
+          ],
+          "accuracy": 0.4809619238476954,
+          "AUC": 0.48633624212604154,
+          "F1-score": 0.47015881549961075
+        },
+        {
+          "iteration": 41,
+          "features": [
+            "isColdWeather",
+            "awayTeamFavoredPct",
+            "homeTeamAvgTotalScore",
+            "awayTeamTotalHitPct",
+            "awayTeamLast3WinPct",
+            "awayTeamLast3AvgScoreAllowed",
+            "homeTeamFavoredPct",
+            "awayTeamUnderHitPct"
+          ],
+          "accuracy": 0.479625918503674,
+          "AUC": 0.4837863277689812,
+          "F1-score": 0.4650416050361324
+        },
+        {
+          "iteration": 35,
+          "features": [
+            "under_odds",
+            "home_rest",
+            "away_spread_odds",
+            "homeTeamAvgPointDiff",
+            "awayTeamLast3WinPct",
+            "homeTeamAvgScore",
+            "homeTeamPointDiffTrend",
+            "awayTeamWellRested"
+          ],
+          "accuracy": 0.4789579158316633,
+          "AUC": 0.4762008975105592,
+          "F1-score": 0.4679598457570135
+        },
+        {
+          "iteration": 63,
+          "features": [
+            "awayTeamPointDiffTrend",
+            "homeTeamAvgPointSpread",
+            "homeTeamCloseGamePct",
+            "wind",
+            "awayTeamLast3AvgScoreAllowed",
+            "awayTeamTotalHitPct",
+            "under_odds",
+            "awayTeamAvgScoreAllowed"
+          ],
+          "accuracy": 0.4749498997995992,
+          "AUC": 0.4708675839985357,
+          "F1-score": 0.45325279967524995
+        },
+        {
+          "iteration": 80,
+          "features": [
+            "temp",
+            "isColdWeather",
+            "awayTeamAvgPointDiff",
+            "homeTeamShortRest",
+            "awayTeamOverHitPct",
+            "awayTeamFavoredPct",
+            "home_rest",
+            "homeTeamLast3WinPct"
+          ],
+          "accuracy": 0.47361389445557783,
+          "AUC": 0.463667513381761,
+          "F1-score": 0.44352128275152136
+        },
+        {
+          "iteration": 77,
+          "features": [
+            "isExtremeWeather",
+            "homeTeamAvgScore",
+            "awayTeamUnderHitPct",
+            "total_line",
+            "awayTeamCloseGamePct",
+            "awayTeamAvgPointSpread",
+            "isCloseSpread",
+            "awayTeamOverHitPct"
+          ],
+          "accuracy": 0.468937875751503,
+          "AUC": 0.45867258672763445,
+          "F1-score": 0.44509963578939765
+        }
+      ]
+    }
+  ]
+}

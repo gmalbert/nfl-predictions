@@ -1,9 +1,8 @@
-awayTeamBlowoutPct
-spread_line
-awayTeamSpreadCoveredPct
-homeTeamSpreadCoveredPct
-homeTeamBlowoutPct
-awayTeamWinPct
-homeTeamWinPct
-homeTeamAvgPointDiff
-Best mean CV accuracy: 0.5517
+homeTeamOverHitPct
+awayTeamLast3WinPct
+awayTeamShortRest
+isWindy
+awayTeamLast3AvgScoreAllowed
+awayTeamWellRested
+home_moneyline
+isCloseSpread
