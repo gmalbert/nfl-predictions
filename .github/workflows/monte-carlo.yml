@@ -1,0 +1,65 @@
+name: Weekly Monte Carlo Feature Selection
+
+on:
+  schedule:
+    # Tuesday morning, after the Monday-night games have completed.
+    - cron: '0 11 * * 2'
+  workflow_dispatch:
+    inputs:
+      iterations:
+        description: 'Searches per model (1–500; normal weekly run uses 100)'
+        default: '100'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-monte-carlo
+  cancel-in-progress: false
+
+jobs:
+  select-features:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex/react-cloudflare-migration
+          lfs: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Install native model engines
+        run: npm --prefix web ci --ignore-scripts
+      - name: Search spread, moneyline, and totals features
+        env:
+          MC_ITERATIONS: ${{ inputs.iterations || '100' }}
+        run: node web/scripts/run-monte-carlo.mjs --iterations "$MC_ITERATIONS"
+      - name: Preserve published search results
+        uses: actions/upload-artifact@v4
+        with:
+          name: monte-carlo-results
+          path: |
+            data_files/monte_carlo_results.json
+            data_files/best_features_*.txt
+          if-no-files-found: error
+      - name: Commit validated results and selected features
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data_files/monte_carlo_results.json data_files/best_features_spread.txt data_files/best_features_moneyline.txt data_files/best_features_totals.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh weekly Monte Carlo results" -m "## Changes
+
+          Publish completed-game feature searches for spread, moneyline, and totals models. Include deterministic search parameters, held-out checks, selected features, and the latest completed game date.
+
+          ## Validation
+
+          All three native searches completed and their selected features and finite scores were validated before publication."
+            git pull --rebase origin codex/react-cloudflare-migration
+            git push origin HEAD:codex/react-cloudflare-migration
+          fi
+
