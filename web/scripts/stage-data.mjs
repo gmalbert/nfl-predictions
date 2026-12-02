@@ -7,6 +7,10 @@ import path from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {parseCsv,csvText} from '../src/native/data.js'
 const root=fileURLToPath(new URL('../../',import.meta.url)),web=path.join(root,'web'),pub=path.join(web,'public/static'),files=path.join(pub,'files'),data=path.join(root,'data_files')
+const now=new Date(),season=now.getMonth()<2?now.getFullYear()-1:now.getFullYear()
+const predictions=parseCsv(await readFile(path.join(data,'nfl_games_historical_with_predictions.csv'),'utf8'))
+const schedule=parseCsv(await readFile(path.join(data,`nfl_schedule_${season}.csv`),'utf8'))
+if(schedule.length&&predictions.filter(row=>row.season===season).length!==schedule.length)throw new Error(`Predictions do not cover the ${season} schedule. Run npm run refresh-data before building.`)
 await mkdir(files,{recursive:true})
 const published=[]
 async function copyTree(source,relative){for(const entry of await readdir(source,{withFileTypes:true})){const target=path.join(source,entry.name),name=`${relative}/${entry.name}`;if(entry.isDirectory()){if(entry.name==='logos')await copyTree(target,name);continue}if(!/\.(csv|json|txt|png|ico|xml)$/i.test(entry.name)||(await stat(target)).size>=25*1024*1024)continue;const out=path.join(files,name);await mkdir(path.dirname(out),{recursive:true});await copyFile(target,out);published.push(name)}}

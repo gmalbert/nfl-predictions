@@ -7,7 +7,8 @@
     "data": "node scripts/stage-data.mjs",
     "dev": "npm run data && vite --host 127.0.0.1",
     "build": "npm run data && vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "preview": "vite preview --host 127.0.0.1",
+    "refresh-data": "node scripts/refresh-predictions.mjs"
   },
   "dependencies": {
     "@fontsource-variable/source-sans-3": "^5.3.1",

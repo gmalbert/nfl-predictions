@@ -20,7 +20,7 @@ function newHistory(){return {rows:[],totals:new Map(),counts:new Map()}}
 function add(history,row) {history.rows.push(row);for(const [key,value] of Object.entries(row)){if(typeof value==='number'&&Number.isFinite(value)){history.totals.set(key,(history.totals.get(key)||0)+value);history.counts.set(key,(history.counts.get(key)||0)+1)}}}
 function roleHistory(map,team){if(!map.has(team))map.set(team,newHistory());return map.get(team)}
 export function engineerGames(input) {
-  const rows=input.map(targets), home=new Map(),away=new Map(),teams=new Map()
+  const rows=input.map(row=>({...targets(row),game_completed:row.home_score!=null&&row.away_score!=null})), home=new Map(),away=new Map(),teams=new Map()
   const order=rows.map((row,index)=>({row,index,time:dates(row.gameday)})).sort((a,b)=>Number.isNaN(a.time)-Number.isNaN(b.time)||a.time-b.time||a.index-b.index)
   let cursor=0
   while(cursor<order.length){
@@ -42,11 +42,11 @@ export function engineerGames(input) {
       Object.assign(row,{restDaysDiff:hr-ar,homeTeamWellRested:Number(hr>=10),awayTeamWellRested:Number(ar>=10),homeTeamShortRest:Number(hr<=6),awayTeamShortRest:Number(ar<=6),isColdWeather:Number(temp<=32),isWindy:Number(wind>=15),isExtremeWeather:Number(temp<=25||wind>=20)})
     }
     // Batch equal kickoff dates so no row can observe another row on its own date.
-    if(knownDate)for(let i=cursor;i<end;i++) {const row=order[i].row;add(roleHistory(home,row.home_team),row);add(roleHistory(away,row.away_team),row);for(const team of new Set([row.home_team,row.away_team])){if(!teams.has(team))teams.set(team,[]);teams.get(team).push(row)}}
+    if(knownDate)for(let i=cursor;i<end;i++) {const row=order[i].row;if(!row.game_completed)continue;add(roleHistory(home,row.home_team),row);add(roleHistory(away,row.away_team),row);for(const team of new Set([row.home_team,row.away_team])){if(!teams.has(team))teams.set(team,[]);teams.get(team).push(row)}}
     cursor=end
   }
   const columns=new Set(rows.flatMap(row=>Object.keys(row)))
   const numericColumns=[...columns].filter(key=>rows.some(row=>typeof row[key]==='number')&&rows.every(row=>row[key]==null||typeof row[key]==='number'))
-  for(const row of rows)for(const key of numericColumns)if(!Number.isFinite(row[key]))row[key]=0
+  for(const row of rows)for(const key of numericColumns)if(!Number.isFinite(row[key])&&!['home_score','away_score'].includes(key))row[key]=0
   return rows
 }

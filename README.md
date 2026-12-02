@@ -9,6 +9,8 @@ npm --prefix web ci
 npm --prefix web run dev
 ```
 
+Refresh results, schedules, and predictions together with `npm --prefix web run refresh-data`, then rebuild and redeploy. The native refresh trains only on completed games and creates predictions for the entire current season. The build rejects snapshots that do not cover the current schedule. Home defaults to that season; its season selector exposes older results explicitly.
+
 The development server prints its local URL. `npm --prefix web run build` creates the static site in `web/dist`. All five pages and their analytics use native React and JavaScript. XGBoost and LightGBM run as browser WebAssembly modules. Node packages the data and model assets. The application has no Streamlit dependency, compatibility layer, Python interpreter, backend API, or database.
 
 ### Deploy the static build to Cloudflare

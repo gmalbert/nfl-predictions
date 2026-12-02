@@ -3,7 +3,7 @@ const mean=values=>values.reduce((a,b)=>a+b,0)/values.length
 const numeric=v=>Number.isFinite(Number(v))?Number(v):0
 import {MT19937,stratifiedSplit as split,stratifiedFolds as folds,isotonic,classificationMetrics as metrics} from './training-math.js'
 let engines
-async function initialize(){engines??=Promise.all([import(/* @vite-ignore */ '/static/ml/xgboost.mjs'),import(/* @vite-ignore */ '/static/ml/lightgbm.mjs')]);return engines}
+async function initialize(){const urls=self.engineUrls??['/static/ml/xgboost.mjs','/static/ml/lightgbm.mjs'];engines??=Promise.all(urls.map(url=>import(/* @vite-ignore */ url)));return engines}
 async function fit(X,y,params={},engine=0){
  const modules=await initialize()
  if(engine){const model=await modules[1].LGBModel.create({objective:'binary',numRound:150,max_depth:6,learning_rate:.1,verbosity:-1,num_threads:1,...params});try{model.fit(X,y);return model}catch(error){model.dispose();throw error}}
@@ -24,7 +24,7 @@ async function generate({rows,featureLists={}}){
  const definitions=[['spread','spreadCovered','prob_underdogCovered'],['moneyline','underdogWon','prob_underdogWon'],['totals','overHit','prob_overHit']],output=rows.map(row=>({...row})),report={},importances=[],thresholds={},usedFeatureLists={}
  for(let index=0;index<definitions.length;index++){
   const [name,target,probability]=definitions[index],label=['Spread','Moneyline','Totals'][index];const response=await fetch(`/static/files/data_files/best_features_${name}.txt`);if(!response.ok)throw new Error(`Missing ${name} feature list`);const selected=featureLists[name]??await response.text();const features=(Array.isArray(selected)?selected:selected.trim().split(/\r?\n/)).map(s=>s.trim()).filter(key=>rows.some(row=>typeof row[key]==='number'||typeof row[key]==='boolean'));if(!features.length)throw new Error(`No numeric features for ${name}`)
-  usedFeatureLists[name]=features;const X=rows.map(row=>features.map(key=>numeric(row[key]))),y=rows.map(row=>numeric(row[target])),{train,test}=split(y),trainX=train.map(i=>X[i]),trainY=train.map(i=>y[i]),positive=trainY.filter(Boolean).length,parameters=name==='moneyline'?{scale_pos_weight:(trainY.length-positive)/positive}:{}
+  usedFeatureLists[name]=features;const X=rows.map(row=>features.map(key=>numeric(row[key]))),y=rows.map(row=>numeric(row[target])),eligible=rows.flatMap((row,i)=>row.game_completed!==false&&row.home_score!=null&&row.away_score!=null?[i]:[]),partition=split(eligible.map(i=>y[i])),train=partition.train.map(i=>eligible[i]),test=partition.test.map(i=>eligible[i]),trainX=train.map(i=>X[i]),trainY=train.map(i=>y[i]),positive=trainY.filter(Boolean).length,parameters=name==='moneyline'?{scale_pos_weight:(trainY.length-positive)/positive}:{}
   const xgb=await calibrate(trainX,trainY,X,5,parameters,0),lgb=await calibrate(trainX,trainY,X,5,parameters,1),p=xgb.probabilities.map((v,i)=>(v+lgb.probabilities[i])/2),testY=test.map(i=>y[i]),testP=test.map(i=>p[i]),score=metrics(testY,testP)
   report[`${label} Accuracy`]=score.accuracy;report[`${label} MAE`]=1-score.accuracy
   if(name==='spread'){
@@ -34,7 +34,7 @@ async function generate({rows,featureLists={}}){
   }else{let best=-1;for(let i=0;i<25;i++){const threshold=.1+i*.02,f1=metrics(testY,testP,threshold)['F1-score'];if(f1>best){best=f1;thresholds[name]=threshold}}}
   report[`Optimal ${label} Threshold`]=thresholds[name]
   xgb.importances.forEach((value,i)=>importances.push({feature:features[i],importance_mean:value,model:name}))
-  p.forEach((value,i)=>{output[i][probability]=name==='spread'?1-value:value; if(name==='spread')output[i].predictedSpreadCovered=null;if(name==='totals')output[i].predictedOverHit=null})
+  p.forEach((value,i)=>{output[i][probability]=name==='spread'?1-value:value; if(name==='spread')output[i].predictedSpreadCovered=Number(value>=.5);if(name==='totals')output[i].predictedOverHit=Number(value>=.5)})
   for(const i of test){if(name==='spread')output[i].predictedSpreadCovered=Number(p[i]>=.5);if(name==='totals')output[i].predictedOverHit=Number(p[i]>=.5)}self.postMessage({progress:(index+1)/4})
  }
  const payout=odds=>odds>0?odds:odds<0?10000/Math.abs(odds):0,implied=odds=>odds<0?-odds/(-odds+100):odds>0?100/(odds+100):null
@@ -55,9 +55,10 @@ async function generate({rows,featureLists={}}){
   row.implied_prob_underdog_spread=implied(spreadOdds);row.edge_underdog_spread=row.implied_prob_underdog_spread==null?null:row.prob_underdogCovered-row.implied_prob_underdog_spread
   row.implied_prob_over=implied(row.over_odds);row.implied_prob_under=implied(row.under_odds)
   row.edge_over=row.implied_prob_over==null?null:row.prob_overHit-row.implied_prob_over;row.edge_under=row.implied_prob_under==null?null:1-row.prob_overHit-row.implied_prob_under
+  if(row.game_completed===false){row.moneyline_bet_return=null;row.spread_bet_return=null;row.totals_bet_return=null}
  })
  // The original pipeline searches spread features after saving its predictions.
- const searchFeatures=usedFeatureLists.spread,partition=split(rows.map(r=>numeric(r.spreadCovered))),trainRows=partition.train.map(i=>rows[i]),trainY=trainRows.map(r=>numeric(r.spreadCovered)),random=new MT19937(42,true),scores=[];let bestScore=0,bestFeatures=[]
+ const completed=rows.filter(r=>r.game_completed!==false&&r.home_score!=null&&r.away_score!=null),searchFeatures=usedFeatureLists.spread,partition=split(completed.map(r=>numeric(r.spreadCovered))),trainRows=partition.train.map(i=>completed[i]),trainY=trainRows.map(r=>numeric(r.spreadCovered)),random=new MT19937(42,true),scores=[];let bestScore=0,bestFeatures=[]
  for(let iteration=0;iteration<100;iteration++){
   const subset=random.sample(searchFeatures,Math.min(8,searchFeatures.length)),X=trainRows.map(r=>subset.map(key=>numeric(r[key]))),accuracy=[]
   for(const validation of folds(trainY,3)){const excluded=new Set(validation),train=X.map((_,i)=>i).filter(i=>!excluded.has(i)),model=await fit(train.map(i=>X[i]),train.map(i=>trainY[i]),{numRound:100,eta:.3});try{accuracy.push(metrics(validation.map(i=>trainY[i]),probabilities(model,validation.map(i=>X[i])),.5000000000000001).accuracy)}finally{model.dispose()}}

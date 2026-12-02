@@ -31,15 +31,15 @@ export function parseCsv(text, separator) {
   const columns = records.shift() ?? []
   return records.map(values => Object.fromEntries(columns.map((key, index) => {
     const raw = values[index] ?? ''
-    const value = raw === '' || raw === 'NaN' ? null : raw === 'True' ? true : raw === 'False' ? false :
+    const value = raw === '' || raw === 'NaN' ? null : /^(true)$/i.test(raw) ? true : /^(false)$/i.test(raw) ? false :
       /^[-+]?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?$/i.test(raw) && !/(?:id|zip|gsis)/i.test(key) ? Number(raw) : raw
     return [key, value]
   })))
 }
 export async function loadCsv(path) { return parseCsv(await loadText(path)) }
-export function csvText(rows, columns = Object.keys(rows[0] ?? {})) {
-  const escape = value => { const text = value == null ? '' : String(value); return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text }
-  return [columns.map(escape).join(','), ...rows.map(row => columns.map(key => escape(row[key])).join(','))].join('\r\n')
+export function csvText(rows, columns = Object.keys(rows[0] ?? {}), separator = ',') {
+  const escape = value => { const text = value == null ? '' : String(value); return /[",\t\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text }
+  return [columns.map(escape).join(separator), ...rows.map(row => columns.map(key => escape(row[key])).join(separator))].join('\r\n')
 }
 export function downloadText(text, filename, mime = 'text/plain') {
   const url = URL.createObjectURL(new Blob([text], {type: mime}))
