@@ -1,5 +1,28 @@
 # 🏈 NFL Betting Analytics & Predictions Dashboard
 
+## React dashboard
+
+Run `git lfs pull` to hydrate the historical play-by-play archive. With Node.js 22.12 or newer installed, run the following from the repository root.
+
+```sh
+npm --prefix web ci
+npm --prefix web run dev
+```
+
+Refresh results, schedules, and predictions together with `npm --prefix web run refresh-data`, then rebuild and redeploy. The native refresh trains only on completed games and creates predictions for the entire current season. The build rejects snapshots that do not cover the current schedule. Home defaults to that season; its season selector exposes older results explicitly.
+
+The development server prints its local URL. `npm --prefix web run build` creates the static site in `web/dist`. All five pages and their analytics use native React and JavaScript. XGBoost and LightGBM run as browser WebAssembly modules. Node packages the data and model assets. The application has no Streamlit dependency, compatibility layer, Python interpreter, backend API, or database.
+
+### Deploy the static build to Cloudflare
+
+Build from a checkout with Git LFS enabled. From `web`, run `npx wrangler deploy` after configuring Cloudflare credentials for the intended account. `web/wrangler.jsonc` defines an assets-only deployment and supports direct links to the dashboard pages. Browser model engines are installed through the npm lockfile and packaged in the static build.
+
+Rebuild and deploy the static assets when the existing data pipeline publishes new inputs. Set `PUBLIC_SITE_URL` to the deployed origin before building to publish absolute RSS links for that domain. The browser’s **Refresh Data** control reloads the deployed snapshot. **Generate Predictions** trains against the published game data in the browser. **Rebuild RSS** creates a feed download for the current domain. Shared predictions and RSS updates are published by deploying a new static build. Player-prop accuracy analysis uses the published player statistics and any saved weekly results in the snapshot.
+
+The Streamlit commands further down also run the previous interface for reference and when developing the Python pipeline.
+
+With Playwright installed, run `python web/tests/smoke.py http://127.0.0.1:4173 --full-history` against the production preview started with `npm --prefix web run preview`.
+
 <p align="left">
   <img src="data_files/gridiron-oracle-transparent.png" alt="NFL Predictions Logo" width="300" />
 </p>
