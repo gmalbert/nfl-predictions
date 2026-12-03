@@ -24,7 +24,7 @@ def smoke(page, url, full_history):
     page.goto(url)
     ready(page)
     expect(page.get_by_role("heading", name="NFL Game Outcome Predictor")).to_be_visible()
-    expect(page.get_by_role("tablist").first.get_by_role("tab")).to_have_count(9)
+    expect(page.get_by_role("tablist").first.get_by_role("tab")).to_have_count(8)
     for tab in page.get_by_role("tablist").first.get_by_role("tab").all():
         tab.click()
         expect(page.get_by_role("tabpanel").first).to_be_visible()

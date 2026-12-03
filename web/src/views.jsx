@@ -121,7 +121,7 @@ export function DataTable({ node }) {
         if (scrollHeight - scrollTop - clientHeight < 250 && limit < rows.length) setLimit(limit + 200)
       }}>
       <table>
-        <thead><tr>{node.indexes.length > 0 && header('', -1)}{columns.map(([name, index, config]) => header(typeof config === 'string' ? config : config?.label ?? name, index, config))}</tr></thead>
+        <thead><tr>{node.indexes.length > 0 && header('', -1)}{columns.map(([name, index, config]) => header(typeof config === 'string' ? config : config?.label ?? name.replace(/([a-z])([A-Z])/g, '$1 $2').replaceAll('_', ' ').replace(/\b\w/g, c => c.toUpperCase()), index, config))}</tr></thead>
         <tbody>{rows.slice(0, limit).map(({ row, index }) => <tr key={index}>
           {node.indexes.length > 0 && <td className="table-index">{node.indexes[index]}</td>}
           {columns.map(([, column, config]) => <td key={column} style={widths.get(`${index}:${column}`)}
