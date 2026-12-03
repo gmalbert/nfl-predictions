@@ -1,5 +1,8 @@
 name: Update NFL Schedule
 
+permissions:
+  contents: write
+
 on:
   schedule:
     # Run daily at 06:00 UTC
