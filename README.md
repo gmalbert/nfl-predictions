@@ -2,7 +2,7 @@
 
 ## React dashboard
 
-Run `git lfs pull` to hydrate the historical play-by-play archive. With Node.js 22.12 or newer installed, run the following from the repository root.
+With Node.js 22.12 or newer installed, run the following from the repository root. The build and dev server reuse a matching local play-by-play archive or download and verify the pinned [release asset](https://github.com/gmalbert/nfl-predictions/releases/tag/pbp-2026-12-03). No Git LFS setup is required.
 
 ```sh
 npm --prefix web ci
@@ -13,9 +13,11 @@ Refresh results, schedules, and predictions together with `npm --prefix web run 
 
 The development server prints its local URL. `npm --prefix web run build` creates the static site in `web/dist`. All five pages and their analytics use native React and JavaScript. XGBoost and LightGBM run as browser WebAssembly modules. Node packages the data and model assets. The application has no Streamlit dependency, compatibility layer, Python interpreter, backend API, or database.
 
+For an intentional local build from a regenerated archive, set `NFL_PLAY_ARCHIVE_PATH` to its path (absolute or relative to the build process). Leave it unset for normal development and deployments so the build uses the verified release snapshot.
+
 ### Deploy the static build to Cloudflare
 
-Build from a checkout with Git LFS enabled. From `web`, run `npx wrangler deploy` after configuring Cloudflare credentials for the intended account. `web/wrangler.jsonc` defines an assets-only deployment and supports direct links to the dashboard pages. Browser model engines are installed through the npm lockfile and packaged in the static build.
+Run `npm --prefix web run build` from the repository root. From `web`, run `npx wrangler deploy` after configuring Cloudflare credentials for the intended account. `web/wrangler.jsonc` defines an assets-only deployment and supports direct links to the dashboard pages. Browser model engines are installed through the npm lockfile and packaged in the static build.
 
 Rebuild and deploy the static assets when the existing data pipeline publishes new inputs. Set `PUBLIC_SITE_URL` to the deployed origin before building to publish absolute RSS links for that domain. The browser’s **Refresh Data** control reloads the deployed snapshot. **Generate Predictions** trains against the published game data in the browser. **Rebuild RSS** creates a feed download for the current domain. Shared predictions and RSS updates are published by deploying a new static build. Player-prop accuracy analysis uses the published player statistics and any saved weekly results in the snapshot.
 
@@ -392,7 +394,7 @@ ROI Expectation: unknown until a price-aware, out-of-sample backtest passes prom
 - **Feature Types**: Rolling statistics, head-to-head records, seasonal performance
 - **Data Integrity**: Explicit v2 temporal boundaries and leakage denylist; legacy fields remain under audit
 - **Data Quality**: 1,693 schedule/game rows were exercised by the v2 feature smoke test
-- **Storage**: Git LFS integration for large datasets (>50MB)
+- **Storage**: Versioned GitHub Release asset for the large play-by-play archive
 
 ### **Betting Strategy Architecture**
 - **Threshold Optimization**: The legacy 28% threshold is retained only as historical context, not a promoted rule
@@ -580,7 +582,7 @@ ROI Expectation: unknown until a price-aware, out-of-sample backtest passes prom
 - **Impact**: Betting recommendations now correctly display only upcoming games in chronological order
 - **Technical**: Fixed variable mutation issues across Streamlit sections through data isolation
 
-### **✅ Git LFS Integration (October 2025)**
+### **Historical: Git LFS Integration (October 2025, superseded)**
 - **Added**: Large file support for `nfl_play_by_play_historical.csv.gz` (73.95MB)
 - **Benefit**: Enables deployment to Streamlit Cloud with access to large datasets
 - **Setup**: Properly configured `.gitignore` and `.gitattributes` for optimal repo management
@@ -676,9 +678,8 @@ ROI Expectation: unknown until a price-aware, out-of-sample backtest passes prom
 - **Solution**: System now includes modern Streamlit compatibility - use `git pull` for latest fixes
 
 #### **"Missing file: nfl_play_by_play_historical.csv.gz"**
-- **Cause**: Large file not available locally (Git LFS)
-- **Solution**: Dashboard includes graceful error handling and fallback data display
-- **Alternative**: Download manually or use Git LFS: `git lfs pull`
+- **React**: Verify that the pinned play-by-play release is published and reachable, or use a matching local copy.
+- **Legacy Python/Streamlit**: Download the [release asset](https://github.com/gmalbert/nfl-predictions/releases/tag/pbp-2026-12-03) into `data_files/`, or use `python update_pbp_smart.py` to build a fresh archive.
 
 #### **Monte Carlo Feature Selection Errors**
 - **Cause**: Trying to sample features not available in processed dataset
