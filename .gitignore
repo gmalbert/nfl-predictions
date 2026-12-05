@@ -32,7 +32,8 @@ __pypackages__/
 # Large data files (excluded from Git)
 /data_files/nfl_history_2020_2024.csv
 /data_files/nfl_play_by_play_thru_2025.csv.gz
-# Note: nfl_play_by_play_historical.csv.gz is tracked by Git LFS
+/data_files/nfl_play_by_play_historical.csv.gz
+/web/.cache/play-by-play/
 
 # Data file patterns
 /data_files/stats_player*

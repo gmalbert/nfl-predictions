@@ -1,4 +1,5 @@
 import {stagePlays} from './stage-plays.mjs'
+import {resolvePlayArchive} from './play-archive.mjs'
 import {mkdir, readdir, stat, copyFile, readFile, writeFile, rm} from 'node:fs/promises'
 import {createReadStream,createWriteStream} from 'node:fs'
 import {createGunzip,createGzip} from 'node:zlib'
@@ -21,7 +22,10 @@ for(const name of await readdir(path.join(root,'player_props/models')))if(name.e
 const actuals=new Map(),groups={passing:{passing_yards:'passing_yards',pass_tds:'passing_tds',completions:'completions',attempts:'attempts'},rushing:{rushing_yards:'rushing_yards',rush_tds:'rushing_tds'},receiving:{receiving_yards:'receiving_yards',rec_tds:'receiving_tds',receptions:'receptions'}}
 for(const [group,fields]of Object.entries(groups))for(const row of parseCsv(await readFile(path.join(data,`player_${group}_stats.csv`),'utf8'))){const key=[row.season,row.week,row.player_name].join('|');const current=actuals.get(key)??{season:row.season,week:row.week,player_name:row.player_name};for(const [from,to]of Object.entries(fields))current[to]=(current[to]??0)+Number(row[from]??0);actuals.set(key,current)}
 await writeFile(path.join(files,'data_files/weekly_actuals.csv'),csvText([...actuals.values()],['season','week','player_name',...Object.values(groups).flatMap(Object.values)]))
-const archive=await stagePlays(path.join(data,'nfl_play_by_play_historical.csv.gz'),path.join(pub,'plays'))
+const playSource=process.env.NFL_PLAY_ARCHIVE_PATH
+  ? path.resolve(process.env.NFL_PLAY_ARCHIVE_PATH)
+  : await resolvePlayArchive({dataDir:data,cacheDir:path.join(web,'.cache','play-by-play')})
+const archive=await stagePlays(playSource,path.join(pub,'plays'))
 await mkdir(path.join(pub,'ml'),{recursive:true})
 for(const name of ['xgboost','lightgbm'])await copyFile(path.join(web,`node_modules/@wlearn/${name}/dist/${name}.mjs`),path.join(pub,`ml/${name}.mjs`))
 // Remove the superseded executable Python assets from every generated build.
