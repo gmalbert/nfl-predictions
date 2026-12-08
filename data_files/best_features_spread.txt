@@ -1,8 +1,8 @@
-homeTeamOverHitPct
-awayTeamLast3WinPct
-awayTeamShortRest
-isWindy
-awayTeamLast3AvgScoreAllowed
+isExtremeWeather
+homeTeamAvgScore
+awayTeamWinPct
+homeTeamAvgTotal
 awayTeamWellRested
-home_moneyline
-isCloseSpread
+awayTeamSpreadCoveredPct
+homeTeamAvgTotalScore
+week
