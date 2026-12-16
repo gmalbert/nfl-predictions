@@ -1,8 +1,8 @@
-home_rest
-under_odds
-homeTeamUnderHitPct
-awayTeamAvgTotal
-restDaysDiff
-spread_line
-total_line
 awayTeamLast3AvgScore
+spreadSize
+spread_line
+isExtremeWeather
+awayTeamAvgScore
+homeTeamBlowoutPct
+isLargeSpread
+awayTeamAvgScoreAllowed

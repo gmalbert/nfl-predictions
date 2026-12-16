@@ -1,8 +1,8 @@
-awayTeamAvgScore
 awayTeamPointDiffTrend
-away_moneyline
-away_rest
-homeTeamLast3AvgScore
+homeTeamBlowoutPct
 isWindy
-homeTeamAvgScore
-awayTeamLast3AvgScoreAllowed
+isCloseSpread
+homeTeamWinPct
+awayTeamWellRested
+wind
+homeTeamPointDiffTrend
