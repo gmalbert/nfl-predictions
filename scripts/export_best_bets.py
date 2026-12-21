@@ -1,127 +1,105 @@
-﻿"""
-scripts/export_best_bets.py — NFL
-Reads data_files/betting_recommendations_log.csv and writes
-data_files/best_bets_today.json in the unified Sports Picks Grid schema.
+"""Publish a fail-closed NFL availability record for the Sports Picks Grid.
+
+The legacy recommendation CSV is a Streamlit research journal, not a scheduled
+feed of validated predictions and time-stamped market quotes. Do not promote
+its rows. The approved v2 export path is not wired to production yet.
 """
+from __future__ import annotations
+
 import json
-import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 
+
 SPORT = "NFL"
-MODEL_VERSION = "1.0.0"
-SEASON = str(date.today().year)
-OUT_PATH = Path("data_files/best_bets_today.json")
-LOG_PATH = Path("data_files/betting_recommendations_log.csv")
+DATA_DIR = Path("data_files")
+OUT_PATH = DATA_DIR / "best_bets_today.json"
+LOG_PATH = DATA_DIR / "betting_recommendations_log.csv"
+EASTERN = ZoneInfo("America/New_York")
 
 
-def _write(bets: list, notes: str = "") -> None:
-    payload: dict = {
+def _write(today: date, season: int, status: str, reason: str, notes: str, **audit) -> None:
+    payload = {
         "meta": {
             "sport": SPORT,
             "generated_at": datetime.now(timezone.utc).isoformat(),
-            "model_version": MODEL_VERSION,
-            "season": SEASON,
+            "model_version": None,
+            "season": str(season),
+            "game_date": today.isoformat(),
+            "status": status,
+            "empty_reason": reason,
+            "notes": notes,
+            "audit": audit,
         },
-        "bets": bets,
+        "bets": [],
     }
-    if notes:
-        payload["meta"]["notes"] = notes
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUT_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False))
-    print(f"[{SPORT}] Wrote {len(bets)} bets -> {OUT_PATH}")
+    OUT_PATH.write_text(json.dumps(payload, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    print(f"[{SPORT}] {status}: {notes}")
 
 
-def main() -> None:
-    today = date.today()
+def _dates(frame: pd.DataFrame, name: str) -> pd.Series:
+    return pd.to_datetime(frame[name], errors="coerce", format="mixed").dt.date
 
-    # Off-season: still write empty bets so the aggregator doesn't error
-    month = today.month
-    if not (month >= 9 or month <= 2):
-        _write([], "NFL off-season")
+
+def main(*, today: date | None = None) -> None:
+    today = today or datetime.now(EASTERN).date()
+    season = today.year - int(today.month <= 2)
+    if not (today.month >= 9 or today.month == 1 or (today.month == 2 and today.day <= 15)):
+        _write(today, season, "no_picks", "offseason", "NFL off-season")
         return
 
-    if not LOG_PATH.exists():
-        _write([], f"Source file not found: {LOG_PATH}")
+    schedule_path = DATA_DIR / f"nfl_schedule_{season}.csv"
+    try:
+        schedule = pd.read_csv(schedule_path, usecols=["date", "home_team", "away_team"])
+        if schedule.empty or schedule[["home_team", "away_team"]].isna().any().any():
+            raise ValueError("Missing schedule rows or teams")
+        schedule_dates = _dates(schedule, "date")
+        if schedule_dates.isna().any():
+            raise ValueError("Invalid schedule date")
+    except (OSError, ValueError):
+        _write(today, season, "pipeline_failed", "schedule_unavailable",
+               f"Cannot verify the NFL slate: {schedule_path.name} is missing or invalid.")
+        return
+
+    scheduled_games = int((schedule_dates == today).sum())
+    if scheduled_games == 0:
+        if min(schedule_dates) <= today <= max(schedule_dates):
+            _write(today, season, "no_picks", "no_scheduled_games",
+                   f"No NFL games listed for {today}.", scheduled_games=0)
+        else:
+            _write(today, season, "pipeline_failed", "schedule_date_uncovered",
+                   f"The NFL schedule does not cover {today}.")
         return
 
     try:
-        df = pd.read_csv(LOG_PATH)
-    except Exception as e:
-        _write([], f"Failed to read source: {e}")
+        log = pd.read_csv(LOG_PATH, usecols=["gameday", "season"])
+        log_dates = _dates(log, "gameday")
+    except (OSError, ValueError):
+        _write(today, season, "pipeline_failed", "recommendation_source_unavailable",
+               "Scheduled NFL games exist, but the research journal is missing or invalid.",
+               scheduled_games=scheduled_games)
         return
 
-    # Normalise date column
-    date_col = next((c for c in df.columns if "game" in c.lower() and "day" in c.lower()), None)
-    if date_col is None and "gameday" in df.columns:
-        date_col = "gameday"
-    if date_col is None:
-        _write([], "No date column found in recommendations log")
+    logged_today = int(((log_dates == today) & (pd.to_numeric(log["season"], errors="coerce") == season)).sum())
+    valid_dates = log_dates.dropna()
+    audit = {
+        "scheduled_games": scheduled_games,
+        "same_day_research_rows": logged_today,
+        "latest_research_game_date": max(valid_dates).isoformat() if len(valid_dates) else None,
+    }
+    if logged_today == 0:
+        _write(today, season, "pipeline_failed", "no_current_recommendation_input",
+               f"Scheduled NFL games exist on {today}, but the legacy journal has no current-season rows for that date. "
+               "No validated, timestamped production input is wired to this export.", **audit)
         return
 
-    df[date_col] = pd.to_datetime(df[date_col], errors="coerce").dt.date
-    today_df = df[df[date_col] == today].copy()
-
-    TIER_KEEP = {"Elite", "Strong", "Good"}
-    tier_col = next((c for c in df.columns if "tier" in c.lower() or "confidence_tier" in c.lower()), None)
-    if tier_col and tier_col in today_df.columns:
-        today_df = today_df[today_df[tier_col].isin(TIER_KEEP)]
-
-    if today_df.empty:
-        _write([], f"No picks for {today}")
-        return
-
-    bets = []
-    for _, row in today_df.iterrows():
-        home = str(row.get("home_team", ""))
-        away = str(row.get("away_team", ""))
-        game = f"{away} @ {home}" if home and away else str(row.get("game", ""))
-        bet_type_raw = str(row.get("bet_type", "")).strip()
-        bt_map = {"Spread": "Spread", "Moneyline": "Moneyline", "Over/Under": "Over/Under",
-                  "spread": "Spread", "moneyline": "Moneyline", "total": "Over/Under"}
-        bet_type = bt_map.get(bet_type_raw, bet_type_raw)
-
-        pick = str(row.get("recommended_team", row.get("pick", "")))
-        confidence = _safe_float(row.get("model_probability", row.get("confidence")))
-        edge = _safe_float(row.get("edge"))
-        tier = str(row.get(tier_col, row.get("tier", "Good"))) if tier_col else "Good"
-        odds = _safe_int(row.get("moneyline_odds", row.get("odds")))
-        line_val = _safe_float(row.get("spread_line", row.get("total_line", row.get("line"))))
-
-        bet: dict = {
-            "game_date": str(today),
-            "game_time": str(row.get("gametime", "")) or None,
-            "game": game,
-            "home_team": home,
-            "away_team": away,
-            "bet_type": bet_type,
-            "pick": pick,
-            "confidence": confidence,
-            "edge": edge,
-            "tier": tier,
-            "odds": odds,
-            "line": line_val,
-            "notes": str(row.get("notes", "")) or None,
-        }
-        bets.append(bet)
-
-    _write(bets)
-
-
-def _safe_float(val) -> float | None:
-    try:
-        return float(val)
-    except (TypeError, ValueError):
-        return None
-
-
-def _safe_int(val) -> int | None:
-    try:
-        return int(val)
-    except (TypeError, ValueError):
-        return None
+    _write(today, season, "release_hold", "legacy_research_only",
+           "Legacy NFL journal rows are research-only; public export requires a validated model and time-stamped quotes.",
+           **audit)
 
 
 if __name__ == "__main__":
