@@ -1,8 +1,8 @@
+awayTeamAvgPointDiff
+awayTeamAvgTotal
+awayTeamTotalHitPct
 isWindy
-awayTeamOverHitPct
-isExtremeWeather
-awayTeamLast3AvgScore
-awayTeamShortRest
-awayTeamAvgTotalScore
-homeTeamOverHitPct
-awayTeamPointDiffTrend
+homeTeamTotalHitPct
+homeTeamUnderHitPct
+home_spread_odds
+awayTeamSpreadCoveredPct

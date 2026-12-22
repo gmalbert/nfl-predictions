@@ -1,8 +1,8 @@
+awayTeamUnderHitPct
+away_rest
 awayTeamPointDiffTrend
-homeTeamBlowoutPct
-isWindy
-isCloseSpread
+isExtremeWeather
+awayTeamLast3AvgScore
 homeTeamWinPct
-awayTeamWellRested
-wind
-homeTeamPointDiffTrend
+homeTeamTotalHitPct
+homeTeamBlowoutPct
