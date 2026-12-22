@@ -1,22 +1,22 @@
 {
-  "Spread Accuracy": 0.5267175572519084,
+  "Spread Accuracy": 0.5216284987277354,
   "Moneyline Accuracy": 0.6819338422391857,
-  "Totals Accuracy": 0.5241730279898219,
-  "Spread MAE": 0.4732824427480916,
+  "Totals Accuracy": 0.5267175572519084,
+  "Spread MAE": 0.47837150127226463,
   "Moneyline MAE": 0.31806615776081426,
-  "Totals MAE": 0.4758269720101781,
-  "Optimal Spread Threshold": 0.5442489890841612,
-  "Optimal Moneyline Threshold": 0.28,
+  "Totals MAE": 0.4732824427480916,
+  "Optimal Spread Threshold": 0.5443325581619114,
+  "Optimal Moneyline Threshold": 0.30000000000000004,
   "Optimal Totals Threshold": 0.1,
   "Spread_EV_Analysis": {
-    "threshold": 0.5442489890841612,
+    "threshold": 0.5443325581619114,
     "min_edge": 0.02,
-    "bets_triggered": 39,
+    "bets_triggered": 45,
     "total_games": 393,
-    "bet_percentage": 9.923664122137405,
-    "historical_accuracy": 0.5128205128205128,
+    "bet_percentage": 11.450381679389313,
+    "historical_accuracy": 0.4444444444444444,
     "wins": 20,
-    "losses": 19,
-    "theoretical_roi_pct": -2.0974358974359024
+    "losses": 25,
+    "theoretical_roi_pct": -15.151111111111115
   }
 }
