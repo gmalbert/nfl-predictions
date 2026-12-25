@@ -1,15 +1,15 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-24T09:38:13.553466+00:00",
+    "generated_at": "2026-12-25T09:41:36.291428+00:00",
     "model_version": null,
     "season": "2026",
-    "game_date": "2026-12-24",
+    "game_date": "2026-12-25",
     "status": "pipeline_failed",
     "empty_reason": "no_current_recommendation_input",
-    "notes": "Scheduled NFL games exist on 2026-12-24, but the legacy journal has no current-season rows for that date. No validated, timestamped production input is wired to this export.",
+    "notes": "Scheduled NFL games exist on 2026-12-25, but the legacy journal has no current-season rows for that date. No validated, timestamped production input is wired to this export.",
     "audit": {
-      "scheduled_games": 1,
+      "scheduled_games": 3,
       "same_day_research_rows": 0,
       "latest_research_game_date": "2026-01-04"
     }
