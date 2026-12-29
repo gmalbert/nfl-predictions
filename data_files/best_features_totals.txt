@@ -1,8 +1,8 @@
-awayTeamUnderHitPct
-away_rest
-awayTeamPointDiffTrend
-isExtremeWeather
 awayTeamLast3AvgScore
-homeTeamWinPct
-homeTeamTotalHitPct
+spreadSize
+spread_line
+isExtremeWeather
+awayTeamAvgScore
 homeTeamBlowoutPct
+isLargeSpread
+awayTeamAvgScoreAllowed

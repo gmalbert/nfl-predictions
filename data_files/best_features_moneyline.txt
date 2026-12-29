@@ -1,8 +1,8 @@
-home_rest
-under_odds
+awayTeamWellRested
 homeTeamUnderHitPct
-awayTeamAvgTotal
-restDaysDiff
-spread_line
-total_line
-awayTeamLast3AvgScore
+homeTeamGamesPlayed
+awayTeamAvgTotalScore
+spreadSize
+homeTeamTotalHitPct
+week
+awayTeamAvgPointSpread

@@ -1,8 +1,8 @@
-awayTeamAvgPointDiff
-awayTeamAvgTotal
-awayTeamTotalHitPct
-isWindy
-homeTeamTotalHitPct
-homeTeamUnderHitPct
-home_spread_odds
-awayTeamSpreadCoveredPct
+homeTeamAvgTotal
+isCloseSpread
+awayTeamWinPct
+awayTeamShortRest
+isColdWeather
+homeTeamWellRested
+away_spread_odds
+total_line
