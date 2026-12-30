@@ -1,13 +1,13 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-29T10:15:02.091456+00:00",
+    "generated_at": "2026-12-30T10:07:18.516155+00:00",
     "model_version": null,
     "season": "2026",
-    "game_date": "2026-12-29",
+    "game_date": "2026-12-30",
     "status": "no_picks",
     "empty_reason": "no_scheduled_games",
-    "notes": "No NFL games listed for 2026-12-29.",
+    "notes": "No NFL games listed for 2026-12-30.",
     "audit": {
       "scheduled_games": 0
     }
